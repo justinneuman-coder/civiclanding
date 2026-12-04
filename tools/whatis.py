@@ -49,19 +49,21 @@ css='''<style>
 .wl-axis div:nth-child(2){display:flex;justify-content:space-between}
 .wq{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}.wq div{background:#FCFBF8;border:1px solid #DBDAD3;padding:18px}.wq b{display:block;font-family:Georgia,serif;font-size:2.2rem;font-weight:400;line-height:1}.wq span{display:block;margin-top:8px;font-size:.9rem;color:#33424E}
 .wpair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 8px}.wpair figure{margin:0}.wpair img{display:block;width:100%;height:400px;object-fit:cover;object-position:center 30%;border:1px solid #DBDAD3}.wpair figcaption{font-size:.82rem;color:#656D69;margin-top:8px;line-height:1.4}
+.wtrip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 30px}.wtrip figure{margin:0}.wtrip img{display:block;width:100%;height:auto;border:1px solid #DBDAD3}.wtrip figcaption{font-size:.84rem;color:#656D69;margin-top:8px;line-height:1.4}.wtrip figcaption b{color:#1F2B35}
 .wc td:first-child{font-weight:600;min-width:170px}
-@media(max-width:760px){.wl-row{grid-template-columns:1fr 64px;gap:6px 12px}.wl-t{grid-column:1/-1;order:3;margin:8px 0 6px}.wl-axis{display:none}.wq{grid-template-columns:1fr 1fr}.wpair{grid-template-columns:1fr}.wpair img{height:260px}}
+@media(max-width:760px){.wl-row{grid-template-columns:1fr 64px;gap:6px 12px}.wl-t{grid-column:1/-1;order:3;margin:8px 0 6px}.wl-axis{display:none}.wq{grid-template-columns:1fr 1fr}.wpair{grid-template-columns:1fr}.wtrip{grid-template-columns:1fr}.wpair img{height:260px}}
 </style>'''
 photos=''
 if len(PH)==2:
     os.makedirs(ROOT+'/images',exist_ok=True)
     im=Image.open(PH[0]).convert('RGB'); w,h=im.size; im.crop((0,int(h*.12),w,int(h*.12)+int(w*0.9))).save(ROOT+'/images/racks.jpg',quality=84,optimize=True)
-    ch=int(w*630/1200); im.crop((0,int(h*.2),w,int(h*.2)+ch)).resize((1200,630),Image.LANCZOS).save(ROOT+'/images/racks-og.jpg',quality=84,optimize=True)
+    ch=int(w*630/1200); im.crop((0,int(h*.2),w,int(h*.2)+ch)).resize((1200,630),Image.LANCZOS).save(ROOT+'/images/what-is-og.jpg',quality=84,optimize=True)
     im=Image.open(PH[1]).convert('RGB'); w,h=im.size; im.crop((int(w*.04),int(h*.05),int(w*.80),int(h*.90))).save(ROOT+'/images/server-room.jpg',quality=84,optimize=True)
     photos='''<div class="wpair"><figure><img src="../images/server-room.jpg" alt="A person in a patterned shirt stands in front of racks of network equipment and cabling." loading="lazy"><figcaption>Justin Neuman, who compiles the Record, in a building's server room. Under a primary-use test, a room like this is part of the building it serves.</figcaption></figure><figure><img src="../images/racks.jpg" alt="The back of a server rack, dense with cables and green and blue indicator lights." loading="lazy"><figcaption>The back of one rack. Whether it counts depends on which of the four tests a town picked.</figcaption></figure></div>'''
 body=css+f'''<p class="eyebrow"><a href="../#research">Research · The Regional Record</a> · The definition</p>
 <h1>What is a <em>data center?</em></h1>
 <p class="sub">A phone is not one. A 300-megawatt campus is. Nobody agrees where one becomes the other, and most local rules never say. This page shows how {N} measures in New England and New York draw the line, and what each choice catches.</p>
+<div class="wtrip"><figure><img src="../images/desk.jpg" alt="Illustration of a desk by a window with a monitor and two small computers on a shelf." width="1100" height="1100"><figcaption><b>Not a data center.</b> Two small computers on a desk.</figcaption></figure><figure><img src="../images/neighborhood.jpg" alt="Conceptual illustration of a neighborhood street with a cafe, a market, and a small building labeled Data Workshop, cut away to show a room of server racks." width="1100" height="1100"><figcaption><b>The middle.</b> A room of servers on a neighborhood street. Conceptual illustration.</figcaption></figure><figure><img src="../images/colossus.jpg" alt="Editorial illustration of a very large windowless building with cooling towers and an electrical substation." width="1100" height="1100"><figcaption><b>A data center.</b> xAI's Colossus in Memphis. Editorial illustration, not a photograph.</figcaption></figure></div>
 <div class="note"><b>Short answers.</b> Is a phone a data center? No, under every rule in the Record. A home computer that rents out its idle time? Almost certainly not, though no rule here says so in words. Twenty Mac minis on a shelf? It depends on which town, and on which of four tests the town chose. That last answer is the subject of this page.</div>
 
 <h2 id="heap">The heap problem</h2>
@@ -119,7 +121,7 @@ for k in ['<meta name="description" content="','<meta property="og:description" 
 h=re.sub(r'(<meta property="og:title" content=")[^"]*"',lambda m:m.group(1)+E(TITLE)+' | Civic Landing"',h)
 for k in ['<link rel="canonical" href="','<meta property="og:url" content="']:
     h=re.sub('('+re.escape(k)+')[^"]*"',lambda m:m.group(1)+'https://civiclanding.com/record/'+FN+'"',h)
-if photos: h=re.sub(r'(<meta property="og:image" content=")[^"]*"',r'\1https://civiclanding.com/images/racks-og.jpg"',h)
+if True: h=re.sub(r'(<meta property="og:image" content=")[^"]*"',r'\1https://civiclanding.com/images/what-is-og.jpg"',h)
 open(R+'/'+FN,'w').write(h+'\n'+nav+'\n'+body+'\n'+tail)
 # menus
 c=0
