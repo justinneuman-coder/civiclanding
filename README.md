@@ -4,12 +4,12 @@ Source for [civiclanding.com](https://civiclanding.com): big infrastructure, loc
 
 ## Layout
 
-- `site/` is the published website. Cloudflare Pages serves this folder as is. There is no build step.
+- `site/` is the published website. Cloudflare serves this folder as is. There is no build step.
 - `tools/` holds the scripts that generated the town pages, the count fixes and the page tests. They are the scripts as run for version 20 and still carry local paths; they will be folded into one build.
 
 ## Deploying
 
-Cloudflare Pages watches this repository. A push to `main` goes live. Settings: no build command, build output directory `site`.
+Cloudflare Workers watches this repository. A push to `main` goes live. `wrangler.jsonc` tells Cloudflare to serve the `site/` folder as static files; the Worker is named `civiclanding-site`. No build command.
 
 Changes that touch numbers go to a `preview` branch first. Cloudflare gives that branch its own preview address. Merge to `main` once it has been checked.
 

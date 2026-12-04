@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers static-assets config: serve the site/ folder as is.
+  "name": "civiclanding-site",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
