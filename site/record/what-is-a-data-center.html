@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F5F3EE">
+  <meta name="description" content="A phone is not a data center. A 300-megawatt campus is. Nobody agrees where one becomes the other. How 49 local rules in New England and New York draw the line, and what each choice catches.">
+  <link rel="canonical" href="https://civiclanding.com/record/what-is-a-data-center.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="What is a data center? | Civic Landing">
+  <meta property="og:description" content="A phone is not a data center. A 300-megawatt campus is. Nobody agrees where one becomes the other. How 49 local rules in New England and New York draw the line, and what each choice catches.">
+  <meta property="og:url" content="https://civiclanding.com/record/what-is-a-data-center.html">
+  <meta property="og:image" content="https://civiclanding.com/social-preview.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="record.css">
+  <title>What is a data center? | Civic Landing</title>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Civic Landing home">
+        <img src="../logo-mark.svg" width="67" height="46" alt="" class="brand-symbol">
+        <span class="brand-type"><span class="brand-name">Civic Landing</span><span class="brand-caption">Big infrastructure. Local understanding.</span></span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Primary navigation">
+        <a href="./" class="nav-tracker">Data Center Tracker</a>
+        <a href="../#research" class="nav-research">Research</a>
+        <a href="../#approach">Approach</a>
+        <a href="../#diagnostic">Diagnostic</a>
+        <a href="../#principles">Principles</a>
+        <a href="../#about">Founder</a>
+        <a href="../#writing">Writing</a>
+        <a href="mailto:info@civiclanding.com?subject=Civic%20Landing%20%E2%80%94%20Inquiry" class="nav-contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main" class="record"><div class="wrap">
+  <nav class="record-subnav rs2" aria-label="Record sections"><a href="contents.html" class="">The Record</a><details class="rs-g"><summary>Watch</summary><div class="rs-m"><a href="roundup.html" class="">Weekly Roundup</a><a href="index.html" class="">Project tracker</a><a href="index.html#clock" class="">Moratorium clock</a></div></details><details class="rs-g"><summary>Weigh</summary><div class="rs-m"><a href="what-is-a-data-center.html" class="">What is a data center?</a><a href="data-workshop.html" class="">The Power Line</a><a href="agreements.html" class="">Host agreements</a><a href="costs.html" class="">Cost of the fights</a><a href="watts.html" class="">Where are the watts?</a></div></details><details class="rs-g"><summary>Where</summary><div class="rs-m"><a href="sites.html" class="">Site inventory</a><a href="anchors.html" class="">Anchor losses</a><a href="worked.html" class="">What worked</a><a href="towns/index.html" class="">By town</a><a href="new-haven.html" class="">New Haven file</a></div></details><details class="rs-g"><summary>Weigh in</summary><div class="rs-m"><a href="your-town.html" class="">Your town</a><a href="research-your-town.html" class="">Research your town</a><a href="open-questions.html" class="">Open questions</a><a href="press.html" class="">For reporters</a></div></details></nav>
+<style>
+.wl{margin:22px 0 8px;border-top:1px solid #DBDAD3}
+.wl-row{display:grid;grid-template-columns:minmax(220px,1.1fr) 1.4fr 84px;gap:18px;align-items:center;padding:11px 0;border-bottom:1px solid #DBDAD3}
+.wl-l b{display:block;font-weight:600;color:#1F2B35}.wl-l span{display:block;font-size:.8rem;color:#656D69;line-height:1.35}
+.wl-t{position:relative;height:2px;background:#B8B5AA}.wl-t i{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#1F2B35}
+.wl-kr .wl-t i{background:#8E3B33;border-radius:0;width:4px;margin-left:-2px;top:-9px;height:20px}.wl-kr .wl-l b{color:#8E3B33}
+.wl-v{font-family:Georgia,serif;font-size:1.15rem;text-align:right;white-space:nowrap}
+.wl-axis{display:grid;grid-template-columns:minmax(220px,1.1fr) 1.4fr 84px;gap:18px;font-size:.72rem;color:#656D69;letter-spacing:.06em;text-transform:uppercase;padding-top:6px}
+.wl-axis div:nth-child(2){display:flex;justify-content:space-between}
+.wq{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}.wq div{background:#FCFBF8;border:1px solid #DBDAD3;padding:18px}.wq b{display:block;font-family:Georgia,serif;font-size:2.2rem;font-weight:400;line-height:1}.wq span{display:block;margin-top:8px;font-size:.9rem;color:#33424E}
+.wpair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 8px}.wpair figure{margin:0}.wpair img{display:block;width:100%;height:400px;object-fit:cover;object-position:center 30%;border:1px solid #DBDAD3}.wpair figcaption{font-size:.82rem;color:#656D69;margin-top:8px;line-height:1.4}
+.wc td:first-child{font-weight:600;min-width:170px}
+@media(max-width:760px){.wl-row{grid-template-columns:1fr 64px;gap:6px 12px}.wl-t{grid-column:1/-1;order:3;margin:8px 0 6px}.wl-axis{display:none}.wq{grid-template-columns:1fr 1fr}.wpair{grid-template-columns:1fr}.wpair img{height:260px}}
+</style><p class="eyebrow"><a href="../#research">Research · The Regional Record</a> · The definition</p>
+<h1>What is a <em>data center?</em></h1>
+<p class="sub">A phone is not one. A 300-megawatt campus is. Nobody agrees where one becomes the other, and most local rules never say. This page shows how 49 measures in New England and New York draw the line, and what each choice catches.</p>
+<div class="note"><b>Short answers.</b> Is a phone a data center? No, under every rule in the Record. A home computer that rents out its idle time? Almost certainly not, though no rule here says so in words. Twenty Mac minis on a shelf? It depends on which town, and on which of four tests the town chose. That last answer is the subject of this page.</div>
+
+<h2 id="heap">The heap problem</h2>
+<p>One grain of sand is not a heap. Adding one grain to something that is not a heap never makes it one. Yet heaps exist. Philosophers have argued over this since ancient Greece, and computing has the same shape: one computer is not a data center, adding one more never seems to make one, and yet a building that draws as much power as a small city plainly is.</p>
+<p>The law cannot leave it there. A rule has to say what it covers, so someone has to draw a line. The ladder below shows why any line is a choice: the steps run from 20 watts to 300 million with no natural break between them.</p>
+
+<h2 id="ladder">The ladder</h2>
+<p>The steps climb by multiples, not additions. Dark dots are things. Red marks are lines that towns have drawn.</p>
+<div class="wl"><div class="wl-row wl-kt"><div class="wl-l"><b>A phone, fast charging</b><span>Charger rating (<a href="https://support.apple.com/en-us/102574" rel="noopener">Apple</a>)</span></div><div class="wl-t"><i style="left:3.8%"></i></div><div class="wl-v">20 W</div></div><div class="wl-row wl-kt"><div class="wl-l"><b>One Mac mini, flat out</b><span>Maximum draw, M6 model (<a href="https://support.apple.com/en-us/103253" rel="noopener">Apple</a>)</span></div><div class="wl-t"><i style="left:10.6%"></i></div><div class="wl-v">70 W</div></div><div class="wl-row wl-kt"><div class="wl-l"><b>Twenty Mac minis on a shelf</b><span>Twenty times the figure above</span></div><div class="wl-t"><i style="left:26.8%"></i></div><div class="wl-v">1.4 kW</div></div><div class="wl-row wl-kt"><div class="wl-l"><b>One AI server</b><span>NVIDIA DGX H100, eight GPUs, maximum (<a href="https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html" rel="noopener">NVIDIA</a>)</span></div><div class="wl-t"><i style="left:37.6%"></i></div><div class="wl-v">10.2 kW</div></div><div class="wl-row wl-kt"><div class="wl-l"><b>Everything a house can draw</b><span>A 200-amp service at 240 volts, the common size for a newer home</span></div><div class="wl-t"><i style="left:46.0%"></i></div><div class="wl-v">48 kW</div></div><div class="wl-row wl-kt"><div class="wl-l"><b>A room of ten AI servers</b><span>Ten times the server above, before cooling</span></div><div class="wl-t"><i style="left:50.1%"></i></div><div class="wl-v">102 kW</div></div><div class="wl-row wl-kr"><div class="wl-l"><b>Brunswick, Maine: the pause starts here</b><span>Moratorium covers 1 MW or more</span></div><div class="wl-t"><i style="left:62.5%"></i></div><div class="wl-v">1 MW</div></div><div class="wl-row wl-kr"><div class="wl-l"><b>Mansfield, Massachusetts: the cap</b><span>Larger is prohibited</span></div><div class="wl-t"><i style="left:66.3%"></i></div><div class="wl-v">2 MW</div></div><div class="wl-row wl-kr"><div class="wl-l"><b>Northborough, Massachusetts: the cap</b><span>By special permit, industrial district</span></div><div class="wl-t"><i style="left:71.2%"></i></div><div class="wl-v">5 MW</div></div><div class="wl-row wl-kr"><div class="wl-l"><b>Morristown, Vermont: the pause starts here</b><span>More than 10 MW, among other triggers</span></div><div class="wl-t"><i style="left:75.0%"></i></div><div class="wl-v">10 MW</div></div><div class="wl-row wl-kr"><div class="wl-l"><b>Tonawanda and East Fishkill, New York</b><span>Tonawanda pauses 20 MW and up; East Fishkill exempts smaller ancillary uses</span></div><div class="wl-t"><i style="left:78.8%"></i></div><div class="wl-v">20 MW</div></div><div class="wl-row wl-kt"><div class="wl-l"><b>Two campuses proposed in the region</b><span>Tonawanda, New York and Waterford, Connecticut, as stated in <a href="index.html">the tracker</a></span></div><div class="wl-t"><i style="left:93.5%"></i></div><div class="wl-v">300 MW</div></div></div>
+<div class="wl-axis"><div></div><div><span>10 W</span><span>1 kW</span><span>100 kW</span><span>10 MW</span><span>1 GW</span></div><div></div></div>
+<p class="meta">The scale is logarithmic: equal distances are equal multiples. Device figures are maximum ratings from the makers. The house figure is arithmetic, 200 amps times 240 volts. A megawatt (MW) is a million watts.</p>
+<p>The largest thing on the ladder draws fifteen million times what the smallest does. The word "data center" is used for most of the top half.</p>
+
+<h2 id="four">Four ways to draw the line</h2>
+<p>Of the 49 local measures the Record counts as adopted, here is what each uses to say what it covers.</p>
+<div class="wq"><div><b>6</b><span>draw a line by <b style="display:inline;font:inherit;font-weight:700">power</b>, from 1 MW to 20 MW</span></div><div><b>3</b><span>draw a line by <b style="display:inline;font:inherit;font-weight:700">floor area</b>, from 5,000 to 100,000 square feet</span></div><div><b>40</b><span>draw <b style="display:inline;font:inherit;font-weight:700">no line by size</b></span></div><div><b>6 of 8</b><span>definitions the Record could quote turn on <b style="display:inline;font:inherit;font-weight:700">primary use</b></span></div></div>
+<p><b>By what the place is for.</b> The most common wording asks whether a facility is "primarily used" to store and process data. Gill, Massachusetts and Morris, Connecticut use nearly those words. New Haven's older code asks whether an establishment is "primarily involved" in data processing using, in its phrase, a "main frame computer" (<a href="https://www.newhavenindependent.org/2026/09/23/12-month-pause-approved-for-data-center-development/" rel="noopener">New Haven Independent</a>). This test ignores size. It asks what the main activity is.</p>
+<p><b>By power.</b> Mansfield, Massachusetts allows 2 MW or less by special permit and prohibits anything larger. Tonawanda, New York pauses projects of 20 MW or more. Power is what the grid and the neighbors feel, but a town cannot read it off a building; it has to be declared or metered.</p>
+<p><b>By floor area.</b> South Burlington, Vermont treats 5,000 square feet or less as not a data center at all, as reported. North Berwick, Maine bans 25,000 square feet or more. Floor area is easy to measure and familiar to planning boards, but dense equipment can put a great deal of power in a small room.</p>
+<p><b>By nothing.</b> Most measures name "data centers" and stop. The Record could quote a definition for 8 of the 49. Where a rule has no definition and no size, the question goes to whoever enforces the zoning, case by case.</p>
+<p><a class="text-link" href="data-workshop.html#definitions">Every measure, with its definition and size line <span aria-hidden="true">→</span></a></p>
+
+<h2 id="cases">Seven hard cases</h2>
+<p>How each kind of test would likely treat the same thing. These are readings of the rules' words, offered to show how the tests differ. They are not legal advice, and a zoning officer could read a rule differently.</p>
+
+<div class="tablewrap"><table class="wc"><thead><tr><th>Case</th><th>Primary-use test</th><th>Power line (Mansfield's 2 MW)</th><th>Floor-area line (South Burlington's 5,000 sq ft)</th></tr></thead><tbody>
+<tr><td>A phone</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>A home computer renting out its idle time</td><td>Probably not. The home is still a home. Gray if renting compute becomes the main activity on the property.</td><td>Far under. A house cannot draw more than about 48 kW.</td><td>Under</td></tr>
+<tr><td>Twenty Mac minis in a storefront</td><td>Likely yes, if running them is the business. Size does not matter to this test.</td><td>Far under, at 1.4 kW</td><td>Under</td></tr>
+<tr><td>A server room inside an office, lab, or school</td><td>No. It serves the building's main use.</td><td>Under in nearly every case</td><td>Depends on the room</td></tr>
+<tr><td>A 1 MW workshop in an old mill</td><td>Yes</td><td>Under the cap. Allowed by special permit.</td><td>Under. The Record's <a href="data-workshop.html">own estimate</a> puts 1 MW in 1,140 to 4,620 square feet, so by this test it is not a data center.</td></tr>
+<tr><td>A quantum computer in a research building</td><td>Unclear. New Haven settled it by exempting quantum research by name.</td><td>No public figure found</td><td>Depends on the building</td></tr>
+<tr><td>A 300 MW campus</td><td>Yes</td><td>Yes, 150 times over</td><td>Yes</td></tr>
+</tbody></table></div>
+<p>Two things stand out. A primary-use test catches the storefront of Mac minis and the 300 MW campus alike, and treats them the same. A size test tells them apart but needs a number, and every number on the ladder is someone's choice.</p>
+
+<h2 id="matters">Why the definition decides the fight</h2>
+<p>People who oppose data centers and people who want to build them are often picturing different things. One side sees a campus that draws as much power as a city. The other may be describing a room of servers in a mill. A ban written with no definition stops both. A permit rule written with no size line allows both.</p>
+<p>A town that defines its terms can say yes to one and no to the other. Nine of 49 have drawn a line by size so far.</p>
+
+<h2 id="ask">Questions a town can ask before it writes the word</h2>
+<ol>
+<li>Is the rule about what a building is for, how much power it draws, how big it is, or some mix?</li>
+<li>If by power: declared by the applicant, or metered? Measured at the peak, or on average?</li>
+<li>Does equipment that serves the building it sits in count? Most definitions that say "primarily" leave it out.</li>
+<li>May a household or a business rent out idle computing it already owns, on the electrical service it already has?</li>
+<li>What happens to a use that starts under the line and grows past it?</li>
+</ol>
+<p style="margin-top:32px"><a class="text-link" href="data-workshop.html">The Power Line, and a model bylaw for 0.5 to 10 MW <span aria-hidden="true">→</span></a> &nbsp; <a class="text-link" href="new-haven.html">New Haven: twelve months to write the rule <span aria-hidden="true">→</span></a></p>
+<p class="meta">Compiled December 4, 2026. Civic Landing takes no position on where a town should draw its line. Know of a definition the Record has not quoted? <a href="mailto:info@civiclanding.com?subject=Data%20center%20definition">Send it</a>.</p>
+</main>
+  <footer class="footer"><div class="container footer-inner"><div class="footer-brand"><img src="../logo-mark.svg" alt="" width="45" height="30"><span>Civic Landing</span></div><span>Big infrastructure. Local understanding.</span><span>New England · <span id="year">2026</span></span><a href="#top">Back to top ↑</a></div></footer>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>
