@@ -81,7 +81,11 @@ async function submit(request, env) {
     },
     body,
   });
-  if (!r.ok) return json({ ok: false, error: 'Something went wrong on our end. Please try again in a few minutes.' }, 502);
+  if (!r.ok) {
+    let gh = '';
+    try { gh = String((await r.json()).message || '').slice(0, 120); } catch (_) {}
+    return json({ ok: false, error: 'Something went wrong on our end. Please try again in a few minutes.', code: r.status, detail: gh }, 502);
+  }
   return done(wantsHtml, data, false);
 }
 
