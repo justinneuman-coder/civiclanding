@@ -34,7 +34,7 @@
         <a href="../#principles">Principles</a>
         <a href="../#about">Founder</a>
         <a href="../#writing">Writing</a>
-        <a href="mailto:info@civiclanding.com?subject=Civic%20Landing%20%E2%80%94%20Inquiry" class="nav-contact">Let's talk <span aria-hidden="true">↗</span></a>
+        <a href="contact.html?type=contact" class="nav-contact">Let's talk <span aria-hidden="true">↗</span></a>
       </nav>
       <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
     </div>
@@ -86,7 +86,7 @@
 </div></fieldset>
 <button type="submit" class="button">Send to Civic Landing</button>
 <p id="yt-status" class="yt-status" role="status" aria-live="polite"></p>
-</form>
+<div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div></form>
 
 <h2 id="said">What towns have said</h2>
 <p>Entries appear here after review, newest first, with ZIP code and town. Filter by ZIP or town name.</p>
@@ -95,7 +95,7 @@
 
 <p>Want to go deeper? <a href="research-your-town.html">Research your town</a> with the AI you already use, and send in a sourced report.</p>
 <h2 id="use">How entries are used</h2>
-<p>Published entries become part of The Regional Record and may be quoted, with town and ZIP, in Civic Landing research and in reports shared with towns. Names appear only when the writer chooses. Contact details are used only by Civic Landing, only about the writer's own town, and only by the means the writer selected. To correct or remove an entry, write to <a href="mailto:info@civiclanding.com?subject=Your%20town%20entry">info@civiclanding.com</a>.</p>
+<p>Published entries become part of The Regional Record and may be quoted, with town and ZIP, in Civic Landing research and in reports shared with towns. Names appear only when the writer chooses. Contact details are used only by Civic Landing, only about the writer's own town, and only by the means the writer selected. To correct or remove an entry, write to <a href="contact.html?type=correction&amp;subject=Your+town+entry">the contact form</a>.</p>
 <style>
 .yt-form{margin:28px 0 48px;max-width:760px}.yt-form fieldset{border:0;border-top:1px solid #DBDAD3;padding:22px 0 8px;margin:0}
 .yt-form legend{font-family:Georgia,serif;font-size:1.25rem;color:#1F2B35;padding:0 0 10px}
@@ -126,11 +126,14 @@ f.addEventListener('submit',async e=>{e.preventDefault();const d=new FormData(f)
  if(ans.length<10)return say('Write a little more before sending.');
  const p={p_email:email,p_zip:zip,p_town:d.get('town')||'',p_category:d.get('category'),p_prompt:d.get('prompt'),p_answer:ans,
   p_name:d.get('name')||'',p_show_name:!!d.get('show_name'),p_contact_ok:!!d.get('contact_ok'),p_contact_methods:d.getAll('method'),p_phone:d.get('phone')||'',p_contact_notes:d.get('notes')||''};
- if(!live){location.href='mailto:info@civiclanding.com?subject='+encodeURIComponent('Your town: '+zip)+'&body='+encodeURIComponent(p.p_prompt+'\n\n'+ans+'\n\nTown: '+p.p_town+' '+zip);return}
+ if(!live){const fd=new FormData(f);fd.set('type','your-town');fd.set('subject','Your town: '+zip);const bt=f.querySelector('button');bt.disabled=true;say('Sending…',true);
+  try{const r=await fetch('/api/submit',{method:'POST',headers:{'Accept':'application/json'},body:fd});const j=await r.json().catch(()=>({}));
+   if(r.ok&&j.ok){say('Received. A person will read it before anything appears. Another answer is welcome.',true);f.answer.value=''}else say(j.error||'Something went wrong. Please try again.')}
+  catch(_){say('No connection. Please try again.')} bt.disabled=false;return}
  const b=f.querySelector('button');b.disabled=true;say('Sending…',true);
  try{const r=await rpc('submit_wish',p);if(r.ok){say('Received. A person will read it before it appears. Another answer is welcome.',true);f.answer.value=''}
-  else{const j=await r.json().catch(()=>({}));say(j.message||'Something went wrong. Try again, or write to info@civiclanding.com.')}}
- catch(_){say('No connection. Try again, or write to info@civiclanding.com.')} b.disabled=false});
+  else{const j=await r.json().catch(()=>({}));say(j.message||'Something went wrong. Please try again.')}}
+ catch(_){say('No connection. Please try again.')} b.disabled=false});
 const wall=document.getElementById('yt-wall'),flt=document.getElementById('yt-filter');let rows=[];
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const draw=()=>{const q=flt.value.trim().toLowerCase();const r=rows.filter(x=>!q||(x.zip||'').startsWith(q)||(x.town||'').toLowerCase().includes(q));

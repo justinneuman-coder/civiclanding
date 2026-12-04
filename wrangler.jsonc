@@ -1,8 +1,11 @@
 {
-  // Cloudflare Workers static-assets config: serve the site/ folder as is.
+  // Cloudflare Worker: serves site/ as static files, and handles /api/submit.
+  // Secret INBOX_TOKEN must be set on the Worker for forms to save.
   "name": "civiclanding-site",
+  "main": "worker/index.js",
   "compatibility_date": "2026-06-01",
   "assets": {
-    "directory": "./site"
+    "directory": "./site",
+    "binding": "ASSETS"
   }
 }

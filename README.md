@@ -13,6 +13,12 @@ Cloudflare Workers watches this repository. A push to `main` goes live. `wrangle
 
 Changes that touch numbers go to a `preview` branch first. Cloudflare gives that branch its own preview address. Merge to `main` once it has been checked.
 
+## Forms and the inbox
+
+Every form on the site posts to `/api/submit`, handled by `worker/index.js`. Each submission is saved as one JSON file in the private repo `justinneuman-coder/civiclanding-inbox`, filed by type and month. Nothing is emailed. The Worker needs one secret, `INBOX_TOKEN`: a fine-grained GitHub token with Contents read and write on `civiclanding-inbox` only. Without it, forms answer "not connected yet" and save nothing.
+
+There are no email addresses on the site. After running any page generator, run `tools/inbox_forms.py` again to turn new email links into links to the contact form.
+
 ## Count rules
 
 These numbers appear on many pages and must agree.
