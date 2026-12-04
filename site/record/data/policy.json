@@ -1,0 +1,2515 @@
+{
+ "generated": "2026-11-09",
+ "policy": [
+  {
+   "id": "ct-cromwell-moratorium-2026",
+   "state": "CT",
+   "jurisdiction": "Town of Cromwell (Planning and Zoning Commission; Town Council)",
+   "action": "Proposed data center moratorium and related ordinances",
+   "summary": "P&Z rejected a one-year moratorium 5-2 on 2026-09-24; a six-month moratorium and a resident-filed zoning text amendment (special permit only, 500-ft residential setback, 1-mile school buffer, off-grid renewable power) set for 2026-12-03 hearing. Town Council to discuss an ordinance banning tax abatements and host agreements for data centers on 2026-11-18. Mayor seeking approval to ask the state for a statewide moratorium.",
+   "status": "pending",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "title": "Cromwell considers moratorium to pause new data center developments",
+     "outlet": "WFSB",
+     "date": "2026-11-05",
+     "url": "https://www.wfsb.com/2026/11/05/cromwell-considers-moratorium-pause-new-data-center-developments/"
+    },
+    {
+     "title": "Residents in Connecticut Town Fear Giant-Sized Data Center",
+     "outlet": "Hartford Courant (via GovTech)",
+     "date": "2026-10-16",
+     "url": "https://www.govtech.com/artificial-intelligence/residents-in-connecticut-town-fear-giant-sized-data-center"
+    }
+   ]
+  },
+  {
+   "id": "nh-bow-moratorium-petition",
+   "state": "NH",
+   "jurisdiction": "Town of Bow",
+   "action": "Citizen-petitioned one-year data center moratorium ordinance",
+   "summary": "Protect New Hampshire from Data Centers delivered a petition signed by more than 800 Bow voters on 2026-11-05 seeking a town-wide vote on a moratorium pausing data center permitting and construction for at least one year; the Planning Board voted unanimously to refine the ordinance and open a public hearing at its 2026-12-03 meeting. Select Board chair Kip McDaniel said the issue should be handled at the state level.",
+   "status": "proposed",
+   "date": "2026-11-05",
+   "sources": [
+    {
+     "title": "Bow residents push for town vote on data center moratorium",
+     "outlet": "NHPR (Concord Monitor / Granite State News Collaborative)",
+     "date": "2026-11-06",
+     "url": "https://www.nhpr.org/nh-news/2026-11-06/bow-residents-push-for-vote-on-data-center-moratorium"
+    }
+   ]
+  },
+  {
+   "id": "me-scarborough-moratorium-and-ban",
+   "state": "ME",
+   "jurisdiction": "Town of Scarborough",
+   "action": "180-day moratorium (June 2026, retroactive to April 1) followed by zoning ban on standalone data centers (2026-11-04)",
+   "summary": "Council passed a 180-day moratorium at its June 3 meeting retroactive to applications filed on or after April 1 (capturing Scarborough Technology Park); on 2026-11-04 the council voted unanimously to amend zoning so data centers are not permitted in any district, keeping accessory server rooms allowed",
+   "status": "in effect",
+   "date": "2026-11-04",
+   "sources": [
+    {
+     "title": "Scarborough to vote on data center moratorium",
+     "outlet": "Portland Press Herald",
+     "date": "2026-05-28",
+     "url": "https://www.pressherald.com/?p=7653330"
+    },
+    {
+     "title": "Scarborough council votes unanimously to ban data centers",
+     "outlet": "Portland Press Herald",
+     "date": "2026-11-04",
+     "url": "https://www.pressherald.com/2026/11/04/scarborough-council-votes-unanimously-to-ban-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "me-north-berwick-ban",
+   "state": "ME",
+   "jurisdiction": "Town of North Berwick",
+   "action": "Voter-approved ordinance banning data centers (25,000+ sq ft aggregate data center area)",
+   "summary": "Residents voted 2,114-582 on 2026-11-03 to adopt an ordinance defining and banning data centers, effective immediately; Select Board had chosen in June to write an ordinance rather than adopt a moratorium",
+   "status": "adopted",
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "title": "North Berwick bans data centers, South Berwick elects Select Board members",
+     "outlet": "Portland Press Herald",
+     "date": "2026-11-04",
+     "url": "https://www.pressherald.com/2026/11/04/north-berwick-bans-data-centers-south-berwick-elects-select-board-members/"
+    },
+    {
+     "title": "Maine voters pass local data center restrictions",
+     "outlet": "Maine Public",
+     "date": "2026-11-05",
+     "url": "https://www.mainepublic.org/climate/2026-11-05/maine-voters-pass-local-data-center-restrictions"
+    }
+   ]
+  },
+  {
+   "id": "me-wells-moratorium",
+   "state": "ME",
+   "jurisdiction": "Town of Wells",
+   "action": "180-day data center moratorium (retroactive to 2026-06-16, ending 2026-12-13)",
+   "summary": "Voters approved 5,818-1,282 on 2026-11-03",
+   "status": "adopted",
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "title": "Wells voters approve mobile home lot rent stabilization, data center moratorium",
+     "outlet": "Portland Press Herald",
+     "date": "2026-11-04",
+     "url": "https://www.pressherald.com/2026/11/04/wells-voters-approve-mobile-home-lot-rent-stabilization-data-center-moratorium/"
+    }
+   ]
+  },
+  {
+   "id": "me-wiscasset-moratorium",
+   "state": "ME",
+   "jurisdiction": "Town of Wiscasset",
+   "action": "180-day data center moratorium (extendable) approved by voters",
+   "summary": "Selectboard voted 5-0 on 2026-09-01 to send a 180-day, extendable data center moratorium to the Nov. 3 ballot; voters approved it with almost 66% in favor on 2026-11-03; follows the board's November 2025 pause on data center discussions for the town-owned parcel",
+   "status": "adopted",
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "title": "Temp bans, other questions head to November ballot",
+     "outlet": "Wiscasset Newspaper",
+     "date": "2026-09-03",
+     "url": "https://www.wiscassetnewspaper.com/article/temp-bans-other-questions-head-november-ballot/274032"
+    },
+    {
+     "title": "Maine voters pass local data center restrictions",
+     "outlet": "Maine Public",
+     "date": "2026-11-05",
+     "url": "https://www.mainepublic.org/climate/2026-11-05/maine-voters-pass-local-data-center-restrictions"
+    }
+   ]
+  },
+  {
+   "id": "me-nov-2026-town-ballot-moratoria",
+   "state": "ME",
+   "jurisdiction": "Multiple Maine towns (Brownfield, Eliot, Freedom, Peru, Sabattus; also Bethel per BDN Aug 2026)",
+   "action": "Temporary data center moratoria on 2026-11-03 ballots",
+   "summary": "BDN listed Brownfield, Eliot, Freedom, Peru, Sabattus, Wells and Wiscasset with temporary moratoria and North Berwick with an outright ban on the Nov. 3 ballot; Maine Public reported voters in at least eight towns backed restrictions, but town-by-town results for Brownfield, Eliot, Freedom, Peru, Sabattus and Bethel were not individually confirmed",
+   "status": "on ballot 2026-11-03; results not individually verified",
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "title": "Here are the Maine towns weighing data center bans",
+     "outlet": "Bangor Daily News",
+     "date": "2026-10-28",
+     "url": "https://www.bangordailynews.com/2026/10/28/politics/maine-town-elections-data-center-bans/"
+    },
+    {
+     "title": "Even small Maine towns are weighing data center bans",
+     "outlet": "Bangor Daily News",
+     "date": "2026-08-17",
+     "url": "https://www.bangordailynews.com/2026/08/17/politics/small-maine-towns-weighing-data-center-bans-joam40zk0w/"
+    },
+    {
+     "title": "Maine voters pass local data center restrictions",
+     "outlet": "Maine Public",
+     "date": "2026-11-05",
+     "url": "https://www.mainepublic.org/climate/2026-11-05/maine-voters-pass-local-data-center-restrictions"
+    }
+   ]
+  },
+  {
+   "id": "me-westbrook-moratorium-and-ban",
+   "state": "ME",
+   "jurisdiction": "City of Westbrook",
+   "action": "180-day moratorium (June 2026) followed by ban on standalone data centers (2026-11-02)",
+   "summary": "Council passed a 180-day moratorium in June 2026; on 2026-11-02 voted unanimously to remove data centers from the Rock Row Contract Zone (the only zone where they were permitted), allowing them only as accessory uses",
+   "status": "in effect",
+   "date": "2026-11-02",
+   "sources": [
+    {
+     "title": "Westbrook bans standalone data centers",
+     "outlet": "Portland Press Herald",
+     "date": "2026-11-02",
+     "url": "https://www.pressherald.com/2026/11/02/westbrook-bans-standalone-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "ma-haverhill-ban",
+   "state": "MA",
+   "jurisdiction": "City of Haverhill",
+   "action": "Zoning ordinance listing data centers as a prohibited use in all districts",
+   "summary": "City Council voted on a Tuesday reported 2026-10-30 (likely 2026-10-27) to prohibit data centers citywide; Mayor Melinda E. Barrett urged an outright ban citing lack of grid capacity. Council also pulled a proposed 20-acre BESS overlay district off Hilldale Avenue. Vote tally not reported.",
+   "status": "in effect",
+   "date": "2026-10-27",
+   "sources": [
+    {
+     "title": "Haverhill, Mass., Bans Data Centers, Unplugs Battery Zone",
+     "outlet": "The Eagle-Tribune via GovTech",
+     "date": "2026-10-30",
+     "url": "https://www.govtech.com/artificial-intelligence/haverhill-mass-bans-data-centers-unplugs-battery-zone"
+    }
+   ]
+  },
+  {
+   "id": "ct-east-lyme-ban-2026",
+   "state": "CT",
+   "jurisdiction": "Town of East Lyme (Zoning Commission)",
+   "action": "Zoning prohibition on traditional and AI data centers and data center accessories",
+   "summary": "Unanimous Zoning Commission vote the week of 2026-10-20; effective 2026-10-24; adopted with no proposal pending. Followed a July 2026 subcommittee formed to study a moratorium or ban.",
+   "status": "in effect",
+   "date": "2026-10-24",
+   "sources": [
+    {
+     "title": "East Lyme forming subcommittee to explore data center moratorium as New York becomes first state to impose one",
+     "outlet": "WFSB",
+     "date": "2026-07-15",
+     "url": "https://www.wfsb.com/2026/07/15/east-lyme-forming-subcommittee-explore-data-center-moratorium-new-york-becomes-first-state-impose-one/"
+    },
+    {
+     "title": "East Lyme zoning commission bans data centers",
+     "outlet": "WFSB",
+     "date": "2026-10-20",
+     "url": "https://www.wfsb.com/2026/10/20/east-lyme-zoning-commission-bans-data-centers/"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  },
+  {
+   "id": "ct-duff-statewide-moratorium-proposal",
+   "state": "CT",
+   "jurisdiction": "Connecticut General Assembly",
+   "action": "Proposed statewide moratorium on AI data centers (Senate Majority Leader Bob Duff)",
+   "summary": "Duff (D-Norwalk) announced 2026-10-22/23 he will introduce a bill in the 2027 session pausing new AI data centers statewide until rules on power use, electricity costs and environmental protections are set. Senate Minority Leader Stephen Harding supports a pause and repealing the incentive; Sen. Heather Somers opposes a one-size-fits-all mandate; Gov. Lamont said the state has not allowed big AI data centers.",
+   "status": "proposed (not yet introduced)",
+   "date": "2026-10-22",
+   "sources": [
+    {
+     "title": "Senate leader proposes bill to pause new data centers in Connecticut",
+     "outlet": "WFSB",
+     "date": "2026-10-22",
+     "url": "https://www.wfsb.com/2026/10/22/senate-leader-proposes-bill-pause-new-data-centers-connecticut/"
+    },
+    {
+     "title": "Bipartisan calls grow for temporary statewide ban on new data centers",
+     "outlet": "NBC Connecticut",
+     "date": "2026-10-23",
+     "url": "https://www.nbcconnecticut.com/news/local/bipartisan-calls-grow-for-temporary-statewide-ban-on-new-data-centers/3787983/"
+    },
+    {
+     "title": "Connecticut mulls over statewide moratorium on AI data centers",
+     "outlet": "Connecticut Public (via Vermont Public)",
+     "date": "2026-10-26",
+     "url": "https://www.vermontpublic.org/2026-10-26/connecticut-mulls-over-statewide-moratorium-on-ai-data-centers-nenc"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  },
+  {
+   "id": "vt-pownal-moratorium-proposal",
+   "state": "VT",
+   "jurisdiction": "Town of Pownal",
+   "action": "Proposed five-year permitting pause on data center facilities",
+   "summary": "Select Board member Jeannie Alexander raised data center rumors tied to the for-sale 144-acre former Green Mountain Race Track site off Route 7 at the 2026-10-22 Select Board meeting and proposed wording for a five-year moratorium; no vote scheduled. No developer or proposal identified. Sen. Seth Bongartz (D-Bennington) and Rep. Jonathan Cooper (D-Pownal) commented.",
+   "status": "proposed",
+   "date": "2026-10-22",
+   "sources": [
+    {
+     "title": "Pownal will consider a 5-year permitting pause on data center facilities",
+     "outlet": "VTDigger (Bennington Banner)",
+     "date": "2026-10-27",
+     "url": "https://vtdigger.org/2026/10/27/pownal-will-consider-a-5-year-permitting-pause-on-data-center-facilities/"
+    }
+   ]
+  },
+  {
+   "id": "me-buxton-moratorium",
+   "state": "ME",
+   "jurisdiction": "Town of Buxton",
+   "action": "180-day temporary data center ban (retroactive to 2026-08-12)",
+   "summary": "Approved at a special town meeting on 2026-10-21 attended by about 60 residents; no data centers proposed in Buxton",
+   "status": "adopted",
+   "date": "2026-10-21",
+   "sources": [
+    {
+     "title": "Buxton voters approve temporary data center ban",
+     "outlet": "Portland Press Herald",
+     "date": "2026-10-22",
+     "url": "https://www.pressherald.com/2026/10/22/buxton-voters-approve-temporary-data-center-ban/"
+    }
+   ]
+  },
+  {
+   "id": "ma-taunton-ban-moratorium",
+   "state": "MA",
+   "jurisdiction": "City of Taunton",
+   "action": "Zoning ban on data centers (no expiration) plus one-year (365-day) moratorium",
+   "summary": "City Council unanimously approved both on 2026-10-20; the moratorium was framed as legal backstop if the ban is challenged. Planning Board denied an exemption request from property owner VMD for 50 John Hancock Road because no permit application was pending.",
+   "status": "in effect",
+   "date": "2026-10-20",
+   "sources": [
+    {
+     "title": "Taunton City Council unanimously approves data center ban",
+     "outlet": "NBC 10 WJAR",
+     "date": "2026-10-20",
+     "url": "https://turnto10.com/news/local/taunton-city-council-unanimously-approves-data-center-ban-october-20-2026"
+    },
+    {
+     "title": "Taunton councilors ban data centers, approve moratorium",
+     "outlet": "WPRI",
+     "date": "2026-10-20",
+     "url": "https://www.wpri.com/news/local-news/se-mass/taunton-councilors-consider-data-center-moratorium/amp/"
+    }
+   ]
+  },
+  {
+   "id": "ma-northfield-moratorium-proposal",
+   "state": "MA",
+   "jurisdiction": "Town of Northfield",
+   "action": "Proposed 360-day data center moratorium bylaw",
+   "summary": "Planning Board held first hearing 2026-10-20 (Chair Margaret Riordan; members Victoria Luksha, Joe Graveline, Vice Chair Tammy Pelletier); expected to vote 2026-10-27 to forward to the 2026-11-19 Special Town Meeting.",
+   "status": "pending",
+   "date": "2026-10-20",
+   "sources": [
+    {
+     "title": "Northfield Planning Board reviews draft data center moratorium, ADU bylaws",
+     "outlet": "Greenfield Recorder",
+     "date": "2026-10-21",
+     "url": "https://recorder.com/2026/10/21/northfield-planning-board-reviews-bylaws/"
+    }
+   ]
+  },
+  {
+   "id": "ny-volney-no-moratorium-notice",
+   "state": "NY",
+   "jurisdiction": "Town of Volney (Oswego County)",
+   "action": "Town notice: no data center proposed, approved or under review; moratorium discussed but not adopted",
+   "summary": "Town issued a public notice (dated 10-20-2026 on site banner) clarifying that no data center project is proposed, approved or under review in Volney and that a temporary moratorium was only suggested during a Town Board discussion as proactive planning.",
+   "status": "no action",
+   "date": "2026-10-20",
+   "sources": [
+    {
+     "title": "No Data Center in Volney",
+     "outlet": "Town of Volney",
+     "date": "2026-10-20",
+     "url": "https://townofvolney.gov/news-and-notices/no-data-center-in-volney"
+    }
+   ]
+  },
+  {
+   "id": "ma-boston-zoning-ban-proposal",
+   "state": "MA",
+   "jurisdiction": "City of Boston",
+   "action": "Proposed Boston Zoning Code text amendment prohibiting data centers in all districts (Docket #1718)",
+   "summary": "Filed 2026-09-16 by Councilors Miniard Culpepper and Brian Worrell with nine co-offerors; defines 'Data Center' and bars it in every district, bars reclassification as office/warehouse/industrial, exempts accessory computing, allows existing facilities (e.g., Markley's ~30 MW Downtown Crossing site) to continue but restricts expansion. Committee on Planning, Development and Transportation (Chair Sharon Durkan) hearing held 2026-10-19. Requires Boston Zoning Commission approval to take effect.",
+   "status": "pending",
+   "date": "2026-10-19",
+   "sources": [
+    {
+     "title": "Boston city councilor pitches a citywide data center ban",
+     "outlet": "WBUR",
+     "date": "2026-09-18",
+     "url": "https://www.wbur.org/news/2026/09/18/boston-data-center-ban-proposal"
+    },
+    {
+     "title": "Data Centers Zoning Code Amendment (text)",
+     "outlet": "boston.gov",
+     "date": "2026-09-16",
+     "url": "https://www.boston.gov/sites/default/files/file/2026/10/Data%20Centers%20Zoning%20Code%20Amendment.pdf"
+    },
+    {
+     "title": "Public notice: Hearing on Docket #1718, data center zoning amendment",
+     "outlet": "boston.gov",
+     "date": "2026-10-19",
+     "url": "https://www.boston.gov/node/16629801"
+    }
+   ]
+  },
+  {
+   "id": "ny-plattsburgh-high-energy-use-laws",
+   "state": "NY",
+   "jurisdiction": "City of Plattsburgh (Clinton County)",
+   "action": "Local Law No. 1 of 2026 (high-energy-intensive uses land-use law, adopted 2026-06-17) and Local Law P-2 of 2026 (supplemental one-year moratorium on certain high energy use facilities including data centers, blockchain/AI validation, cloud computing, server farms and colocation)",
+   "summary": "Council unanimously adopted a land-use law on high-energy-intensive uses in June 2026; a supplemental temporary moratorium (Local Law P-2) was introduced 2026-08-20, referred to the county planning board, and set for public hearing and vote on 2026-10-15 while the city conducts a comprehensive zoning review.",
+   "status": "Local Law 1 in effect; Local Law P-2 vote scheduled 2026-10-15, outcome not verified",
+   "date": "2026-10-15",
+   "sources": [
+    {
+     "title": "Plattsburgh Common Council considering temporary moratorium on certain high energy use facilities",
+     "outlet": "WAMC",
+     "date": "2026-10-15",
+     "url": "https://www.wamc.org/news/2026-10-15/plattsburgh-common-council-considering-temporary-moratorium-on-certain-high-energy-use-facilities"
+    },
+    {
+     "title": "City of Plattsburgh considers moratorium on high energy computing facilities",
+     "outlet": "WAMC",
+     "date": "2026-09-02",
+     "url": "https://www.wamc.org/news/2026-09-02/city-of-plattsburgh-considers-moratorium-on-high-energy-computing-facilities"
+    }
+   ]
+  },
+  {
+   "id": "me-south-berwick-moratorium",
+   "state": "ME",
+   "jurisdiction": "Town of South Berwick",
+   "action": "180-day data center moratorium retroactive to 2026-07-14",
+   "summary": "Town Council voted 4-0 on 2026-10-13 for a 180-day moratorium applied retroactively to July 14; planning board lowered its proposed size threshold from 100,000 to 10,000 sq ft; no proposals known",
+   "status": "adopted",
+   "date": "2026-10-13",
+   "sources": [
+    {
+     "title": "South Berwick adopts data center moratorium",
+     "outlet": "Portland Press Herald",
+     "date": "2026-10-14",
+     "url": "https://www.pressherald.com/2026/10/14/south-berwick-adopts-data-center-moratorium/"
+    }
+   ]
+  },
+  {
+   "id": "ma-salem-ban",
+   "state": "MA",
+   "jurisdiction": "City of Salem",
+   "action": "Zoning ordinance defining and prohibiting data centers citywide",
+   "summary": "Filed by Mayor Dominick Pangallo in July 2026; City Council gave unanimous final approval at a Thursday meeting reported 2026-10-12 (likely 2026-10-08). Adds accessory-use exception (Councilor Ty Hapworth's language, passed with Councilors Lydia King and Jason Sydoriak opposed); strikes a Planning Board 2 MW threshold. Council calls it temporary pending a fuller definition.",
+   "status": "in effect",
+   "date": "2026-10-08",
+   "sources": [
+    {
+     "title": "Salem, Mass., Leaders Approve Data Center Ban",
+     "outlet": "The Salem News via GovTech",
+     "date": "2026-10-12",
+     "url": "https://www.govtech.com/artificial-intelligence/salem-mass-leaders-approve-data-center-ban"
+    },
+    {
+     "title": "Salem zoning board rejects developer's plan for data center as mayor seeks to ban them outright",
+     "outlet": "GBH News",
+     "date": "2026-09-16",
+     "url": "https://www.wgbh.org/news/local/2026-09-16/salem-zoning-board-rejects-developers-plan-for-data-center-as-mayor-seeks-to-ban-them-outright"
+    }
+   ]
+  },
+  {
+   "id": "ma-easthampton-moratorium",
+   "state": "MA",
+   "jurisdiction": "City of Easthampton",
+   "action": "Proposed 18-month data center moratorium (zoning ordinance amendment)",
+   "summary": "Planning Board unanimously recommended after a 2026-09-15 joint hearing; Planning Director Allyson Manuel reported to City Council 2026-10-01; council still considering as of 2026-10-08. Exempts accessory server rooms under 2,500 sq ft.",
+   "status": "pending",
+   "date": "2026-10-08",
+   "sources": [
+    {
+     "title": "Easthampton considers moratorium on data centers",
+     "outlet": "WWLP",
+     "date": "2026-10-08",
+     "url": "https://www.wwlp.com/news/local-news/hampshire-county/easthampton-considers-moratorium-on-data-centers/amp/"
+    },
+    {
+     "title": "Zoning Ordinance Amendment: Data Center Moratorium (Easthampton)",
+     "outlet": "WWLP (document)",
+     "date": "2026-10",
+     "url": "https://www.wwlp.com/wp-content/uploads/sites/26/2026/10/Zoning-Ordinance-Amendment-Data-Center-Moratorium.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ny-chateaugay-moratorium-drafting",
+   "state": "NY",
+   "jurisdiction": "Town of Chateaugay (Franklin County)",
+   "action": "Town Board agreed to draft a one-year moratorium banning data centers",
+   "summary": "In response to the stalled New York GreenCloud project (up to 15 MW, below the state threshold), the Town Board agreed to draft a one-year moratorium that would ban data centers in town.",
+   "status": "pending",
+   "date": "2026-10-07",
+   "sources": [
+    {
+     "title": "A Plattsburgh man planned a data center in Chateaugay. Locals are pushing back",
+     "outlet": "NCPR via WAMC",
+     "date": "2026-10-07",
+     "url": "https://www.wamc.org/news/2026-10-07/a-plattsburgh-man-planned-a-data-center-in-chateaugay-locals-are-pushing-back"
+    }
+   ]
+  },
+  {
+   "id": "me-portland-regulation-consideration",
+   "state": "ME",
+   "jurisdiction": "City of Portland",
+   "action": "Housing & Economic Development Committee considering resolution to draft data center regulations",
+   "summary": "Committee chaired by Councilor Pious Ali took up a draft resolution on 2026-10-06 that would start a planning board review of data center zoning; Ali said he supports an outright ban; Press Herald listed Bangor, Brunswick, Gorham, Gray, Saco, Sanford, Scarborough and Westbrook as having approved temporary bans since May 2026",
+   "status": "under consideration",
+   "date": "2026-10-06",
+   "sources": [
+    {
+     "title": "Portland could be the next Maine city to regulate data centers",
+     "outlet": "Portland Press Herald",
+     "date": "2026-10-06",
+     "url": "https://www.pressherald.com/2026/10/06/portland-could-be-the-next-maine-city-to-regulate-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "ny-lansing-moratorium-withdrawn-and-ban-drafting",
+   "state": "NY",
+   "jurisdiction": "Town of Lansing (Tompkins County)",
+   "action": "Town Board voted 3-2 on 2026-11-18 for a zoning amendment barring data centers and cryptocurrency mines (public hearing 2026-11-17); a TeraWulf landowner protest petition may raise the required vote to four",
+   "summary": "After a public hearing on 2026-11-17 at Lansing Middle School, the Town Board voted 3-2 on 2026-11-18 for a zoning amendment that defines data centers and cryptocurrency mines without listing them as permitted uses. A landowner protest submitted at the hearing by a TeraWulf representative, with signers representing nearly a third of Lansing's land, could raise the threshold to four votes if it qualifies under New York Town Law; as of 2026-11-19 the town had not announced a determination. If the protest does not qualify, the law must be filed with the state before taking effect.",
+   "status": "pending (passed 3-2; protest petition determination pending)",
+   "date": "2026-11-18",
+   "sources": [
+    {
+     "title": "Lansing moves toward data center ban as TeraWulf debate reaches turning point",
+     "outlet": "FingerLakes1.com",
+     "date": "2026-10-02",
+     "url": "https://www.fingerlakes1.com/2026/10/02/lansing-moves-toward-data-center-ban-as-terawulf-debate-reaches-turning-point/"
+    },
+    {
+     "title": "TeraWulf AI data center set to proceed construction without yearlong delay",
+     "outlet": "The Ithacan",
+     "date": "2025-11-20",
+     "url": "https://theithacan.org/64667/news/terawulf-ai-data-center-set-to-proceed-construction-without-yearlong-delay/"
+    },
+    {
+     "title": "Lansing Data Center Ban Hinges on Landowner Protest",
+     "outlet": "The Energy Mag",
+     "date": "2026-11-19",
+     "url": "https://www.theenergymag.com/news/market-news/lansing-data-center-landowner-protest"
+    },
+    {
+     "title": "Lansing Town Board votes yes on data center ban, TeraWulf submits protest petition",
+     "outlet": "607 News Now",
+     "date": "2026-11-19",
+     "url": "https://607newsnow.com/news/258852-lansing-town-board-votes-___-on-data-center-ban-after-residents-pack-lansing-middle-school-auditorium-for-public-hearing/"
+    },
+    {
+     "title": "No data centers in Lansing after town board approves ban",
+     "outlet": "WBNG",
+     "date": "2026-11-19",
+     "url": "https://www.wbng.com/2026/11/19/no-data-centers-lansing-after-town-board-approves-ban/"
+    },
+    {
+     "title": "Lansing sets Nov. 17 public meeting on proposed data center ban",
+     "outlet": "FingerLakes1.com",
+     "date": "2026-10-30",
+     "url": "https://www.fingerlakes1.com/2026/10/30/lansing-sets-nov-17-public-meeting-on-proposed-data-center-ban/"
+    }
+   ]
+  },
+  {
+   "id": "ma-leominster-moratorium",
+   "state": "MA",
+   "jurisdiction": "City of Leominster",
+   "action": "One-year moratoria on data centers and on battery storage sites",
+   "summary": "City Council voted 8-0 on each (Ward 5 Councilor Carrie Noseworthy absent) on 2026-09-28; in effect until 2027-07-31. Petition introduced by Council President Claire Freda.",
+   "status": "in effect",
+   "date": "2026-09-28",
+   "sources": [
+    {
+     "title": "MA City Approves One-Year Moratorium on Data Centers, Battery Storage Sites",
+     "outlet": "MassLive via Fire Engineering",
+     "date": "2026-09-30",
+     "url": "https://www.fireengineering.com/?p=729806"
+    }
+   ]
+  },
+  {
+   "id": "ny-ilion-2mw-moratorium-tabled",
+   "state": "NY",
+   "jurisdiction": "Village of Ilion (Herkimer County)",
+   "action": "Proposed one-year moratorium on commercial projects drawing 2 MW or more from the village utility",
+   "summary": "Village Board, reshaped after a June 2026 write-in mayoral win driven by data center opposition, held a 2026-09-28 public hearing on a one-year moratorium covering commercial projects of 2 MW or more and tabled the vote for further research; Herkimer County IDA and Turin Management argued the threshold would block any redevelopment of the Remington site.",
+   "status": "pending (tabled)",
+   "date": "2026-09-28",
+   "sources": [
+    {
+     "title": "How Data Center Angst Upended a New York Factory Village",
+     "outlet": "syracuse.com via GovTech",
+     "date": "2026-10-12",
+     "url": "https://www.govtech.com/artificial-intelligence/how-data-center-angst-upended-a-new-york-factory-village"
+    }
+   ]
+  },
+  {
+   "id": "ma-dpu-26-dc-directive",
+   "state": "MA",
+   "jurisdiction": "Massachusetts Department of Public Utilities",
+   "action": "Directive to Electric Distribution Companies regarding data center interconnection requests (D.P.U. 26-DC)",
+   "summary": "Orders Eversource, National Grid and Unitil to file by 2026-10-23: all queued loads above 25 MW by facility type; all data center requests above 1 MW with queue position, status, cost and timeline; measures (fees, deposits) to remove speculative projects; queue attrition data; how they will verify legitimacy of 25 MW+ data centers; and steps to require data centers to bring their own clean energy for 100% of demand.",
+   "status": "in effect",
+   "date": "2026-09-24",
+   "sources": [
+    {
+     "title": "Directive to the Electric Distribution Companies Regarding Data Center Interconnection Requests",
+     "outlet": "mass.gov (DPU)",
+     "date": "2026-09-24",
+     "url": "https://www.mass.gov/doc/directive-to-the-electric-distribution-companies-regarding-data-center-interconnection-requests/download"
+    }
+   ]
+  },
+  {
+   "id": "ny-psc-26-e-0045-energize-ny-large-load",
+   "state": "NY",
+   "jurisdiction": "New York Public Service Commission",
+   "action": "Case 26-E-0045, Energize NY Development: large-load interconnection, cost allocation and tariff reform; SEQRA positive declaration and draft GEIS scope under EO 62",
+   "summary": "Instituted 2026-02-12 to make data centers and other large loads pay for grid costs they cause or supply their own energy (comments 2026-04-13, replies 2026-05-13, technical conference by end of 2026, staff white paper by 2027-02-12). On 2026-09-17 the PSC issued a SEQRA positive declaration and draft GEIS scope for data center/large-load interconnections, comments due 2026-10-20.",
+   "status": "open proceeding",
+   "date": "2026-09-17",
+   "sources": [
+    {
+     "title": "NYPSC Institutes Proceeding on Large-Load Interconnection Reform",
+     "outlet": "Harris Beach Murtha",
+     "date": "2026-02-19",
+     "url": "https://www.harrisbeachmurtha.com/insights/nypsc-institutes-proceeding-on-large-load-interconnection-reform/"
+    },
+    {
+     "title": "Governor Hochul Announces PSC Proceeding on Her Plan to Ensure Data Centers Pay Their Fair Share for Energy Grid Upgrades",
+     "outlet": "LongIsland.com",
+     "date": "2026-02-12",
+     "url": "https://www.longisland.com/news/02-12-26/governor-hochul-announces-psc-proceeding-on-her-plan-to-ensure-data-centers-pay-their-fair-share-for-energy-grid-upgrades.html"
+    },
+    {
+     "title": "PSC Adopts Draft Scope for Environmental Review of Data Centers and Large Electric Loads",
+     "outlet": "NYS Department of Public Service (press release)",
+     "date": "2026-09-17",
+     "url": "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+    },
+    {
+     "title": "New York Takes Initial Actions Required Under Data Center Moratorium; Issues Scope",
+     "outlet": "White & Case",
+     "date": "2026-10-05",
+     "url": "https://www.whitecase.com/insight-alert/new-york-takes-initial-actions-required-under-data-center-moratorium-issues-scope"
+    }
+   ]
+  },
+  {
+   "id": "ny-psc-geis-positive-declaration-draft-scope",
+   "state": "NY",
+   "jurisdiction": "New York Public Service Commission",
+   "action": "SEQRA positive declaration and Draft Scope for Generic Environmental Impact Statement on data centers and large electric loads (Case 26-E-0045)",
+   "summary": "PSC issued a positive declaration under SEQRA and a Draft Scope for a GEIS assessing impacts of building and operating data centers and other large loads and of proposed interconnection/cost-allocation reforms (air, water, groundwater, health, disadvantaged communities, agriculture, noise, community character, etc.). Public comments on the Draft Scope were due 2026-10-20; Commission to adopt a Final Scope; GEIS completion ends the EO 62 moratorium and is anticipated to take up to one year.",
+   "status": "Pending",
+   "date": "2026-09-17",
+   "sources": [
+    {
+     "title": "PSC Adopts Draft Scope for Environmental Review of Data Centers and Large Electric Loads (press release 26085)",
+     "outlet": "NYS Department of Public Service",
+     "date": "2026-09-17",
+     "url": "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+    },
+    {
+     "title": "PSC bulletin: Draft Scope for GEIS, Case 26-E-0045",
+     "outlet": "NYS Department of Public Service (GovDelivery)",
+     "date": "2026-09-17",
+     "url": "https://content.govdelivery.com/accounts/NYSDPSPO/bulletins/42b48ad"
+    },
+    {
+     "title": "New York takes initial actions required under data center moratorium, issues scope",
+     "outlet": "White & Case",
+     "date": "2026-10-05",
+     "url": "https://www.whitecase.com/insight-alert/new-york-takes-initial-actions-required-under-data-center-moratorium-issues-scope"
+    }
+   ]
+  },
+  {
+   "id": "ny-massena-moratorium-rejected",
+   "state": "NY",
+   "jurisdiction": "Town of Massena (St. Lawrence County)",
+   "action": "Proposed six-month data center moratorium rejected 3-2",
+   "summary": "Town Board voted 3-2 against a six-month moratorium on data center development while the NYDIG/NCCS 635 MW expansion at the former Alcoa East site advances.",
+   "status": "rejected",
+   "date": "2026-09-16",
+   "sources": [
+    {
+     "title": "Massena town board votes down data center moratorium",
+     "outlet": "WWNY via WCAX",
+     "date": "2026-09-17",
+     "url": "https://www.wcax.com/2026/09/17/massena-town-board-votes-down-data-center-moratorium/?outputType=amp"
+    }
+   ]
+  },
+  {
+   "id": "me-bucksport-moratorium-consideration",
+   "state": "ME",
+   "jurisdiction": "Town of Bucksport",
+   "action": "Council regulatory review committee voted to weigh a data center moratorium",
+   "summary": "On 2026-09-10 the council's regulatory review committee voted to bring a possible moratorium to an upcoming council meeting; no data center has been proposed, though a 2025 state-funded plan identified a data center as a potential reuse of the former Verso mill site (owned by Whole Oceans); councilors split between a moratorium and an ordinance",
+   "status": "under consideration",
+   "date": "2026-09-10",
+   "sources": [
+    {
+     "title": "An industry-loving Maine town splits on regulating data centers",
+     "outlet": "Bangor Daily News",
+     "date": "2026-09-10",
+     "url": "https://www.bangordailynews.com/2026/09/10/hancock/hancock-government/bucksport-maine-regulating-data-centers"
+    }
+   ]
+  },
+  {
+   "id": "ct-trumbull-moratorium-2026",
+   "state": "CT",
+   "jurisdiction": "Town of Trumbull (Town Council)",
+   "action": "Two-year moratorium on establishment and development of new data centers",
+   "summary": "Passed by Town Council 2026-09-09; does not cover upgrades to the existing 80 Merritt Blvd facility. A separate one-year moratorium that would have limited expansion was rejected by the Planning and Zoning Commission.",
+   "status": "in effect",
+   "date": "2026-09-09",
+   "sources": [
+    {
+     "title": "Trumbull could become home to one of CT's first AI data centers, despite new 2-year moratorium",
+     "outlet": "CT Mirror (from Connecticut Public)",
+     "date": "2026-09-11",
+     "url": "https://ctmirror.org/2026/09/11/trumbull-ai-data-center-moratorium/"
+    },
+    {
+     "title": "New England's old buildings and old data centers could be upgraded to handle AI computing",
+     "outlet": "Connecticut Public (via Vermont Public)",
+     "date": "2026-10-23",
+     "url": "https://www.vermontpublic.org/2026-10-23/new-englands-old-buildings-and-old-data-centers-could-be-upgraded-to-handle-ai-computing"
+    }
+   ]
+  },
+  {
+   "id": "ct-cornwall-prohibition-proposal-2026",
+   "state": "CT",
+   "jurisdiction": "Town of Cornwall (Planning and Zoning Commission)",
+   "action": "Proposed zoning amendment prohibiting BESS and data centers (new Section 4.8 Prohibited Uses)",
+   "summary": "Town planner memo dated 2026-08-11 (updated 2026-09-08) proposes defining data centers and listing them as a prohibited use; commissioners present on 2026-08-11 unanimously supported an outright prohibition. Adoption not confirmed in fetched documents.",
+   "status": "proposed",
+   "date": "2026-09-08",
+   "sources": [
+    {
+     "title": "Cornwall BESS and Data Centers PROHIBITION Sept 2026 (P&Z memorandum)",
+     "outlet": "Town of Cornwall",
+     "date": "2026-09-08",
+     "url": "https://cornwallct.org/wp-content/uploads/2026/09/Cornwall-BESS-and-Data-Centers-PROHIBITION-Sept-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ma-eo-658",
+   "state": "MA",
+   "jurisdiction": "Commonwealth of Massachusetts (Governor)",
+   "action": "Executive Order No. 658, 'Establishing Requirements for Responsible Data Center Development and Operations in Massachusetts to Protect and Support Ratepayers, Communities, and the Environment'",
+   "summary": "For data centers with peak demand above 25 MW (and expansions adding 25 MW+): state agencies may not issue permits without conformance to the June 2026 Framework and a community benefits agreement with the host community reviewed by OEJE; bars NDAs between agencies and developers; directs DPU to finish large-load rate schedules and EDCs to clear speculative queue projects; requires procurement of new clean energy equal to annual consumption or payment into a Ratepayer Protection Fund (MassDEP to set alternative compliance mechanism by 2026-12-31); EEA/EOED municipal guidance due 2026-12-31; annual reporting. Healey: 'Unless a community says yes to a data center, we are saying no.'",
+   "status": "in effect",
+   "date": "2026-09-08",
+   "sources": [
+    {
+     "title": "No. 658: Establishing Requirements for Responsible Data Center Development and Operations in Massachusetts",
+     "outlet": "mass.gov",
+     "date": "2026-09-08",
+     "url": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+     "title": "Governor Healey: No Data Centers Without Local Approval",
+     "outlet": "mass.gov",
+     "date": "2026-09-08",
+     "url": "https://mass.gov/news/governor-healey-no-data-centers-without-local-approval"
+    },
+    {
+     "title": "Massachusetts Issues Guidance on Data Center Development Under Executive Order 658",
+     "outlet": "Sheppard Mullin",
+     "date": "2026-09-18",
+     "url": "https://www.sheppard.com/insights/blogs/massachusetts-issues-guidance-on-data-center-development-under-executive-order-658"
+    }
+   ]
+  },
+  {
+   "id": "ma-greenfield-moratorium",
+   "state": "MA",
+   "jurisdiction": "City of Greenfield",
+   "action": "365-day data center moratorium (Zoning Code Sec. 7.20), extendable 180 days",
+   "summary": "Sponsored by Precinct 7 Councilor Sarah Bolduc. Planning Board recommended 4-1 and Economic Development Committee 4-0 (2026-09-08); full City Council vote was scheduled for the following week. Defines data centers (hyperscale, enterprise/colocation, edge/micro, fractional) with a 25%-of-floor-area test.",
+   "status": "under review",
+   "date": "2026-09-08",
+   "sources": [
+    {
+     "title": "Greenfield City Council to consider data center moratorium following governor's order",
+     "outlet": "Greenfield Recorder",
+     "date": "2026-09-09",
+     "url": "https://recorder.com/2026/09/09/greenfield-city-council-to-consider-data-center-moratorium-following-governors-order/"
+    },
+    {
+     "title": "Greenfield Data Center Moratorium ordinance text",
+     "outlet": "Greenfield Recorder (document)",
+     "date": "2026-09",
+     "url": "https://recorder.com/wp-content/uploads/2026/09/Data-Center-Moratorium.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nh-nottingham-moratorium",
+   "state": "NH",
+   "jurisdiction": "Town of Nottingham",
+   "action": "12-month moratorium on data center development",
+   "summary": "Planning Board unanimously advanced a 12-month temporary ordinance (2026-07-01) to study land use, environmental, infrastructure and fiscal impacts and allow permanent zoning changes; voters approved it 1,335-143 at a special town meeting vote on 2026-09-08. Official: Drew Stevens, Planning Board chair.",
+   "status": "in effect",
+   "date": "2026-09-08",
+   "sources": [
+    {
+     "title": "Nottingham voters overwhelmingly approve moratorium on data centers",
+     "outlet": "WSHU (NHPR / New England News Collaborative)",
+     "date": "2026-09-09",
+     "url": "https://www.wshu.org/2026-09-09/nottingham-voters-approve-moratorium-data-centers-nh-newhampshire"
+    },
+    {
+     "title": "Nottingham's 12-month moratorium on data center construction heads to a town vote",
+     "outlet": "NHPR",
+     "date": "2026-07-03",
+     "url": "https://www.nhpr.org/environment/2026-07-03/nottingham-data-center-moratorium-town-meeting-nh"
+    }
+   ]
+  },
+  {
+   "id": "ma-northampton-moratorium",
+   "state": "MA",
+   "jurisdiction": "City of Northampton",
+   "action": "Proposed 365-day data center moratorium (Ordinance 26.125) with optional 180-day extension, plus joint study committee",
+   "summary": "Sponsored by Council President Rachel Maiore, Ward 3 Councilor Laurie Loisel and Ward 1 Councilor Gwen Nabad; discussed 2026-09-03 and referred to Planning Board and Legislative Matters Committee (joint meeting 2026-09-24). Resolution with Mayor Gina-Louise Sciarra creates a 10-member committee reporting by 2027-04-01. Prompted in part by the December 2026 closure of the Coca-Cola plant on Industrial Drive. Final vote not confirmed.",
+   "status": "pending",
+   "date": "2026-09-03",
+   "sources": [
+    {
+     "title": "Northampton to hold public hearing on year-long AI data center moratorium",
+     "outlet": "Daily Hampshire Gazette",
+     "date": "2026-09-08",
+     "url": "https://gazettenet.com/?p=482474"
+    },
+    {
+     "title": "Northampton City Council considers data center moratorium",
+     "outlet": "The Reminder",
+     "date": "2026-09-10",
+     "url": "https://thereminder.com/?p=103766"
+    },
+    {
+     "title": "As Coca-Cola plant closes, Northampton weighs rules for AI data centers",
+     "outlet": "Daily Hampshire Gazette",
+     "date": "2026-08-21",
+     "url": "https://gazettenet.com/2026/08/21/as-coca-cola-plant-closes-northampton-weighs-rules-for-ai-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "nh-ayotte-statewide-moratorium-pledge",
+   "state": "NH",
+   "jurisdiction": "State of New Hampshire (Governor)",
+   "action": "Governor's pledge to propose a multi-year statewide data center moratorium in the 2027 budget",
+   "summary": "Gov. Kelly Ayotte said 2026-08-20 at the Rotary Club of Portsmouth that she now supports a moratorium; on 2026-09-02 she said she opposes 'putting any data center in the state' and will include a likely multi-year moratorium in her next budget proposal (effective no earlier than July 2027). Senate President Sharon Carson (R-Londonderry) said 2026-09-17 the Senate would explore legislation; House Democrats announced 2026-09-02 they will file a 24-month statewide moratorium for 2027. Ayotte won reelection 2026-11-03.",
+   "status": "proposed",
+   "date": "2026-09-02",
+   "sources": [
+    {
+     "title": "Ayotte says she now supports a moratorium on data centers",
+     "outlet": "NHPR (Portsmouth Herald / Granite State News Collaborative)",
+     "date": "2026-08-21",
+     "url": "https://www.nhpr.org/politics/2026-08-21/data-centers-ayotte-supports-moratorium-datacenters-nh"
+    },
+    {
+     "title": "Ayotte opposes potential Bow data center, plans to propose statewide moratorium",
+     "outlet": "NHPR",
+     "date": "2026-09-02",
+     "url": "https://www.nhpr.org/nh-news/2026-09-02/ayotte-opposes-potential-bow-data-center-plans-to-propose-moratorium-on-data-centers-in-state"
+    },
+    {
+     "title": "In policy shift, Republicans say they'll pursue a moratorium on AI data centers in NH",
+     "outlet": "NHPR (Concord Monitor / Granite State News Collaborative)",
+     "date": "2026-09-18",
+     "url": "https://www.nhpr.org/politics/2026-09-18/datacenters-nh-republicans-moratorium-ai-data-centers"
+    },
+    {
+     "title": "Ayotte secures reelection, providing a rare bright spot for NH Republicans",
+     "outlet": "NHPR",
+     "date": "2026-11-04",
+     "url": "https://nhpr.org/nh-news/2026-11-04/governor-nh-newhampshire-election-ayotte"
+    }
+   ]
+  },
+  {
+   "id": "ma-new-bedford-ordinance-proposal",
+   "state": "MA",
+   "jurisdiction": "City of New Bedford",
+   "action": "Mayor's proposed zoning amendment: temporary ban / special permit and mayoral approval for data centers",
+   "summary": "Mayor Jon Mitchell filed with City Council on 2026-09-01 (agenda 2026-09-10) an amendment revising the data center definition and ending by-right status under 2024 zoning; Globe (Sept 24) describes it as requiring a ZBA special permit and mayoral approval, awaiting council action.",
+   "status": "pending",
+   "date": "2026-09-01",
+   "sources": [
+    {
+     "title": "New Bedford Mayor Proposes Temporary Ban on New Data Centers Amid AI Boom",
+     "outlet": "WBSM",
+     "date": "2026-09-08",
+     "url": "https://wbsm.com/new-bedford-data-center-ban-mitchell/"
+    },
+    {
+     "title": "Massachusetts officials set limits on AI data centers to protect water and energy resources",
+     "outlet": "Boston Globe",
+     "date": "2026-09-24",
+     "url": "https://www.bostonglobe.com/2026/09/24/metro/data-centers-massachusetts-pushback/"
+    }
+   ]
+  },
+  {
+   "id": "ct-new-haven-moratorium-2026",
+   "state": "CT",
+   "jurisdiction": "City of New Haven (Board of Alders)",
+   "action": "12-month moratorium on new data centers and conversions",
+   "summary": "Ordinance introduced by Alder Richard Furlow bars city departments from accepting or approving applications for new data centers or conversions for 12 months while an Economic Development working group recommends zoning standards within six months; reviewed by City Plan Commission 2026-07-15; CT Mirror reports it passed in September 2026 with an exemption for the existing quantum computing hub.",
+   "status": "in effect",
+   "date": "2026-09",
+   "sources": [
+    {
+     "title": "New Haven weighs 12-month moratorium on data center development",
+     "outlet": "Hartford Business Journal",
+     "date": "2026-07",
+     "url": "https://hartfordbusiness.com/article/new-haven-weighs-12-month-moratorium-on-data-center-development/"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  },
+  {
+   "id": "ct-west-haven-moratorium-2026",
+   "state": "CT",
+   "jurisdiction": "City of West Haven",
+   "action": "One-year moratorium on data centers",
+   "summary": "Reported as a one-year moratorium in Connecticut Public/CT Mirror (Sept. 2026) and listed among towns with pauses by NBC Connecticut (Oct. 2026); no primary document or vote date retrieved.",
+   "status": "in effect",
+   "date": "2026-09",
+   "sources": [
+    {
+     "title": "Trumbull could become home to one of CT's first AI data centers, despite new 2-year moratorium",
+     "outlet": "CT Mirror (from Connecticut Public)",
+     "date": "2026-09-11",
+     "url": "https://ctmirror.org/2026/09/11/trumbull-ai-data-center-moratorium/"
+    },
+    {
+     "title": "Bipartisan calls grow for temporary statewide ban on new data centers",
+     "outlet": "NBC Connecticut",
+     "date": "2026-10-23",
+     "url": "https://www.nbcconnecticut.com/news/local/bipartisan-calls-grow-for-temporary-statewide-ban-on-new-data-centers/3787983/"
+    }
+   ]
+  },
+  {
+   "id": "vt-morristown-moratorium",
+   "state": "VT",
+   "jurisdiction": "Town of Morristown",
+   "action": "Two-year interim moratorium on data centers and other 'high-impact' uses",
+   "summary": "Selectboard unanimously approved a two-year moratorium on data centers and other high-impact uses (defined to include more than 10 MW of power, 57,600 gallons of water per day, or more than 70 dB persistent noise) while the town writes new zoning. No data center had been proposed. Reported as the third Vermont community to adopt such a prohibition. Official: Don McDowell, Selectboard chair.",
+   "status": "approved",
+   "date": "2026-09",
+   "sources": [
+    {
+     "title": "Absent State Action, Vermont Towns Move to Block Data Centers",
+     "outlet": "Seven Days",
+     "date": "2026-09-09",
+     "url": "https://www.sevendaysvt.com/?p=217007"
+    }
+   ]
+  },
+  {
+   "id": "ny-orangetown-6mo-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of Orangetown (Rockland County)",
+   "action": "Six-month moratorium on new data center and battery energy storage applications",
+   "summary": "Town Board approved a six-month pause on new data center and BESS applications after hiring AKRF in June 2026 to study zoning changes; the moratorium exempts DataBank's pending Phase II application already before the Planning Board.",
+   "status": "in effect",
+   "date": "2026-08-25",
+   "sources": [
+    {
+     "title": "Orangetown board approves moratorium on new data center applications",
+     "outlet": "News 12",
+     "date": "2026-08-25",
+     "url": "https://newjersey.news12.com/orangetown-board-approves-moratorium-on-new-data-center-applications"
+    },
+    {
+     "title": "Hudson Valley residents dissatisfied with data center moratorium",
+     "outlet": "WAMC Northeast Public Radio",
+     "date": "2026-08-27",
+     "url": "https://www.wamc.org/news/2026-08-27/hudson-valley-residents-dissatisfied-with-data-center-moratorium"
+    },
+    {
+     "title": "Orangetown Considers Data Center Moratorium as Demand for AI Infrastructure Grows",
+     "outlet": "Real Estate In-Depth (HGAR)",
+     "date": "2026-06-11",
+     "url": "https://www.hgar.com/orangetown-considers-data-center-moratorium-as-demand-for-ai-infrastructure-grows"
+    }
+   ]
+  },
+  {
+   "id": "ny-auburn-resolutions",
+   "state": "NY",
+   "jurisdiction": "City of Auburn (Cayuga County)",
+   "action": "Council Resolution 74 (2026-07-09) urging the Governor to sign the Responsible Data Center Development Act; Council Resolution 93 (considered 2026-08-20) for a 12-month local moratorium on new data storage facilities",
+   "summary": "Council unanimously urged Hochul to sign the state moratorium bill on 2026-07-09 and then took up a 12-month local moratorium (Resolution 93) on 2026-08-20 that would bar city bodies from accepting or processing data storage facility applications; the city's planning director noted the 2010 comprehensive plan and 2018 zoning did not anticipate data centers. Outcome of the Aug 20 vote not verified.",
+   "status": "Resolution 74 adopted; Resolution 93 outcome not verified",
+   "date": "2026-08-20",
+   "sources": [
+    {
+     "title": "Auburn City Council to consider local data center moratorium, nearly $1 million clean energy grant",
+     "outlet": "FingerLakes1.com",
+     "date": "2026-08-20",
+     "url": "https://www.fingerlakes1.com/2026/08/20/auburn-city-council-to-consider-local-data-center-moratorium-nearly-1-million-clean-energy-grant/"
+    },
+    {
+     "title": "Auburn council backs statewide data center moratorium as Hochul freezes projects",
+     "outlet": "CNY Signal",
+     "date": "2026-07-15",
+     "url": "https://cnysignal.com/auburn-council-data-center-moratorium-hochul-freeze/"
+    }
+   ]
+  },
+  {
+   "id": "nh-sb439",
+   "state": "NH",
+   "jurisdiction": "State of New Hampshire",
+   "action": "SB 439, relative to municipal data center zoning — died on the table",
+   "summary": "Introduced by Sen. Debra Altschiller (D-Stratham) with statewide setbacks, noise limits, commercial/industrial zoning limits and utility capacity proof; Senate amended and passed 16-8 on 2026-01-29. House committee amendment (Reps. Diane Pauer and Keith Ammon) would have barred towns from regulating data centers more restrictively than other uses in the same district and made them a by-right use in commercial/industrial zones (committee 11-9, 2026-05-05). House laid it on the table 304-11 on 2026-05-14; died on the table when the session ended 2026-08-19.",
+   "status": "died on the table",
+   "date": "2026-08-19",
+   "sources": [
+    {
+     "title": "SB439 bill status and docket",
+     "outlet": "New Hampshire General Court",
+     "date": "2026-08-19",
+     "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1435"
+    },
+    {
+     "title": "Bill would forbid NH towns from enacting regulations specific to data centers",
+     "outlet": "NHPR (New Hampshire Bulletin)",
+     "date": "2026-05-07",
+     "url": "https://www.nhpr.org/nh-news/2026-05-07/data-centers-nh-bill-local-regulations"
+    },
+    {
+     "title": "As Nottingham continues to address backlash to data center proposal, what does NH law say?",
+     "outlet": "NHPR",
+     "date": "2026-06-02",
+     "url": "https://www.nhpr.org/nh-news/2026-06-02/nottingham-data-center-proposal-nh-stand-data-centers-laws-regulations-ai"
+    }
+   ]
+  },
+  {
+   "id": "nh-rochester-zoning",
+   "state": "NH",
+   "jurisdiction": "City of Rochester",
+   "action": "Ordinance amendment defining data centers and restricting them to the Recycling Industrial District by conditional use permit",
+   "summary": "Would define 'data center' and a 'hyperscale' category, prohibit data centers in all zoning districts except the Recycling Industrial District (12 parcels, seven owned by Waste Management including Turnkey Landfill), and require a conditional use permit and Planning Board site plan approval there. Planning Board endorsed 2026-08-17; City Council public hearing 2026-08-18 with a council vote scheduled for 2026-09-01. No data center proposal was before the city. Officials: Mayor Chuck Grassie; City Manager Katie Ambrose; Councilor Don Hamann; Planning Board chair Mark Collopy.",
+   "status": "pending (final adoption not confirmed)",
+   "date": "2026-08-18",
+   "sources": [
+    {
+     "title": "City Council Holds Public Hearing to Discuss Data Centers in Rochester, Considers Amendments to City Ordinances",
+     "outlet": "City of Rochester, NH (The Rochester Post)",
+     "date": "2026-08-20",
+     "url": "https://news.rochesternh.gov/city-council-holds-public-hearing-to-discuss-data-centers-in-rochester-considers-amendments-to-city-ordinances/"
+    },
+    {
+     "title": "Rochester residents voice opposition to data centers",
+     "outlet": "NHPR (Foster's Daily Democrat / Granite State News Collaborative)",
+     "date": "2026-08-20",
+     "url": "https://www.nhpr.org/nh-news/2026-08-20/data-centers-rochester-public-opposes-datacenters-nh"
+    },
+    {
+     "title": "Rochester looks to block data centers with zoning law. Will it work?",
+     "outlet": "NH Business Review (Foster's Daily Democrat)",
+     "date": "2026-08-17",
+     "url": "https://www.nhbr.com/?p=193907"
+    }
+   ]
+  },
+  {
+   "id": "me-eastport-moratorium",
+   "state": "ME",
+   "jurisdiction": "City of Eastport",
+   "action": "180-day moratorium on data centers (land, underwater or submerged) plus Planning Board recommendation for permanent ban",
+   "summary": "City Council unanimously adopted a 180-day moratorium on 2026-08-12 covering facilities on land, underwater or partially submerged; Planning Board on 2026-08-24 unanimously recommended a citizen-initiated permanent ban expanded to all zoning districts and recommended rejecting a voter-approval ordinance found unlawful by city counsel; council consideration set for 2026-09-09",
+   "status": "moratorium in effect; permanent ban pending",
+   "date": "2026-08-12",
+   "sources": [
+    {
+     "title": "Eastport Council unanimously adopts moratorium on DeepGreen underwater data center proposal",
+     "outlet": "The Maine Monitor",
+     "date": "2026-08-13",
+     "url": "https://themainemonitor.org/eastport-adopts-moratorium-underwater-data-center-proposal/"
+    },
+    {
+     "title": "Eastport Planning Board recommends city adopt ordinance to permanently ban data centers",
+     "outlet": "The Maine Monitor",
+     "date": "2026-08-26",
+     "url": "https://themainemonitor.org/eastport-planning-board-recommends-banning-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "ny-islip-18mo-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of Islip (Suffolk County)",
+   "action": "18-month moratorium on new data center facilities",
+   "summary": "Islip Town Board adopted an 18-month ban on new data centers, the second Long Island town after Brookhaven. News 12 reports passage on Tuesday 2026-08-11; Fire Island News (2026-07-24) reported Islip approved its moratorium on 2026-07-14 with Supervisor Angie Carpenter the sole no vote. Dates conflict; both recorded.",
+   "status": "in effect",
+   "date": "2026-08-11",
+   "sources": [
+    {
+     "title": "Town of Islip approves 18-month ban on new data centers",
+     "outlet": "News 12 Long Island",
+     "date": "2026-08-12",
+     "url": "https://longisland.news12.com/2026/08/12/town-of-islip-approves-18-month-ban-on-new-data-centers/5cLcS6GGkBbkzPxp55Kx9u"
+    },
+    {
+     "title": "Brookhaven approves 18-month data center moratorium after marathon hearing",
+     "outlet": "Fire Island News",
+     "date": "2026-07-24",
+     "url": "https://www.fireislandnews.com/suffolk-county/brookhaven-approves-18-month-data-center-moratorium-after-marathon-hearing/"
+    }
+   ]
+  },
+  {
+   "id": "me-sanford-moratorium",
+   "state": "ME",
+   "jurisdiction": "City of Sanford",
+   "action": "Emergency 91-day data center moratorium (2026-05-19) extended 180 days (2026-08-04)",
+   "summary": "Unanimous council votes; pauses acceptance, approval or issuance of permits for large-scale data centers; extension runs to 2027-01-31; Industrial Development Standards Task Force appointed June 2026 to propose ordinances",
+   "status": "in effect",
+   "date": "2026-08-04",
+   "sources": [
+    {
+     "title": "Sanford imposes emergency data center moratorium, halting Mousam River project",
+     "outlet": "Portland Press Herald",
+     "date": "2026-05-19",
+     "url": "https://www.pressherald.com/2026/05/19/sanford-imposes-emergency-data-center-moratorium-halting-mousam-river-project/"
+    },
+    {
+     "title": "Sanford extends data center moratorium for 180 days",
+     "outlet": "Portland Press Herald",
+     "date": "2026-08-05",
+     "url": "https://www.pressherald.com/2026/08/05/sanford-extends-data-center-moratorium-for-180-days/"
+    }
+   ]
+  },
+  {
+   "id": "ny-tonawanda-town-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of Tonawanda (Erie County)",
+   "action": "One-year moratorium on data centers with peak demand of 20 MW or more",
+   "summary": "Town Board unanimously adopted a one-year moratorium barring filing, acceptance or processing of applications for data centers of 20 MW or more, to allow study of local regulations; mirrors and extends below the state's 50 MW EO threshold. The only pending application (Riverview, Tonawanda Coke site) was already paused.",
+   "status": "in effect",
+   "date": "2026-08-03",
+   "sources": [
+    {
+     "title": "Tonawanda Town Board passes data center moratorium",
+     "outlet": "Buffalo Toronto Public Media (BTPM)",
+     "date": "2026-08-04",
+     "url": "https://www.btpm.org/local/2026-08-04/tonawanda-town-board-passes-data-center-moratorium"
+    },
+    {
+     "title": "Town of Tonawanda approves one-year moratorium on data centers",
+     "outlet": "WKBW",
+     "date": "2026-08-03",
+     "url": "https://www.wkbw.com/news/local-news/town-of-tonawanda-approves-one-year-moratorium-on-data-centers"
+    }
+   ]
+  },
+  {
+   "id": "ma-ballot-initiative-26-08",
+   "state": "MA",
+   "jurisdiction": "Commonwealth of Massachusetts (initiative petition)",
+   "action": "Initiative Petition 26-08, 'An Initiative Petition for a Law Regulating the Construction, Expansion and Operation of Data Centers'",
+   "summary": "Filed by Jim Fleming of West Springfield. For facilities with 5 MW+ peak demand: no permit unless two-thirds of local voters approve at an election at least 180 days after approval; required utility contract barring cost shifts, with financial assurances and 100% renewable supply; water-supplier certification and drought plan; public posting of application; State Auditor oversight. AG certification decision was due 2026-09-02; ~75,000 signatures needed by early December 2026 for 2028 ballot.",
+   "status": "pending",
+   "date": "2026-08",
+   "sources": [
+    {
+     "title": "A new ballot initiative takes aim at Massachusetts data centers",
+     "outlet": "Boston.com",
+     "date": "2026-08-26",
+     "url": "https://www.boston.com/news/local-news/2026/08/26/a-new-ballot-initiative-takes-aim-at-massachusetts-data-centers/"
+    },
+    {
+     "title": "26-08 Initiative Petition for a Law Regulating the Construction, Expansion and Operation of Data Centers",
+     "outlet": "mass.gov (Attorney General)",
+     "date": "2026-08",
+     "url": "https://www.mass.gov/doc/26-08-initiative-petition-for-a-law-regulating-the-construction-expansion-and-operation-of-data-centers/download"
+    }
+   ]
+  },
+  {
+   "id": "ma-agawam-moratorium",
+   "state": "MA",
+   "jurisdiction": "City of Agawam",
+   "action": "270-day data center moratorium (TOR-2026-4) with optional 90-day extension",
+   "summary": "Sponsored by Mayor Christopher Johnson and Council President Anthony Russo; City Council unanimously approved first reading (reported 2026-08-10). Later Reminder coverage (Aug 26 and Sept 10, 2026) describes the moratorium as approved. An aggregator dataset lists enactment 2026-09-08 (unverified).",
+   "status": "in effect",
+   "date": "2026-08",
+   "sources": [
+    {
+     "title": "Agawam moves toward 270-day moratorium on data centers",
+     "outlet": "The Reminder",
+     "date": "2026-08-10",
+     "url": "https://thereminder.com/local-news/agawam-moves-toward-270-day-moratorium-on-data-centers/"
+    },
+    {
+     "title": "Northampton City Council considers data center moratorium",
+     "outlet": "The Reminder",
+     "date": "2026-09-10",
+     "url": "https://thereminder.com/?p=103766"
+    }
+   ]
+  },
+  {
+   "id": "vt-south-burlington-zoning",
+   "state": "VT",
+   "jurisdiction": "City of South Burlington",
+   "action": "Land development regulation amendments defining and restricting data centers",
+   "summary": "Planning Commission drafted definitions (facilities of 5,000 sq ft or less excluded; small-scale under 20,000 sq ft allowed only in mixed industrial-commercial and industrial zones) with a public hearing 2026-06-23; Seven Days reports the city amended its zoning in early August 2026 to ban data centers larger than 20,000 sq ft. Officials: Paul Conner, Director of Planning and Zoning; Kelsey Peterson, senior city planner.",
+   "status": "adopted (per Seven Days, early August 2026)",
+   "date": "2026-08",
+   "sources": [
+    {
+     "title": "South Burlington Planning Commission discusses data centers",
+     "outlet": "VTDigger (The Other Paper)",
+     "date": "2026-06-06",
+     "url": "https://vtdigger.org/2026/06/06/south-burlington-planning-commission-discusses-data-centers/"
+    },
+    {
+     "title": "Absent State Action, Vermont Towns Move to Block Data Centers",
+     "outlet": "Seven Days",
+     "date": "2026-09-09",
+     "url": "https://www.sevendaysvt.com/?p=217007"
+    }
+   ]
+  },
+  {
+   "id": "ct-harwinton-moratorium-discussion-2026",
+   "state": "CT",
+   "jurisdiction": "Town of Harwinton (Zoning Commission)",
+   "action": "Discussion of moratorium on data centers, battery storage and solar",
+   "summary": "Zoning Commission discussed a possible moratorium on 2026-07; no vote taken; discussion continued to August meeting.",
+   "status": "under discussion",
+   "date": "2026-07-27",
+   "sources": [
+    {
+     "title": "Harwinton discusses pause on data centers, battery storage facilities and solar",
+     "outlet": "NBC Connecticut",
+     "date": "2026-07-27",
+     "url": "https://www.nbcconnecticut.com/news/local/harwinton-discusses-pause-on-data-centers-battery-storage-facilities-and-solar/3759109/"
+    }
+   ]
+  },
+  {
+   "id": "ma-legislature-2026-moratorium-amendments",
+   "state": "MA",
+   "jurisdiction": "Massachusetts General Court",
+   "action": "Senate data center moratorium and clean-energy amendments (withdrawn); House 80% clean power amendment; Velis amendment to S.3143; Pease study commission amendment",
+   "summary": "Sen. Michael Moore's one-year moratorium amendment to the Senate economic development bill (13 cosponsors) was withdrawn without a roll call before the bill passed 2026-07-23; a second Moore amendment (100% renewable, ratepayer protection) also withdrawn; an earlier moratorium amendment to the Senate energy bill failed to advance. The Senate energy bill conditions data center tax credits on clean energy, water and labor standards. In February 2026 the House passed an energy-bill amendment requiring new/expanded data centers to use at least 80% clean power (Senate had not acted as of March). A Pease budget amendment for a study commission was rejected without debate (May 2026). Sen. John Velis filed Amendment #162 to S.3143 to codify the tax-incentive pause (outcome not confirmed). Gov. Healey has said she does not support a moratorium.",
+   "status": "pending",
+   "date": "2026-07-23",
+   "sources": [
+    {
+     "title": "A proposed moratorium on data centers hits resistance in Mass. Senate",
+     "outlet": "CommonWealth Beacon",
+     "date": "2026-07-24",
+     "url": "https://www.newsfromthestates.com/node/419078"
+    },
+    {
+     "title": "Key Senator Says State Lacks Power Capacity for Data Center Expansion",
+     "outlet": "Agency Checklists",
+     "date": "2026-05-12",
+     "url": "https://agencychecklists.com/?p=81930"
+    },
+    {
+     "title": "Shifting politics around data centers scramble Healey AI push",
+     "outlet": "CommonWealth Beacon",
+     "date": "2026-03-17",
+     "url": "https://commonwealthbeacon.org/energy/shifting-politics-around-data-centers-scramble-healey-ai-push/"
+    },
+    {
+     "title": "Pioneer Valley communities continue to rally against data centers",
+     "outlet": "WAMC",
+     "date": "2026-07-13",
+     "url": "https://www.wamc.org/news/2026-07-13/communities-in-pioneer-valley-continue-to-rally-against-data-centers"
+    }
+   ]
+  },
+  {
+   "id": "ny-niagara-county-lewiston-lockport-cambria-moratoria",
+   "state": "NY",
+   "jurisdiction": "Towns of Lewiston, Lockport and Cambria (Niagara County)",
+   "action": "Town data center moratoria: Lewiston 18 months (enacted earlier in 2026); Lockport 18 months and Cambria 9 months (supported by Niagara County Planning Board, July 2026)",
+   "summary": "Niagara County Planning Board supported proposed data center moratoria in Lockport (18 months) and Cambria (nine months); neither town had received a data center request. Lewiston enacted an 18-month data center moratorium earlier in 2026.",
+   "status": "Lewiston in effect; Lockport and Cambria pending town adoption as of 2026-07-20",
+   "date": "2026-07-20",
+   "sources": [
+    {
+     "title": "County planning board backs data center moratoriums in Lockport, Cambria",
+     "outlet": "CNHI (Lockport Union-Sun & Journal / Niagara Gazette)",
+     "date": "2026-07-20",
+     "url": "https://www.cnhi.com/?p=74967"
+    }
+   ]
+  },
+  {
+   "id": "ny-brookhaven-18mo-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of Brookhaven (Suffolk County)",
+   "action": "18-month moratorium on data center approvals; Brookhaven IDA refusal to accept data center applications",
+   "summary": "Town Board unanimously adopted an 18-month moratorium on data centers on 2026-07-16 after a nearly six-hour hearing; the Department of Planning, Environment and Land Management has until early 2028 to draft zoning (town code did not define data centers as a use). Supervisor Panico said in May 2026 the Brookhaven IDA voted unanimously not to accept data center applications.",
+   "status": "in effect",
+   "date": "2026-07-16",
+   "sources": [
+    {
+     "title": "Brookhaven approves 18-month data center moratorium after marathon hearing",
+     "outlet": "Fire Island News",
+     "date": "2026-07-24",
+     "url": "https://www.fireislandnews.com/suffolk-county/brookhaven-approves-18-month-data-center-moratorium-after-marathon-hearing/"
+    },
+    {
+     "title": "Brookhaven votes on 18-month AI data center moratorium",
+     "outlet": "News 12 Long Island",
+     "date": "2026-07-17",
+     "url": "https://longisland.news12.com/brookhaven-votes-on-18-month-ai-data-center-moratorium"
+    },
+    {
+     "title": "Town supervisor says no data centers are coming to Brookhaven",
+     "outlet": "News 12 Long Island",
+     "date": "2026-05-28",
+     "url": "https://longisland.news12.com/2026/05/28/town-supervisor-says-no-data-centers-are-coming-to-brookhaven/7sClcSCaQm6YIIO7kVqeT1"
+    }
+   ]
+  },
+  {
+   "id": "ny-eo-62-hyperscale-moratorium",
+   "state": "NY",
+   "jurisdiction": "State of New York (Governor)",
+   "action": "Executive Order 62: one-year moratorium on new hyperscale data centers (>50 MW)",
+   "summary": "Pauses discretionary DEC environmental permits for data centers that consume or can consume more than 50 MW for up to one year while DPS prepares a Generic Environmental Impact Statement in Case 26-E-0045; exempts fully permitted facilities and manufacturing, research, education and medical facilities; directs ESD to issue a Community Investment Framework within 60 days, creates a Data Center Interconnection Working Group, and has DPS consider a Grid Acceleration Fund and bring-your-own-clean-generation rules.",
+   "status": "in effect",
+   "date": "2026-07-14",
+   "sources": [
+    {
+     "title": "Governor Hochul Signs Executive Order Imposing One-Year Moratorium on Large Data Centers",
+     "outlet": "Rockland County Business Journal",
+     "date": "2026-07-14",
+     "url": "https://rcbizjournal.com/2026/07/14/governor-hochul-signs-executive-order-imposing-one-year-moratorium-on-large-data-centers/"
+    },
+    {
+     "title": "Long Island: Governor Hochul Highlights First Statewide Moratorium on New Hyperscale Data Centers",
+     "outlet": "governor.ny.gov",
+     "date": "2026-07-22",
+     "url": "https://www.governor.ny.gov/news/long-island-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data-centers"
+    },
+    {
+     "title": "Hochul draws cheers, jeers over statewide data center moratorium",
+     "outlet": "WAMC / New York Public News Network",
+     "date": "2026-07-14",
+     "url": "https://www.wamc.org/2026-07-14/hochul-draws-cheers-jeers-over-statewide-data-center-moratorium"
+    },
+    {
+     "title": "Hochul puts hold on large data centers in New York",
+     "outlet": "Gothamist / WNYC",
+     "date": "2026-07-14",
+     "url": "https://tollbit.gothamist.com/news/hochul-puts-hold-on-large-data-centers-in-new-york"
+    }
+   ]
+  },
+  {
+   "id": "ny-eo-62-data-center-moratorium",
+   "state": "NY",
+   "jurisdiction": "State of New York (Governor)",
+   "action": "Executive Order No. 62: temporary moratorium on new hyperscale data centers",
+   "summary": "Directs DEC to hold in abeyance pending or new applications for discretionary permits for construction or expansion of data centers of 50 MW or more (applications deemed complete before 2026-07-14 unaffected; local permits not covered) until DPS completes a Generic Environmental Impact Statement under SEQRA (up to one year); exempts facilities primarily for manufacturing, research (including Empire AI), education and medical care; directs DPS to form a large-load interconnection working group and consider a Grid Acceleration Fund, DEC to review water withdrawal rules within 12 months, and ESD to publish a Community Investment Framework within 60 days. Governor also said she would seek repeal of data center sales tax exemptions.",
+   "status": "in effect",
+   "date": "2026-07-14",
+   "sources": [
+    {
+     "title": "N.Y. Governor Signs First Statewide Data Center Moratorium, Halting $10B Of Development",
+     "outlet": "Bisnow",
+     "date": "2026-07-14",
+     "url": "https://www.bisnow.com/news/new-york/data-center-development/kathy-hochul-new-york-data-center-moratorium-executive-order-135406"
+    },
+    {
+     "title": "New York State enacts data center moratorium",
+     "outlet": "Davis Polk",
+     "date": "2026-07-23",
+     "url": "https://www.davispolk.com/insights/client-update/new-york-state-enacts-data-center-moratorium"
+    },
+    {
+     "title": "In Western New York, Governor Hochul Highlights First Statewide Moratorium on New Hyperscale Data Centers",
+     "outlet": "governor.ny.gov",
+     "date": "2026-07-20",
+     "url": "https://www.governor.ny.gov/news/western-new-york-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data"
+    },
+    {
+     "title": "Hochul to sign less restrictive data center delay",
+     "outlet": "The Post-Journal",
+     "date": "2026-07-15",
+     "url": "https://www.post-journal.com/news/local-news/2026/07/hochul-to-sign-less-restrictive-data-center-delay/"
+    },
+    {
+     "title": "New York takes initial actions required under data center moratorium, issues scope",
+     "outlet": "White & Case",
+     "date": "2026-10-05",
+     "url": "https://www.whitecase.com/insight-alert/new-york-takes-initial-actions-required-under-data-center-moratorium-issues-scope"
+    }
+   ]
+  },
+  {
+   "id": "ny-schroeppel-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of Schroeppel (Oswego County)",
+   "action": "12-month moratorium on data center projects",
+   "summary": "Town adopted a 12-month moratorium on data centers at a 2026-07-14 public hearing, with no pending applications, to develop local regulations on siting, permits and design; a separate 12-month battery storage moratorium was proposed.",
+   "status": "in effect",
+   "date": "2026-07-14",
+   "sources": [
+    {
+     "title": "Schroeppel adopts moratorium on data centers, seeks input on battery energy storage",
+     "outlet": "CNY Central (WSTM)",
+     "date": "2026-07-17",
+     "url": "https://cnycentral.com/news/local/schroeppel-adopts-moratorium-on-data-centers-seeks-input-on-battery-energy-storage"
+    }
+   ]
+  },
+  {
+   "id": "ny-manlius-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of Manlius (Onondaga County)",
+   "action": "One-year moratorium on data processing centers and commercial cryptocurrency mining",
+   "summary": "Town Board voted 7-0 for a one-year moratorium on data processing centers and commercial crypto mining, citing affordability, water supply and environmental concerns, alongside a zoning code rewrite and comprehensive plan update.",
+   "status": "in effect",
+   "date": "2026-07-08",
+   "sources": [
+    {
+     "title": "Town of Manlius Board approves 1-year moratorium on data centers, crypto mining",
+     "outlet": "CNY Central (WSTM)",
+     "date": "2026-07-09",
+     "url": "https://cnycentral.com/newsletter-daily/manlius-board-approves-1-year-moratorium-on-data-centers-crypto-mining-battery-town-ai-water-supply-environment-utility-bills-outages-power-grid-pollution"
+    }
+   ]
+  },
+  {
+   "id": "ny-east-greenbush-moratorium-hearing",
+   "state": "NY",
+   "jurisdiction": "Town of East Greenbush (Rensselaer County)",
+   "action": "Proposed Local Law Imposing a Moratorium on Applications for Permits, Site Plans or Other Land Use Approvals for Data Centers (six months, extendable six months)",
+   "summary": "Town Board held a public hearing 2026-07-08 on a six-month data center moratorium (with one six-month extension) halting receipt and consideration of data center proposals; board said it would vote at its next meeting.",
+   "status": "pending (hearing held; adoption not verified)",
+   "date": "2026-07-08",
+   "sources": [
+    {
+     "title": "Public Hearing Minutes, July 8, 2026, Moratorium on Data Centers (draft)",
+     "outlet": "Town of East Greenbush",
+     "date": "2026-07-08",
+     "url": "https://cms2.revize.com/revize/eastgreenbushny/Documents/Agendas%20&%20Minutes/Town%20Board/2026/Minutes/2026.07.08%20600PM%20Public%20Hearing%20Minutes%20-%20Moratorium%20Data%20Ctrs%20DRAFT.pdf?t=202608111400110"
+    },
+    {
+     "title": "East Greenbush exploring moratorium on data center development",
+     "outlet": "Spectrum News",
+     "date": "2026-07-09",
+     "url": "https://spectrumlocalnews.com/nys/capital-region/business/2026/07/09/east-greenbush-exploring-moratorium-on-data-center-development"
+    }
+   ]
+  },
+  {
+   "id": "ma-westfield-moratorium",
+   "state": "MA",
+   "jurisdiction": "City of Westfield",
+   "action": "One-year (365-day) data center moratorium, Ordinance No. 1805",
+   "summary": "Planning Board recommended 2026-06-16; City Council unanimously approved first reading 2026-06-18 and second/final reading 2026-07-06; Mayor McCabe signed shortly after. Exempts the already-permitted Servistar project while its permit remained valid. Board of Health may extend if a public health mandate exists. City to consult UMass Amherst scientists on a permanent ordinance.",
+   "status": "in effect",
+   "date": "2026-07-06",
+   "sources": [
+    {
+     "title": "Westfield Council halts new data center projects for a year",
+     "outlet": "WWLP",
+     "date": "2026-07-07",
+     "url": "https://www.wwlp.com/news/local-news/hampden-county/westfield-council-halts-new-data-center-projects-for-a-year/amp/"
+    },
+    {
+     "title": "Westfield council supports moratorium to halt new data centers",
+     "outlet": "The Reminder",
+     "date": "2026-06-29",
+     "url": "https://thereminder.com/?p=101867"
+    },
+    {
+     "title": "Pioneer Valley communities continue to rally against data centers",
+     "outlet": "WAMC",
+     "date": "2026-07-13",
+     "url": "https://www.wamc.org/news/2026-07-13/communities-in-pioneer-valley-continue-to-rally-against-data-centers"
+    }
+   ]
+  },
+  {
+   "id": "ny-albany-common-council-resolution",
+   "state": "NY",
+   "jurisdiction": "City of Albany Common Council",
+   "action": "Resolution supporting the statewide data center moratorium; zoning review (city has no data center zoning category)",
+   "summary": "Common Council passed a resolution, sponsored by Councilmember Deborah Zamer, supporting the state moratorium, and began reviewing zoning categories and possible protections for non-residential districts as the Kenwood Commons proposal advanced.",
+   "status": "resolution adopted; zoning changes pending",
+   "date": "2026-07",
+   "sources": [
+    {
+     "title": "What does moratorium mean for future of Kenwood data center in Albany?",
+     "outlet": "WAMC",
+     "date": "2026-07-17",
+     "url": "https://www.wamc.org/news/2026-07-17/what-does-moratorium-mean-for-future-of-kenwood-data-center-in-albany"
+    },
+    {
+     "title": "Data center regs advance as opposition to Albany site grows",
+     "outlet": "WAMC",
+     "date": "2026-06-03",
+     "url": "https://www.wamc.org/news/2026-06-03/albany-data-center-regulations-advance"
+    }
+   ]
+  },
+  {
+   "id": "ny-clay-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of Clay (Onondaga County)",
+   "action": "Up to 12-month moratorium on large-scale data centers, AI computing facilities and crypto mining; adopted Battery Energy Storage System law (Chapter 209)",
+   "summary": "Town approved a moratorium of up to 12 months halting applications for data centers, AI computing and crypto mining while it studies infrastructure, water, noise and grid effects; officials said no data center had been proposed and cited development pressure around Micron's planned campus.",
+   "status": "in effect",
+   "date": "2026-06-29",
+   "sources": [
+    {
+     "title": "Clay approves one-year data center moratorium, adopts battery storage law",
+     "outlet": "CNY Central (WSTM)",
+     "date": "2026-06-30",
+     "url": "https://cnycentral.com/news/local/clay-approves-one-year-data-center-moratorium-adopts-battery-storage-law"
+    }
+   ]
+  },
+  {
+   "id": "ma-statement-of-expectations-tax-pause",
+   "state": "MA",
+   "jurisdiction": "Commonwealth of Massachusetts (Healey-Driscoll Administration)",
+   "action": "Statement of Expectations for Responsible Data Center Development ('Bring Your Own Clean Energy' framework) and pause on Qualified Data Center Sales and Use Tax Exemption applications",
+   "summary": "EOED stopped accepting new applications for the 2024 data center sales/use tax exemption (which had launched the prior month) until guardrails are in place. Framework asks developers to supply or procure their own energy, prioritize on-site clean generation/storage, site only where water/wastewater capacity exists, use closed-loop cooling, minimize diesel backup, use PLAs/labor peace agreements, and sign Community Benefits Plans/Agreements. No numeric thresholds.",
+   "status": "in effect",
+   "date": "2026-06-25",
+   "sources": [
+    {
+     "title": "Governor Healey Halts Data Center Tax Incentive and Calls for Strict Guardrails to Protect Ratepayers, Environment, Public Health",
+     "outlet": "mass.gov",
+     "date": "2026-06-25",
+     "url": "https://www.mass.gov/news/governor-healey-halts-data-center-tax-incentive-and-calls-for-strict-guardrails-to-protect-ratepayers-environment-public-health"
+    }
+   ]
+  },
+  {
+   "id": "ny-east-fishkill-3yr-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of East Fishkill (Dutchess County)",
+   "action": "Local law: three-year moratorium on data centers over 20 MW; industrial-district moratorium extended through end of 2026",
+   "summary": "Town Board unanimously adopted a three-year moratorium on data centers over 20 MW (no permits or consideration until July 2029) in response to Treetop's 1 GW proposal; Councilmember Flores proposed a task force to guide future rules.",
+   "status": "in effect",
+   "date": "2026-06-25",
+   "sources": [
+    {
+     "title": "East Fishkill passes 3-year data center freeze",
+     "outlet": "WAMC Northeast Public Radio",
+     "date": "2026-06-26",
+     "url": "https://www.wamc.org/2026-06-26/east-fishkill-passes-3-year-data-center-freeze"
+    },
+    {
+     "title": "Town Board June 25, 2026 Minutes",
+     "outlet": "Town of East Fishkill",
+     "date": "2026-06-25",
+     "url": "https://eastfishkillny.gov/wp-content/uploads/2026/08/TB-June-25-2026-Minutes.pdf"
+    },
+    {
+     "title": "East Fishkill data center moratorium",
+     "outlet": "Spectrum News",
+     "date": "2026-06-26",
+     "url": "https://spectrumlocalnews.com/nys/hudson-valley/news/2026/06/27/east-fishkill-data-center-moratorium"
+    }
+   ]
+  },
+  {
+   "id": "ma-wilmington-moratorium-recommendation",
+   "state": "MA",
+   "jurisdiction": "Town of Wilmington",
+   "action": "Economic Development Committee recommendation for a Special Town Meeting data center moratorium",
+   "summary": "Committee voted 6-0 (2 abstentions) on or before 2026-06-21 to recommend the Select Board call a Special Town Meeting on a moratorium; draft bylaw would prohibit data centers in all districts. Outcome not confirmed.",
+   "status": "pending",
+   "date": "2026-06-21",
+   "sources": [
+    {
+     "title": "Wilmington Economic Development Committee Endorses Moratorium On Data Centers, Recommends Select Board Call Special Town Meeting",
+     "outlet": "Wilmington Apple",
+     "date": "2026-06-21",
+     "url": "https://wilmingtonapple.com/2026/06/21/wilmington-economic-development-committee-endorses-mortarium-on-data-centers-recommends-select-board-call-special-town-meeting/"
+    }
+   ]
+  },
+  {
+   "id": "ferc-nyiso-large-load-show-cause",
+   "state": "NY",
+   "jurisdiction": "FERC / NYISO",
+   "action": "FERC Section 206 show cause order to NYISO (and five other RTOs/ISOs) on large-load interconnection rules",
+   "summary": "On 2026-06-18 FERC ordered NYISO, PJM, MISO, SPP, CAISO and ISO-NE to justify or reform their large-load interconnection rules on five issues: efficient transmission service study processes, preventing cost shifts, co-location and behind-the-meter generation, new flexible-load transmission services, and study processes for generators serving co-located loads. Responses due in 60 days with possible extensions; FERC later extended deadlines to mid-November 2026.",
+   "status": "pending",
+   "date": "2026-06-18",
+   "sources": [
+    {
+     "title": "Data centers and the US power grid (trendline, including '6 takeaways from FERC's data center interconnection decision')",
+     "outlet": "Utility Dive",
+     "date": "2026-06-22",
+     "url": "https://www.utilitydive.com/trendline/data-centers-and-us-power-grid/607/"
+    }
+   ]
+  },
+  {
+   "id": "ma-holyoke-ban",
+   "state": "MA",
+   "jurisdiction": "City of Holyoke",
+   "action": "Zoning ordinance prohibiting new data centers citywide",
+   "summary": "City Council passed 9-4 on 2026-06-16 (minimum for a zoning change); Mayor Joshua Garcia signed 2026-06-18. Described as the first outright municipal ban in Massachusetts. Exempts the Massachusetts Green High Performance Computing Center. Council expected to create a data center study committee.",
+   "status": "in effect",
+   "date": "2026-06-16",
+   "sources": [
+    {
+     "title": "Holyoke City Council approves data center ban",
+     "outlet": "WAMC",
+     "date": "2026-06-17",
+     "url": "https://www.wamc.org/news/2026-06-17/holyoke-city-council-approves-data-center-ban"
+    },
+    {
+     "title": "\"Ban! Ban! Ban!\": Data-center discontent reaches western Massachusetts",
+     "outlet": "The Shoestring",
+     "date": "2026-07-02",
+     "url": "https://theshoestring.org/2026/07/02/ban-ban-ban-data-center-discontent-reaches-western-massachusetts/"
+    }
+   ]
+  },
+  {
+   "id": "ny-north-tonawanda-moratorium-extension",
+   "state": "NY",
+   "jurisdiction": "City of North Tonawanda (Niagara County)",
+   "action": "One-year extension of city data center / crypto mining moratorium",
+   "summary": "Common Council voted unanimously in June 2026 to extend the city's data center moratorium one year, pausing Digi Power X's proposed crypto-to-AI conversion on Erie Avenue; the prior two-year crypto-mining moratorium had been due to expire July 2026.",
+   "status": "in effect",
+   "date": "2026-06-16",
+   "sources": [
+    {
+     "title": "North Tonawanda Extends Data Center Pause as AI Conversion Plan Faces Pushback",
+     "outlet": "The Energy Mag",
+     "date": "2026-06-18",
+     "url": "https://theenergymag.com/news/2026-06-17/north-tonawanda-ai-data-center-moratorium"
+    },
+    {
+     "title": "Digihost presents plans to transition to AI data center in North Tonawanda",
+     "outlet": "WBEN",
+     "date": "2026-06-09",
+     "url": "https://www.audacy.com/wben/news/local/digihost-presents-plans-to-transition-to-ai-data-center-in-north-tonawanda"
+    }
+   ]
+  },
+  {
+   "id": "ny-onondaga-county-data-center-study",
+   "state": "NY",
+   "jurisdiction": "Onondaga County",
+   "action": "County Executive task force and $500,000 data center impact study",
+   "summary": "County Executive Ryan McMahon created a task force of department heads and committed up to $500,000 for a consultant study of land use, energy, water, noise and operational impacts of data centers, expected to finish by end of 2026; McMahon said the county's only approval role is wastewater capacity.",
+   "status": "in progress",
+   "date": "2026-06-16",
+   "sources": [
+    {
+     "title": "Onondaga County forms task force to study impact of data centers",
+     "outlet": "WAER",
+     "date": "2026-06-16",
+     "url": "https://www.waer.org/news/2026-06-16/onondaga-county-forms-task-force-to-study-impact-of-data-centers"
+    }
+   ]
+  },
+  {
+   "id": "ny-s10642-responsible-data-center-development-act",
+   "state": "NY",
+   "jurisdiction": "New York State Legislature",
+   "action": "S10642 / A11560, Responsible Data Center Development Act (Sen. Kristen Gonzalez)",
+   "summary": "One-year moratorium on new DEC permits for data centers of 20 MW+ peak demand, statewide environmental impact report, separate PSC rate class for large data centers by 2030, renewable targets for 5 MW+ facilities (90% by 2040), host-community benefit program (parallel LIPA program), prevailing wage and Buy American. Passed Senate 44-16 and Assembly 102-39 on 2026-06-04 (Senate page shows 43-17-1-2). As of sources through 2026-08-27 it awaited delivery to the Governor; no signature or veto found.",
+   "status": "pending (passed both houses; awaiting governor action; decision due by end of 2026)",
+   "date": "2026-06-04",
+   "sources": [
+    {
+     "title": "Senate Bill S10642",
+     "outlet": "nysenate.gov",
+     "date": "2026-06-04",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10642"
+    },
+    {
+     "title": "New York State Legislature Passes First-in-the-Nation Data Center Moratorium",
+     "outlet": "Harris Beach Murtha",
+     "date": "2026-06-09",
+     "url": "https://www.harrisbeachmurtha.com/insights/new-york-state-legislature-passes-first-in-the-nation-data-center-moratorium/"
+    },
+    {
+     "title": "Push still on for more extensive data center legislation after Hochul executive order",
+     "outlet": "Buffalo Toronto Public Media",
+     "date": "2026-07-14",
+     "url": "https://www.btpm.org/local/2026-07-14/push-still-on-for-more-extensive-data-center-legislation-after-hochul-executive-order"
+    },
+    {
+     "title": "A data center battle unfolds 30 miles north of Manhattan",
+     "outlet": "Spectrum News NY1",
+     "date": "2026-08-27",
+     "url": "https://spectrumlocalnews.com/nys/rochester/politics/2026/08/27/a-data-center-battle-unfolds-30-miles-north-of-manhattan"
+    }
+   ]
+  },
+  {
+   "id": "ny-s10642-responsible-data-center-development-act",
+   "state": "NY",
+   "jurisdiction": "New York State Legislature",
+   "action": "S10642 / A11560, Responsible Data Center Development Act",
+   "summary": "One-year moratorium on new state permits for data centers with peak load above 20 MW; local public hearing before future permits; DEC statewide environmental impact report; new electric and water rate classes for data centers above 20 MW; efficiency goals above 5 MW; host community investment above 20 MW; prevailing wage, apprenticeship and U.S.-made iron and steel for construction above 5 MW; 90% renewable energy by 2040 (BTPM). Exempts only data centers used for public research (BTPM). Passed Senate 43-17 on 2026-06-04 (substituted for A11560) after Assembly passage; Governor issued EO 62 instead of acting on the bill; Speaker Heastie said talks continue and chapter amendments could not pass until January 2027.",
+   "status": "pending (passed both houses; not delivered to or acted on by Governor as of Senate bill page; chapter amendment under discussion)",
+   "date": "2026-06-04",
+   "sources": [
+    {
+     "title": "NY State Senator Kristen Gonzalez Passes Data Center Moratorium, First in the Nation If Signed",
+     "outlet": "nysenate.gov",
+     "date": "2026-06-05",
+     "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/ny-state-senator-kristen-gonzalez-passes-data-center"
+    },
+    {
+     "title": "Senate Bill S10642 (2025-2026)",
+     "outlet": "nysenate.gov",
+     "date": "2026-06-04",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10642"
+    },
+    {
+     "title": "New York lawmakers pass first-in-nation data center moratorium",
+     "outlet": "E&E News",
+     "date": "2026-06-05",
+     "url": "https://www.eenews.net/articles/new-york-lawmakers-pass-first-in-nation-data-center-moratorium/"
+    },
+    {
+     "title": "Heastie hopes Hochul executive order doesn't signal veto of data center bill",
+     "outlet": "NY1",
+     "date": "2026-07-14",
+     "url": "https://ny1.com/nyc/all-boroughs/politics/2026/07/15/heastie-hochul-data-center-bill-"
+    },
+    {
+     "title": "Push still on for more extensive data center legislation after Hochul executive order",
+     "outlet": "Buffalo Toronto Public Media (BTPM)",
+     "date": "2026-07-14",
+     "url": "https://www.btpm.org/local/2026-07-14/push-still-on-for-more-extensive-data-center-legislation-after-hochul-executive-order"
+    },
+    {
+     "title": "How New York's data center framework, post-moratorium, could impact development",
+     "outlet": "CNY Central (WSTM)",
+     "date": "2026-08-13",
+     "url": "https://cnycentral.com/news/new-york-news/how-new-yorks-data-center-framework-post-moratorium-would-impact-development"
+    }
+   ]
+  },
+  {
+   "id": "me-gorham-moratorium",
+   "state": "ME",
+   "jurisdiction": "Town of Gorham",
+   "action": "Six-month data center moratorium",
+   "summary": "Town Council voted 7-0 on 2026-06-02 for a six-month moratorium, described as the maximum allowed",
+   "status": "adopted",
+   "date": "2026-06-02",
+   "sources": [
+    {
+     "title": "Town Council Meeting June 2",
+     "outlet": "Gorham Times",
+     "date": "2026-06-17",
+     "url": "https://www.gorhamtimes.com/town-council-meeting-june-2/"
+    }
+   ]
+  },
+  {
+   "id": "me-brunswick-moratorium",
+   "state": "ME",
+   "jurisdiction": "Town of Brunswick",
+   "action": "180-day moratorium on data centers of 1 MW or more",
+   "summary": "Town Council approved 2026-06-01; town will not process applications or permits for new or expanded data centers with electrical capacity of 1 MW or greater; no pending proposals (existing small FirstLight facility at Brunswick Landing unaffected)",
+   "status": "adopted",
+   "date": "2026-06-01",
+   "sources": [
+    {
+     "title": "Brunswick passes data center moratorium",
+     "outlet": "Portland Press Herald / Times Record",
+     "date": "2026-06-01",
+     "url": "https://www.pressherald.com/2026/06/01/brunswick-passes-data-center-moratorium/"
+    }
+   ]
+  },
+  {
+   "id": "ri-h7331-2026-kennedy-data-center-regulation",
+   "state": "RI",
+   "jurisdiction": "Rhode Island General Assembly",
+   "action": "H 7331 (2026) - data center ratepayer protection, water reporting and financial assurance",
+   "summary": "Introduced 2026-01-28 by Rep. Brian Patrick Kennedy (D-Hopkinton/Westerly) et al.; defines data centers at 50 MW+; directs PUC to ensure grid costs are borne by the data center via dedicated rate classes/tariffs; EFSB to consult PUC on ratepayer impacts; annual DEM water-use reporting; DEM may require financial assurance for site restoration. Died in committee; no RI data center bill passed in 2026.",
+   "status": "failed",
+   "date": "2026-06",
+   "sources": [
+    {
+     "title": "2026 -- H 7331 (bill text)",
+     "outlet": "Rhode Island General Assembly",
+     "date": "2026-01-28",
+     "url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7331.htm"
+    },
+    {
+     "title": "Kennedy bill would regulate burgeoning data center industry in Rhode Island",
+     "outlet": "Rhode Island General Assembly (press release)",
+     "date": "2026-01-29",
+     "url": "https://rilegislature.gov/pressrelease/Lists/PressReleases/DispForm.aspx?ID=376071"
+    },
+    {
+     "title": "Legislation would regulate data centers in R.I.",
+     "outlet": "Providence Business News (via Green Energy Consumers Alliance)",
+     "date": "2026-02-15",
+     "url": "https://www.greenenergyconsumers.org/news/legislationwouldregulatedatacentersri"
+    },
+    {
+     "title": "What Rhode Island lawmakers did and didn't do on AI, crypto and data centers",
+     "outlet": "Rhode Island Current (via Route Fifty)",
+     "date": "2026-07-15",
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/07/what-rhode-island-lawmakers-did-and-didnt-do-ai-crypto-and-data-centers/414773/"
+    }
+   ]
+  },
+  {
+   "id": "ri-h7270-s2427-2026-speakman-lauria-large-user-rate",
+   "state": "RI",
+   "jurisdiction": "Rhode Island General Assembly",
+   "action": "H 7270 / Senate companion (2026) - 20 MW data center threshold and ratepayer classification via PUC",
+   "summary": "Sponsored by Rep. June Speakman (D-Warren) with Senate duplicate by Sen. Pam Lauria (D-Barrington); sets a 20 MW threshold and adjusts ratepayer classification for large users through the PUC (described elsewhere as a special electricity rate for large-scale users). Did not clear committee.",
+   "status": "failed",
+   "date": "2026-06",
+   "sources": [
+    {
+     "title": "As Smithfield moves to ban data centers, lawmakers debate how to define them",
+     "outlet": "Rhode Island Current (via Providence Business News)",
+     "date": "2026-04-13",
+     "url": "https://pbn.com/as-smithfield-moves-to-ban-data-centers-lawmakers-debate-how-to-define-them/"
+    },
+    {
+     "title": "Proposed data center still looms over Smithfield even after Town Council enacts ban",
+     "outlet": "Ocean State Media (The Public's Radio)",
+     "date": "2026-05-13",
+     "url": "https://www.oceanstatemedia.org/technology/2026-05-13/proposed-data-center-still-looms-over-smithfield-even-after-town-council-enacts-ban"
+    },
+    {
+     "title": "What Rhode Island lawmakers did and didn't do on AI, crypto and data centers",
+     "outlet": "Rhode Island Current (via Route Fifty)",
+     "date": "2026-07-15",
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/07/what-rhode-island-lawmakers-did-and-didnt-do-ai-crypto-and-data-centers/414773/"
+    }
+   ]
+  },
+  {
+   "id": "ri-dipalma-2026-guardrails-and-tax-exemption",
+   "state": "RI",
+   "jurisdiction": "Rhode Island General Assembly (Senate)",
+   "action": "Sen. Louis DiPalma bills (2026) - data center guardrails and 30-year sales/use tax exemption",
+   "summary": "DiPalma (D-Middletown) sponsored a Senate guardrails bill identical to Kennedy's H 7331 (operators pay for grid upgrades, disclose water use) and a separate 30-year sales and use tax exemption for data centers (refiled after a 2025 version was tabled over Tax Administrator concerns); a House tax-break companion by Rep. David Bennett (D-Warwick) went unscheduled. Both DiPalma bills failed to clear the Senate.",
+   "status": "failed",
+   "date": "2026-06",
+   "sources": [
+    {
+     "title": "As Smithfield moves to ban data centers, lawmakers debate how to define them",
+     "outlet": "Rhode Island Current (via Providence Business News)",
+     "date": "2026-04-13",
+     "url": "https://pbn.com/as-smithfield-moves-to-ban-data-centers-lawmakers-debate-how-to-define-them/"
+    },
+    {
+     "title": "Legislation would regulate data centers in R.I.",
+     "outlet": "Providence Business News (via Green Energy Consumers Alliance)",
+     "date": "2026-02-15",
+     "url": "https://www.greenenergyconsumers.org/news/legislationwouldregulatedatacentersri"
+    },
+    {
+     "title": "What Rhode Island lawmakers did and didn't do on AI, crypto and data centers",
+     "outlet": "Rhode Island Current (via Route Fifty)",
+     "date": "2026-07-15",
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/07/what-rhode-island-lawmakers-did-and-didnt-do-ai-crypto-and-data-centers/414773/"
+    }
+   ]
+  },
+  {
+   "id": "ny-highland-sullivan-12mo-moratorium",
+   "state": "NY",
+   "jurisdiction": "Town of Highland (Sullivan County)",
+   "action": "12-month moratorium on new data centers (and on package wastewater plants)",
+   "summary": "Town approved a 12-month moratorium on new data centers pending a review of regulations, alongside a moratorium on package wastewater plants; no specific project named.",
+   "status": "in effect",
+   "date": "2026-06",
+   "sources": [
+    {
+     "title": "Local communities scramble to regulate data centers as new proposals emerge",
+     "outlet": "Radio Catskill (WJFF), citing The River Reporter",
+     "date": "2026-06-11",
+     "url": "https://radiocatskill.org/local-communities-scramble-to-regulate-data-centers-as-new-proposals-emerge/"
+    }
+   ]
+  },
+  {
+   "id": "vt-h727-veto",
+   "state": "VT",
+   "jurisdiction": "State of Vermont",
+   "action": "H.727, An act relating to sustainable data center deployment (Vermont Sustainable Data Centers Act) — vetoed",
+   "summary": "Applied to facilities using or capable of using 20 MW or more; required a 'large load service equity contract' with the serving utility to insulate other ratepayers, Public Utility Commission review (grid reliability, environmental impacts, transmission, state energy plans), cooling-method disclosure and water/PFAS protections, on-site renewable maximization, and barred on-site fossil generators except in emergencies. Passed House by voice vote (March 2026) and Senate 26-3; vetoed by Gov. Phil Scott 2026-05-28; House sustained the veto 83-52 on 2026-05-29.",
+   "status": "vetoed; veto sustained",
+   "date": "2026-05-29",
+   "sources": [
+    {
+     "title": "H.727 bill status",
+     "outlet": "Vermont General Assembly",
+     "date": "2026-05-29",
+     "url": "https://legislature.vermont.gov/bill/status/2026/H.0727"
+    },
+    {
+     "title": "Scott vetoes data center bill H.727",
+     "outlet": "Vermont Business Magazine",
+     "date": "2026-05-28",
+     "url": "https://vermontbiz.com/node/243628"
+    },
+    {
+     "title": "Sibilia: Vermont's Approach to Regulating Data Center Siting",
+     "outlet": "Rep. Laura Sibilia (sponsor's site)",
+     "date": "2026-05-22",
+     "url": "https://laurasibiliavt.com/2026/05/22/sibilia-vermonts-approach-to-regulating-data-center-siting/"
+    },
+    {
+     "title": "Opinion: Scott's veto reasoning doesn't hold up",
+     "outlet": "VTDigger (commentary, VPIRG)",
+     "date": "2026-08-03",
+     "url": "https://vtdigger.org/2026/08/03/opinion-scotts-veto-reasoning-doesnt-hold-up/"
+    }
+   ]
+  },
+  {
+   "id": "ny-lysander-moratorium-ll4-2026",
+   "state": "NY",
+   "jurisdiction": "Town of Lysander (Onondaga County)",
+   "action": "Local Law #4 of 2026: six-month moratorium on data storage centers; Data Center Advisory Committee",
+   "summary": "Six-month moratorium on data storage centers (public hearing and vote 2026-05-07) to study a proposed 300 MW data center on a 124-acre parcel at 22 Hencle Blvd; town formed a Data Center Advisory Committee and asked Onondaga County planning to join its study.",
+   "status": "in effect",
+   "date": "2026-05-07",
+   "sources": [
+    {
+     "title": "Data center moratorium updates (Local Law #4 of 2026)",
+     "outlet": "Town of Lysander",
+     "date": "2026-05",
+     "url": "https://lysanderny.gov/sites/default/files/2026-05/data_center_moratorium_updates.pdf"
+    },
+    {
+     "title": "Lysander Town Board voting tonight on temporary data center moratorium",
+     "outlet": "WAER",
+     "date": "2026-05-07",
+     "url": "https://www.waer.org/2026-05-07/lysander-town-board-voting-tonight-on-temporary-data-center-moratorium"
+    },
+    {
+     "title": "Onondaga County forms task force to study impact of data centers",
+     "outlet": "WAER",
+     "date": "2026-06-16",
+     "url": "https://www.waer.org/news/2026-06-16/onondaga-county-forms-task-force-to-study-impact-of-data-centers"
+    }
+   ]
+  },
+  {
+   "id": "ct-sb-245-2026-repeal-incentives",
+   "state": "CT",
+   "jurisdiction": "Connecticut General Assembly",
+   "action": "S.B. 245 (2026) - repeal data center tax incentives",
+   "summary": "Would have repealed the 2021 data center tax incentives. Not taken up before the 2026 session ended (May 6, 2026).",
+   "status": "failed",
+   "date": "2026-05-06",
+   "sources": [
+    {
+     "title": "Here are some CT bills that didn't pass in 2026: School cellphones, data centers, evictions",
+     "outlet": "CT Mirror (via Connecticut Public)",
+     "date": "2026-05-11",
+     "url": "https://www.ctpublic.org/news/2026-05-11/ct-bills-failed-2026-school-cellphones-data-centers-evictions"
+    }
+   ]
+  },
+  {
+   "id": "ct-hb-5469-2026-bring-your-own-power",
+   "state": "CT",
+   "jurisdiction": "Connecticut General Assembly (Energy and Technology Committee)",
+   "action": "H.B. 5469 (2026) - 'bring your own power' requirement for large loads (50 MW+)",
+   "summary": "Would have required customers with 50 MW+ peak demand, such as data centers, to supply their own power via co-located behind-the-meter generation or new generation; PURA licensing of direct-sale generators, service agreements filed with PURA by 2027-04-01, financial guarantees covering 85% of requested service for 10 years; PURA implementation proceeding by 2027-01-01. Public hearing March 12, 2026. Died without a floor vote.",
+   "status": "failed",
+   "date": "2026-05-06",
+   "sources": [
+    {
+     "title": "Legislation would codify 'bring your own power' mandate for data centers, large power users",
+     "outlet": "Hartford Business Journal",
+     "date": "2026-03",
+     "url": "https://hartfordbusiness.com/article/legislation-would-codify-bring-your-own-power-mandate-for-data-centers-large-power-users/"
+    },
+    {
+     "title": "Here are some CT bills that didn't pass in 2026: School cellphones, data centers, evictions",
+     "outlet": "CT Mirror (via Connecticut Public)",
+     "date": "2026-05-11",
+     "url": "https://www.ctpublic.org/news/2026-05-11/ct-bills-failed-2026-school-cellphones-data-centers-evictions"
+    }
+   ]
+  },
+  {
+   "id": "ri-smithfield-data-center-ban-2026",
+   "state": "RI",
+   "jurisdiction": "Town of Smithfield (Town Council)",
+   "action": "Zoning ordinance banning data centers",
+   "summary": "Town Council voted 4-1 on 2026-05-05 to enact an ordinance defining and banning data centers (advanced by the Planning Board in April as a ban for at least two years); took effect 30 days later. Hanton City Investments filed its application one day before the vote and has sued in Superior Court.",
+   "status": "in effect",
+   "date": "2026-05-05",
+   "sources": [
+    {
+     "title": "As Smithfield moves to ban data centers, lawmakers debate how to define them",
+     "outlet": "Rhode Island Current (via Providence Business News)",
+     "date": "2026-04-13",
+     "url": "https://pbn.com/as-smithfield-moves-to-ban-data-centers-lawmakers-debate-how-to-define-them/"
+    },
+    {
+     "title": "Proposed data center still looms over Smithfield even after Town Council enacts ban",
+     "outlet": "Ocean State Media (The Public's Radio)",
+     "date": "2026-05-13",
+     "url": "https://www.oceanstatemedia.org/technology/2026-05-13/proposed-data-center-still-looms-over-smithfield-even-after-town-council-enacts-ban"
+    },
+    {
+     "title": "Recap: Smithfield Zoning Board approves three projects, continues corporate complex appeal",
+     "outlet": "Uprise RI",
+     "date": "2026-10-08",
+     "url": "https://upriseri.com/article/recap-smithfield-zoning-board-approves-three-projects-continues-corporate-complex-appeal/"
+    }
+   ]
+  },
+  {
+   "id": "ma-mansfield-bylaw",
+   "state": "MA",
+   "jurisdiction": "Town of Mansfield",
+   "action": "Zoning bylaw (Article 23, Annual Town Meeting) capping data centers at 2 MW",
+   "summary": "Approved at 2026-05-05 Annual Town Meeting. Tier I (up to 2 MW) allowed only in certain industrial/planned business districts by Planning Board special permit with five-year renewable permits and engineering reports on power, cooling, water, noise and air; Tier II (2-10 MW) and Tier III (10 MW+) prohibited everywhere; noise limits 50 dBA day / 45 dBA night at sensitive receptors. Described as the first near-total ban in Massachusetts.",
+   "status": "in effect",
+   "date": "2026-05-05",
+   "sources": [
+    {
+     "title": "Mansfield becomes first town in Mass. to pass near-total ban on data centers",
+     "outlet": "Boston.com",
+     "date": "2026-05-13",
+     "url": "https://www.boston.com/news/local-news/2026/05/13/mansfield-becomes-first-town-in-mass-to-pass-near-total-ban-on-data-centers/"
+    },
+    {
+     "title": "Massachusetts officials set limits on AI data centers to protect water and energy resources",
+     "outlet": "Boston Globe",
+     "date": "2026-09-24",
+     "url": "https://www.bostonglobe.com/2026/09/24/metro/data-centers-massachusetts-pushback/"
+    }
+   ]
+  },
+  {
+   "id": "ma-gill-moratorium",
+   "state": "MA",
+   "jurisdiction": "Town of Gill",
+   "action": "One-year data center moratorium (Zoning Bylaw Section 18, with BESS provisions)",
+   "summary": "Planning Board bylaw: no permit or approval of any kind for a data center from adoption at Town Meeting 2026-05-04 through 2027-05-03, to allow regulations for spring 2027 Town Meeting. Town Meeting adoption confirmed only by the bylaw text's effective-date language and an aggregator listing.",
+   "status": "in effect",
+   "date": "2026-05-04",
+   "sources": [
+    {
+     "title": "BESS and Data Centers Bylaw Draft (Section 18)",
+     "outlet": "Town of Gill",
+     "date": "2026",
+     "url": "https://gillmass.org/files/BESS_and_Data_Centers_Bylaw_Draft.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ct-morris-moratorium-2026",
+   "state": "CT",
+   "jurisdiction": "Town of Morris (Planning and Zoning Commission)",
+   "action": "Moratorium on battery energy storage systems and data centers",
+   "summary": "P&Z moratorium document dated 2026-03-23 halts applications for BESS and data centers; the document states twelve months from effective date, while CT Mirror and Connecticut Public report a two-year moratorium passed in May 2026.",
+   "status": "in effect",
+   "date": "2026-05",
+   "sources": [
+    {
+     "title": "Morris - Moratorium Battery Energy Storage Systems & Data Centers",
+     "outlet": "Town of Morris Planning and Zoning Commission",
+     "date": "2026-03-23",
+     "url": "https://municipal-documents.s3.amazonaws.com/uploads/Morris-CT/planning-zoning-commission/documents/generals/153088/Morris%20-%20Moratorium%20Battery%20Energy%20Storage%20Systems%20%26%20Data%20Centers.pdf"
+    },
+    {
+     "title": "Trumbull could become home to one of CT's first AI data centers, despite new 2-year moratorium",
+     "outlet": "CT Mirror (from Connecticut Public)",
+     "date": "2026-09-11",
+     "url": "https://ctmirror.org/2026/09/11/trumbull-ai-data-center-moratorium/"
+    }
+   ]
+  },
+  {
+   "id": "ma-templeton-moratorium",
+   "state": "MA",
+   "jurisdiction": "Town of Templeton",
+   "action": "60-day data center moratorium (Town Meeting Article 38, citizen petition)",
+   "summary": "Passed at May 2026 Town Meeting; companion BESS moratorium (Art. 39) and heavy-manufacturing definition (Art. 40) failed to reach two-thirds. Source is an AI-generated meeting summary; vote count not given.",
+   "status": "in effect",
+   "date": "2026-05",
+   "sources": [
+    {
+     "title": "Templeton adopts temporary moratorium on data centers but rejects battery storage moratorium",
+     "outlet": "Citizen Portal (soar.com)",
+     "date": "2026-05-14",
+     "url": "https://cpo.soar.com/articles/7988380/Massachusetts/Templeton-adopts-temporary-moratorium-on-data-centers-but-rejects-battery-storage-moratorium"
+    }
+   ]
+  },
+  {
+   "id": "me-ld-307-moratorium",
+   "state": "ME",
+   "jurisdiction": "State of Maine (Legislature)",
+   "action": "LD 307 (HP 207) - 18-month moratorium on data centers over 20 MW plus Data Center Coordination Council",
+   "summary": "Would have barred state, local and quasi-governmental approvals for data centers with 20 MW or more of load (to late 2027 / July 1, 2028 in earlier draft) and created a coordinating council; passed House 79-62 and Senate 21-13; appropriations approval 2026-04-13; vetoed by Gov. Mills 2026-04-24; House override vote 72-65 fell short of two-thirds on 2026-04-29",
+   "status": "vetoed; override failed",
+   "date": "2026-04-29",
+   "sources": [
+    {
+     "title": "Maine Legislature passes first in the nation ban on data centers",
+     "outlet": "Maine Public (via NHPR)",
+     "date": "2026-04-13",
+     "url": "https://www.nhpr.org/2026-04-13/maine-legislature-passes-first-in-the-nation-ban-on-data-centers"
+    },
+    {
+     "title": "Jay data center can proceed after clearing legislative hurdle",
+     "outlet": "The Maine Monitor",
+     "date": "2026-04-29",
+     "url": "https://themainemonitor.org/jay-data-center-can-proceed/"
+    },
+    {
+     "title": "Jay Select Board approves town meeting warrant, backs data center plan",
+     "outlet": "The Maine Monitor",
+     "date": "2026-03-25",
+     "url": "https://themainemonitor.org/jay-backs-data-center-plan/"
+    }
+   ]
+  },
+  {
+   "id": "me-eo-5-data-center-advisory-council",
+   "state": "ME",
+   "jurisdiction": "State of Maine (Governor)",
+   "action": "Executive Order 5: An Order Establishing the Maine Data Center Advisory Council",
+   "summary": "15-member council to develop policy recommendations on large-scale data centers (electricity costs, grid stability, environment, economic growth); directs Department of Energy Resources with the PUC to find ways to shield ratepayers; first met June 3, 2026; report due to Governor and Legislature January 29, 2027",
+   "status": "in effect",
+   "date": "2026-04-29",
+   "sources": [
+    {
+     "title": "Governor Mills Signs Executive Order to Establish Maine Data Center Advisory Council",
+     "outlet": "maine.gov (Office of the Governor)",
+     "date": "2026-04-29",
+     "url": "https://www.maine.gov/governor/mills/news/governor-mills-signs-executive-order-establish-maine-data-center-advisory-council-2026-04-29"
+    },
+    {
+     "title": "Developer halts plans for data center at former Jay paper mill",
+     "outlet": "Maine Public (via NHPR)",
+     "date": "2026-06-12",
+     "url": "https://www.nhpr.org/2026-06-12/developer-halts-plans-for-data-center-at-former-jay-paper-mill"
+    }
+   ]
+  },
+  {
+   "id": "me-ld-713-bete-dirigo-exclusion",
+   "state": "ME",
+   "jurisdiction": "State of Maine (Legislature)",
+   "action": "LD 713 - excludes data centers from BETE and Dirigo Business Incentive Program",
+   "summary": "Defines data centers and excludes them from the Business Equipment Tax Exemption and Dirigo Business Incentive Program; directs DECD to study other incentives (e.g., TIF) data centers may use and report by Nov. 4, 2026; signed by Gov. Mills April 23, 2026; non-emergency, effective 90 days after adjournment",
+   "status": "enacted",
+   "date": "2026-04-23",
+   "sources": [
+    {
+     "title": "Sen. Grohoski champions new Maine law excluding data centers from tax exemption programs",
+     "outlet": "Maine Senate Democrats (mainesenate.org)",
+     "date": "2026-04-27",
+     "url": "https://www.mainesenate.org/sen-grohoski-champions-new-maine-law-excluding-data-centers-from-tax-exemption-programs/"
+    }
+   ]
+  },
+  {
+   "id": "me-bangor-moratorium",
+   "state": "ME",
+   "jurisdiction": "City of Bangor",
+   "action": "180-day data center moratorium",
+   "summary": "City Council voted 9-0 on 2026-04-13 for a 180-day moratorium to amend the Land Development Code before any data center requests",
+   "status": "adopted",
+   "date": "2026-04-13",
+   "sources": [
+    {
+     "title": "Bangor passes 180-day moratorium on data center development",
+     "outlet": "WABI",
+     "date": "2026-04-14",
+     "url": "https://www.wabi.tv/2026/04/14/bangor-passes-180-day-moratorium-data-center-development/"
+    }
+   ]
+  },
+  {
+   "id": "ma-everett-edid-restriction",
+   "state": "MA",
+   "jurisdiction": "City of Everett",
+   "action": "Zoning amendment restricting data centers in the Everett Docklands Innovation District (Section 37)",
+   "summary": "Councilors Katy Rogers, Vivian Nguyen and Stephanie Martins filed ordinance C0007-26 on 2026-01-12 to add data centers to the EDID prohibited-use table; Planning Board on 2026-04-06 unanimously endorsed an amended version requiring a special permit, capping facilities at 20,000 sq ft or 5 MW (whichever smaller) and allowing them only as ancillary uses within larger developments on the ~100-acre former ExxonMobil site being redeveloped by The Davis Companies. A citywide version was also in the works.",
+   "status": "under review",
+   "date": "2026-04-06",
+   "sources": [
+    {
+     "title": "Everett moves to rein in data centers as pushback grows across Massachusetts",
+     "outlet": "Boston.com",
+     "date": "2026-04-08",
+     "url": "https://www.boston.com/news/local-news/2026/04/08/everett-restricts-data-centers-development/"
+    },
+    {
+     "title": "Everett City Council Regular Meeting Minutes, January 12, 2026",
+     "outlet": "City of Everett",
+     "date": "2026-01-12",
+     "url": "https://cityofeverett.com/wp-content/uploads/2026/01/Minutes_RM_CC_2026-01-12.pdf"
+    },
+    {
+     "title": "Opposition to data centers grows in Mass. cities and towns",
+     "outlet": "WBUR via New England News Collaborative",
+     "date": "2026-04-06",
+     "url": "https://www.nenc.news/wbur/2026-04-06/opposition-to-data-centers-grows-in-mass-cities-and-towns"
+    }
+   ]
+  },
+  {
+   "id": "ma-northborough-5mw-cap",
+   "state": "MA",
+   "jurisdiction": "Town of Northborough",
+   "action": "Zoning amendment (Article 53) capping new data centers at 5 MW with Planning Board special permit",
+   "summary": "Town Meeting passed 67-14 (reported 2026-04-30); an amendment to lower the cap to 2.5 MW failed 11-72. Seven review criteria including electricity capacity, cooling, noise/generator testing. Source is an AI-generated meeting summary.",
+   "status": "in effect",
+   "date": "2026-04",
+   "sources": [
+    {
+     "title": "Northborough creates rules for small data centers, caps new builds at 5 MW after robust debate",
+     "outlet": "Citizen Portal (soar.com)",
+     "date": "2026-04-30",
+     "url": "https://cpo.soar.com/articles/7879582/Town-of-Northborough/Worcester-County/Massachusetts/Northborough-creates-rules-for-small-data-centers-caps-new-builds-at-5-MW-after-robust-debate"
+    }
+   ]
+  },
+  {
+   "id": "ma-lowell-moratorium",
+   "state": "MA",
+   "jurisdiction": "City of Lowell",
+   "action": "360-day zoning moratorium on new and expanded data centers",
+   "summary": "City Council voted 10-0 (one abstention) on 2026-03-10 to amend the zoning code to pause new or expanded data centers for one year (reported as 360 days), extendable by 180 days; first municipal data center moratorium in Massachusetts. Markley Lowell LLC and Tanner Street Investco LLC challenged it in Land Court (filed 2026-04-13) and agreed to dismiss in July 2026.",
+   "status": "in effect",
+   "date": "2026-03-10",
+   "sources": [
+    {
+     "title": "Massachusetts City Imposes One-Year Moratorium On Data Centers",
+     "outlet": "Bisnow",
+     "date": "2026-03-11",
+     "url": "https://www.bisnow.com/news/boston/data-center-development/massachusetts-city-imposes-one-year-moratorium-on-data-centers-133606"
+    },
+    {
+     "title": "Lowell Politics: March 15, 2026",
+     "outlet": "richardhowe.com",
+     "date": "2026-03-15",
+     "url": "https://richardhowe.com/?p=48518"
+    },
+    {
+     "title": "Is Your Community Ready for a Data Center?",
+     "outlet": "Sierra Club Massachusetts",
+     "date": "2026-03-03",
+     "url": "https://www.sierraclub.org/massachusetts/blog/2026/03/your-community-ready-data-center"
+    },
+    {
+     "title": "Challenge to Massachusetts data center moratorium fizzles as developer agrees to dismiss case",
+     "outlet": "The Cool Down (citing Lowell Sun)",
+     "date": "2026-07-18",
+     "url": "https://www.thecooldown.com/?p=739798"
+    }
+   ]
+  },
+  {
+   "id": "nh-canterbury-zoning-ban",
+   "state": "NH",
+   "jurisdiction": "Town of Canterbury",
+   "action": "Zoning amendment explicitly prohibiting data centers (2026 Warrant Article 4)",
+   "summary": "Planning Board-sponsored zoning amendment to prohibit commercial data centers, exempting home-business computing; approved by ballot vote on 2026-03-10 (Selectboard minutes of 2026-03-16 record that the amendment 'passed on Tuesday'; no tally found). No data center had been proposed. Officials: Brendan O'Donnell, Planning Board chair; Logan Snyder, Planning Board member; Rich Marcou, vice-chair (opposed sending to voters).",
+   "status": "approved",
+   "date": "2026-03-10",
+   "sources": [
+    {
+     "title": "Canterbury voters to consider banning data centers from coming to town, whether or not it seems likely they will",
+     "outlet": "NHPR (Concord Monitor / Granite State News Collaborative)",
+     "date": "2026-03-04",
+     "url": "https://www.nhpr.org/nh-news/2026-03-04/canterbury-town-meeting-voters-consider-banning-data-centers"
+    },
+    {
+     "title": "Board of Selectmen Minutes, March 16, 2026",
+     "outlet": "Town of Canterbury",
+     "date": "2026-03-16",
+     "url": "https://www.canterburynh.gov/wp-content/uploads/2026/03/2026-03-16-Board-of-Selectmen-Minutes.pdf"
+    },
+    {
+     "title": "In New England, towns are using a very old approach to take on data centers",
+     "outlet": "WBUR (NHPR / New England News Collaborative)",
+     "date": "2026-10-21",
+     "url": "https://www.wbur.org/news/2026/10/21/data-centers-town-meeting-local-control-new-england"
+    }
+   ]
+  },
+  {
+   "id": "vt-royalton-moratorium",
+   "state": "VT",
+   "jurisdiction": "Town of Royalton",
+   "action": "Five-year moratorium on AI and cryptocurrency data centers",
+   "summary": "Approved by show of hands at Town Meeting on 2026-03-03 (about 154 voters attended); Planning Commission to write the policy into the town plan for Selectboard approval. No specific facility had been proposed in Royalton. Officials: Geo Honigford, Planning Commission chair.",
+   "status": "approved",
+   "date": "2026-03-03",
+   "sources": [
+    {
+     "title": "Results: Royalton voters approve data center ban",
+     "outlet": "Valley News",
+     "date": "2026-03-03",
+     "url": "https://vnews.com/2026/03/03/royalton-ai-crypto-moratorium-approved/"
+    },
+    {
+     "title": "Royalton voters say no to AI data centers",
+     "outlet": "WCAX",
+     "date": "2026-03-04",
+     "url": "https://www.wcax.com/2026/03/04/royalton-voters-say-no-ai-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "ny-psc-26-e-0045-energize-ny-large-load",
+   "state": "NY",
+   "jurisdiction": "New York Public Service Commission",
+   "action": "Case 26-E-0045, Energize NY Development proceeding on large-load interconnection reforms and cost allocation",
+   "summary": "Announced by Gov. Hochul 2026-01-13 and formally launched 2026-02-12: examines interconnection processes, cost-allocation rules and tariff structures for large loads such as data centers, with the stated aim that projects driving exceptional demand without exceptional public benefit pay the costs they create or supply their own power; stakeholder comments, technical conference and staff white paper to follow. EO 62 later directed DPS to run the data center GEIS through this proceeding.",
+   "status": "pending",
+   "date": "2026-02-12",
+   "sources": [
+    {
+     "title": "Hochul moves to make data centers pay for grid upgrades",
+     "outlet": "FingerLakes1.com",
+     "date": "2026-02-13",
+     "url": "https://www.fingerlakes1.com/2026/02/13/hochul-moves-to-make-data-centers-pay-for-grid-upgrades/"
+    },
+    {
+     "title": "PSC Adopts Draft Scope for Environmental Review of Data Centers and Large Electric Loads (press release 26085)",
+     "outlet": "NYS Department of Public Service",
+     "date": "2026-09-17",
+     "url": "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ny-s9144-krueger-three-year-moratorium",
+   "state": "NY",
+   "jurisdiction": "New York State Legislature",
+   "action": "S9144 (Sen. Liz Krueger; Assembly companion by Asm. Anna Kelles): three-year-plus moratorium on data centers of 20 MW+",
+   "summary": "Introduced 2026-02-06; would pause state and local permits for 20 MW+ data centers for at least three years and 90 days pending a DEC generic EIS and PSC rate-protection orders. Elements were folded into S10642.",
+   "status": "superseded (provisions folded into S10642/A11560)",
+   "date": "2026-02-06",
+   "sources": [
+    {
+     "title": "New York State proposes sweeping data center moratorium and regulatory review (S9144)",
+     "outlet": "Nixon Peabody",
+     "date": "2026-02-11",
+     "url": "https://www.nixonpeabody.com/-/media/files/alerts/2026/02/new-york-state-proposes-sweeping-data-center-moratorium-and-regulatory-review-s9144.pdf"
+    },
+    {
+     "title": "NY Democratic lawmakers, environmental groups continue push for data center rules",
+     "outlet": "E&E News",
+     "date": "2026-07-27",
+     "url": "https://www.eenews.net/articles/ny-democratic-lawmakers-environmental-groups-continue-push-for-data-center-rules/"
+    }
+   ]
+  },
+  {
+   "id": "ny-s9144-three-year-moratorium-bill",
+   "state": "NY",
+   "jurisdiction": "New York State Legislature",
+   "action": "S9144 (introduced 2026-02-06): proposed moratorium of at least three years and ninety days on state and local permits for data centers of 20 MW or more",
+   "summary": "Earlier, stronger version of the data center moratorium: 3-year-plus pause on new permits for 20 MW+ data centers; DEC generic environmental impact statement and later regulations including minimum renewable/storage share; PSC rate-impact report within 18 months and later orders requiring data centers to bear infrastructure and fuel-price costs. Superseded by the one-year S10642/A11560 that passed in June 2026.",
+   "status": "superseded (not enacted)",
+   "date": "2026-02-06",
+   "sources": [
+    {
+     "title": "New York State proposes sweeping data center moratorium and regulatory review (S9144)",
+     "outlet": "Nixon Peabody",
+     "date": "2026-02-11",
+     "url": "https://www.nixonpeabody.com/-/media/files/alerts/2026/02/new-york-state-proposes-sweeping-data-center-moratorium-and-regulatory-review-s9144.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nyc-int-0003-2026-data-center-siting-study",
+   "state": "NY",
+   "jurisdiction": "New York City Council",
+   "action": "Int 0003-2026 (Speaker Julie Menin): study and report on the feasibility and impact of siting data centers in New York City",
+   "summary": "Would require the Office of Long-Term Planning and Sustainability to identify potential data center sites, assess grid, water, rate, economic and quality-of-life impacts, and recommend local law or zoning changes, with a report within one year. Introduced 2026-01-29, in the Committee on Environmental Protection and Waterfronts. Re-introduction of Int 1485-2025 (introduced 2025-11-25, filed at end of session). No NYC Local Law on data centers found; the Council's September 2026 AI bill slate contained no data center bill.",
+   "status": "pending (in committee)",
+   "date": "2026-01-29",
+   "sources": [
+    {
+     "title": "NYC Council Introduction 0003-2026",
+     "outlet": "intro.nyc (NYC Council legislation mirror)",
+     "date": "2026-01-29",
+     "url": "https://intro.nyc/0003-2026+"
+    },
+    {
+     "title": "NYC Council Introduction 1485-2025",
+     "outlet": "intro.nyc (NYC Council legislation mirror)",
+     "date": "2025-11-25",
+     "url": "https://intro.nyc/1485-2025+"
+    },
+    {
+     "title": "NYC Council announces slate of bills aimed at regulating AI",
+     "outlet": "6sqft",
+     "date": "2026-09-25",
+     "url": "https://www.6sqft.com/nyc-council-announces-slate-of-bills-aimed-at-regulating-ai/"
+    }
+   ]
+  },
+  {
+   "id": "nh-hudson-zoning-definition",
+   "state": "NH",
+   "jurisdiction": "Town of Hudson",
+   "action": "Proposed zoning amendment (Amendment 4) defining data centers and adding them as a permitted use in industrial zones by special exception",
+   "summary": "Planning Board public hearing 2026-01-07 on a warrant article to define 'data center' and allow the use in industrial zones subject to a Zoning Board special exception; board members disagreed on the definition's adequacy and one favored a ban. No active proposal existed. Officials: Tim Malley, Planning Board chair; James Crowley, Victor Oates, Julia Paquin, Planning Board members; Ben Witham-Gradert, Associate Planner; Bob Guessferd, Selectman liaison.",
+   "status": "proposed (March 2026 ballot outcome not verified)",
+   "date": "2026-01-07",
+   "sources": [
+    {
+     "title": "Planning Board Says Data Center Proposal Needs Clearer Definition",
+     "outlet": "Hudson Times",
+     "date": "2026-01-18",
+     "url": "https://hudsontimes.net/planning-board-says-data-center-proposal-needs-clearer-definition/"
+    }
+   ]
+  },
+  {
+   "id": "vt-s205-moratorium",
+   "state": "VT",
+   "jurisdiction": "State of Vermont",
+   "action": "S.205, An act relating to a temporary moratorium on AI data centers and a report on their construction and operation",
+   "summary": "Would impose a temporary (reported four-year) moratorium on AI data centers, defined as facilities needing more than 100 MW of new load, pending a state study. Sponsors: Sens. Rebecca White (lead), Seth Bongartz, Ruth Hardy, Joseph Major, Tanya Vyhovsky. Read first time and referred to Senate Finance 2026-01-06; committee took testimony in January-February 2026; no further floor action recorded.",
+   "status": "pending; not advanced out of committee",
+   "date": "2026-01-06",
+   "sources": [
+    {
+     "title": "S.205 bill status",
+     "outlet": "Vermont General Assembly",
+     "date": "2026-01-06",
+     "url": "https://legislature.vermont.gov/bill/status/2026/S.0205"
+    },
+    {
+     "title": "Concern over big data centers is growing. Is Vermont likely to get one?",
+     "outlet": "Vermont Public",
+     "date": "2026-02-26",
+     "url": "https://www.vermontpublic.org/local-news/2026-02-26/concern-over-big-data-centers-is-growing-is-vermont-likely-to-get-one"
+    },
+    {
+     "title": "Results: Royalton voters approve data center ban",
+     "outlet": "Valley News",
+     "date": "2026-03-03",
+     "url": "https://vnews.com/2026/03/03/royalton-ai-crypto-moratorium-approved/"
+    }
+   ]
+  },
+  {
+   "id": "ma-shutesbury-moratorium-prohibition",
+   "state": "MA",
+   "jurisdiction": "Town of Shutesbury",
+   "action": "Special Town Meeting Article 10: moratorium and prohibition on data centers",
+   "summary": "Planning Board voted 6-1 in September 2025 to advance; adopted at 2025-09-30 Special Town Meeting; approved by the Attorney General (letter dated January 2026). Adds data centers to the use table as not permitted in RR, FC, TC and LW districts and imposes a moratorium through 2026-06-20 while the Planning Board drafts regulations for the spring 2026 Town Meeting. Regional coverage in Aug-Sept 2026 describes Shutesbury as having banned data centers.",
+   "status": "in effect",
+   "date": "2025-09-30",
+   "sources": [
+    {
+     "title": "Attorney General decision posting, 2025 Special Town Meeting",
+     "outlet": "Town of Shutesbury",
+     "date": "2026-01",
+     "url": "https://shutesbury.org/sites/default/files/AGO%20decision%20posting_2025%20STM.pdf"
+    },
+    {
+     "title": "Shutesbury eyes moratorium on data centers",
+     "outlet": "Daily Hampshire Gazette",
+     "date": "2025-09-12",
+     "url": "https://gazettenet.com/?p=405355"
+    }
+   ]
+  },
+  {
+   "id": "ct-2021-data-center-incentive-law",
+   "state": "CT",
+   "jurisdiction": "State of Connecticut",
+   "action": "2021 data center tax incentive law (HB 6514), signed 2021-03-04",
+   "summary": "Lets DECD sign 20- or 30-year agreements exempting 'qualified data centers' from sales/use and property taxes for investments of at least $200M ($50M in enterprise/opportunity zones); requires a host fee agreement with the municipality. Only Cigna (Windsor) has used it; DECD reviewed two applications and none in 2026. Repeal bill SB 245 died in 2026; Gov. Lamont's office open to changing or eliminating it.",
+   "status": "in effect",
+   "date": "2021-03-04",
+   "sources": [
+    {
+     "title": "Fazio opposed to data-center tax break, not data centers",
+     "outlet": "CT Mirror",
+     "date": "2026-09-03",
+     "url": "https://ctmirror.org/2026/09/03/fazio-opposed-to-data-center-tax-break-not-data-centers/"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  }
+ ]
+}

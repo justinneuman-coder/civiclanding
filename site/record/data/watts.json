@@ -1,0 +1,980 @@
+[
+ {
+  "tier": "A documented load",
+  "state": "CT",
+  "town": "Wallingford",
+  "site": "Bristol-Myers Squibb research campus",
+  "event": "Closed 2018",
+  "documented": "4.7 MW peak load, from a case study of its on-site power plant. 915,000 sq ft on 180 acres, sold for $5 million. The main buildings have since been demolished. Served by the town's own electric division.",
+  "sources": [
+   "https://www.energy-xprt.com/articles/bristol-myers-squibb-4-7-mw-chp-system-case-study-846458",
+   "https://nerej.com/calare-properties-purchases-915-000-s-f-5-research-pkwy-for-5-million",
+   "https://hartfordbusiness.com/article/vacant-suburban-office-parks-present-challenges-opportunities-for-ct-landlords/"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "A documented load",
+  "state": "NY",
+  "town": "Ilion",
+  "site": "Remington Arms factory",
+  "event": "Closed 2024",
+  "documented": "8.244 MW maximum demand, stated in the interconnection agreement between National Grid and the Village of Ilion, from about 2011. Served by the village's own electric utility.",
+  "sources": [
+   "https://nyisoviewer.etariff.biz/viewerdoclibrary/Filing/Filing1413/1413FilingSections/Ilion%20IA%20Clean_FID%20173%20w%20gifs_22416.pdf"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "MA",
+  "town": "Holyoke",
+  "site": "Trulieve cultivation facility",
+  "event": "Closed 2023",
+  "documented": "In 2021 the Holyoke Gas & Electric project engineer forecast the facility would use 4 MW at peak. A forecast, not a measured load.",
+  "sources": [
+   "https://businesswest.com/issues/may-12-2021/files/basic-html/page91.html",
+   "https://filecache.investorroom.com/mr5ircnw_trulieve/471/download/TCNNF%20%28Trulieve%20Cannabis%20Corp%20%28Sub%20Voting%29%29%20%20%2810-Q%29%202024-08-06.pdf"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "MA",
+  "town": "Hudson",
+  "site": "Former Intel and Digital Equipment campus",
+  "event": "Cut back 2015",
+  "documented": "A 2014 broker listing offered 23 MW of power with redundancy. A seller's claim, not a utility figure.",
+  "sources": [
+   "https://www.globenewswire.com/news-release/2014/05/22/1045017/0/en/Binswanger-Named-Exclusive-Agent-for-Technology-Campus-In-Hudson-Massachusetts.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "ME",
+  "town": "Jay",
+  "site": "Androscoggin Mill",
+  "event": "Closed 2023",
+  "documented": "A partner in the redevelopment company says the site has 82 MW from Central Maine Power. The utility has not confirmed the figure.",
+  "sources": [
+   "https://siteselection.com/maine-shutdown-2-0-mill-redevelopment-project-stymied-by-data-center-resistance/"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "ME",
+  "town": "Limestone",
+  "site": "Former Loring Air Force Base",
+  "event": "Closed base, now a business park",
+  "documented": "Versant Power said in 2025 that 50 MW of capacity is available and that grid upgrades would likely be needed.",
+  "sources": [
+   "https://insideclimatenews.org/news/26112025/maine-data-center-green-innovation/"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "ME",
+  "town": "Madison",
+  "site": "Madison Paper Industries mill",
+  "event": "Closed 2016",
+  "documented": "Used about 350 million kWh a year, about 40% of it from its own hydropower. Energy use, not peak load.",
+  "sources": [
+   "https://www.centralmaine.com/?p=850616"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "NY",
+  "town": "Tonawanda",
+  "site": "Sumitomo Rubber tire plant",
+  "event": "Closed 2024",
+  "documented": "In 2017 the plant held 12 MW of low-cost Niagara hydropower from the New York Power Authority, plus a new 1.5 MW allocation. A power allocation, not a measured load. What became of it after closure is not documented.",
+  "sources": [
+   "https://www.governor.ny.gov/sites/default/files/atoms/files/05.03.17.rel_.HYDROPOWER_Russian.pdf"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "RI",
+  "town": "Burrillville (Pascoag)",
+  "site": "Daniele Prosciutto plant",
+  "event": "Cut back 2015",
+  "documented": "Named by the Pascoag Utility District as its largest customer, leaving the service area. The utility forecast a 10% drop in its sales. By 2022 the utility reported its supply lines near their limits at peak.",
+  "sources": [
+   "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/eventsactions/docket/4529-Pascoag-Ord21866%284-1-15%29.pdf",
+   "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/eventsactions/docket/5134-PascoagUtility-Ord24315-%282-21-22%29.pdf"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "VT",
+  "town": "Essex Junction and Williston",
+  "site": "GlobalFoundries chip plant",
+  "event": "Operating",
+  "documented": "Uses 381.2 million kWh a year, 8% of all electricity used in Vermont, as reported in 2022. Not a closure. GMP names the “Williston GF Campus” among its five studied locations.",
+  "sources": [
+   "https://vtdigger.org/2022/10/24/public-utility-commission-allows-globalfoundries-to-set-up-its-own-electric-utility/",
+   "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/H.727/Witness%20Documents/H.727~Candace%20Morgan~%20Data%20Centers%20~4-22-2026.pdf"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "Another electrical figure on record",
+  "state": "VT",
+  "town": "Vernon",
+  "site": "Vermont Yankee nuclear plant",
+  "event": "Retired 2014",
+  "documented": "604 MW of generating capacity, which is not load. The switchyard remains. Green Mountain Power names “Vernon adjacent to the former VY site” among five places it studied for 50 to 200 MW of new load.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=19811",
+   "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/H.727/Witness%20Documents/H.727~Candace%20Morgan~%20Data%20Centers%20~4-22-2026.pdf"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "CT",
+  "town": "Bridgeport",
+  "site": "Bridgeport Harbor Station Unit 3",
+  "event": "Retired 2021",
+  "documented": "400 MW coal unit: generating capacity, not load.",
+  "sources": [
+   "https://www.power-eng.com/coal/pseg-exits-coal-fired-power-with-bridgeport-harbor-station-retirement/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "CT",
+  "town": "Groton",
+  "site": "Pfizer research campus",
+  "event": "Cut back 2013",
+  "documented": "750,000 sq ft of laboratory space torn down. No electrical figure published.",
+  "sources": [
+   "https://www.ctpublic.org/business/2013-03-28/pfizer-will-tear-down-empty-lab-space-in-groton"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "CT",
+  "town": "Killingly",
+  "site": "Walgreens distribution center",
+  "event": "Closed 2024",
+  "documented": "460,362 sq ft; 322 jobs. No electrical figure published.",
+  "sources": [
+   "https://hartfordbusiness.com/article/walgreens-plans-to-close-killingly-distribution-center-cut-322-jobs/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "CT",
+  "town": "West Haven and Orange",
+  "site": "Bayer HealthCare campus",
+  "event": "Closed 2007",
+  "documented": "136 acres. Reused: now Yale West Campus.",
+  "sources": [
+   "https://news.yale.edu/2007/06/13/yale-university-expand-medical-and-scientific-research-programs-acquisition-bayer-complex"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "MA",
+  "town": "Everett",
+  "site": "Mystic Generating Station campus",
+  "event": "Retired 2024",
+  "documented": "1413 MW of generating capacity, which is not load.",
+  "sources": [
+   "https://www.eia.gov/Todayinenergy/detail.php?id=62404"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "MA",
+  "town": "Fitchburg",
+  "site": "Former Greif containerboard mill",
+  "event": "Closed 2025",
+  "documented": "650,000 sq ft. No electrical figure published.",
+  "sources": [
+   "https://www.prnewswire.com/news-releases/global-equipment-international-llc--snow-west-group-realty-llc-announce-acquisition-of-greif-containerboard-paper-mill-auction-and-redevelopment-plans-underway-302604305.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "MA",
+  "town": "Lawrence and Methuen",
+  "site": "Former Polartec",
+  "event": "Closed 2016",
+  "documented": "600,000 sq ft. No electrical figure published.",
+  "sources": [
+   "https://bankerandtradesman.com/polartec-departs-new-owner-seeks-organic-growth/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "MA",
+  "town": "Montague (Turners Falls)",
+  "site": "Southworth",
+  "event": "Closed 2017",
+  "documented": "244,000 sq ft. 60 jobs. No electrical figure published.",
+  "sources": [
+   "https://montague-ma.gov/files/Turners_Falls_Opportunity_Zone_Approved_2018.pdf"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "MA",
+  "town": "Paxton",
+  "site": "Former Anna Maria College campus",
+  "event": "Closed 2026",
+  "documented": "340,000 sq ft. No electrical figure published.",
+  "sources": [
+   "https://www.massdevelopment.com/news/massdevelopment-awards-grant-to-town-of-paxton-to-support-future-uses-of-anna-maria-college-campus/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "MA",
+  "town": "Somerset",
+  "site": "Brayton Point Power Station",
+  "event": "Retired 2017",
+  "documented": "1493 MW of generating capacity, which is not load.",
+  "sources": [
+   "https://www.masscec.com/resources/brayton-point-power-plant-site"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "ME",
+  "town": "Bucksport",
+  "site": "Verso paper mill",
+  "event": "Closed 2014",
+  "documented": "570 jobs. The adjacent power plant was reported at 273 MW of generating capacity, which is not load. No figure for the mill itself.",
+  "sources": [
+   "https://www.bangordailynews.com/2014/10/01/news/verso-mill-in-bucksport-to-close-by-years-end-570-to-lose-jobs/"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "ME",
+  "town": "East Millinocket",
+  "site": "Former Great Northern Paper mill",
+  "event": "Closed 2008",
+  "documented": "The adjacent hydro station can produce up to 75 MW: generating capacity, not load.",
+  "sources": [
+   "https://www.datacenterknowledge.com/business/a-water-cooled-data-center-where-an-abandoned-paper-mill-stood"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "ME",
+  "town": "Millinocket",
+  "site": "Former Great Northern Paper mill",
+  "event": "Closed 2008",
+  "documented": "The adjacent hydro station can produce up to 75 MW: generating capacity, not load.",
+  "sources": [
+   "https://www.datacenterknowledge.com/business/a-water-cooled-data-center-where-an-abandoned-paper-mill-stood"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "NH",
+  "town": "Berlin",
+  "site": "Former Fraser Papers pulp mill",
+  "event": "Closed 2006",
+  "documented": "A 75 MW wood-fired power plant now stands on part of the site: generating capacity, not load.",
+  "sources": [
+   "https://clui.org/ludb/site/berlin-pulp-mill-site"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "NH",
+  "town": "Nashua",
+  "site": "Former Daniel Webster College campus",
+  "event": "Closed 2017",
+  "documented": "280,000 sq ft. No electrical figure published.",
+  "sources": [
+   "https://www.nhpr.org/nh-news/2017-10-23/for-sale-a-53-acre-college-campus-with-airplane-hangar-in-nashua"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "NH",
+  "town": "Portsmouth",
+  "site": "Schiller Station",
+  "event": "Retired 2020",
+  "documented": "155 MW of generating capacity, which is not load.",
+  "sources": [
+   "https://www.yahoo.com/news/end-coal-nh-schiller-station-202419345.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "NY",
+  "town": "Lansing",
+  "site": "Cayuga",
+  "event": "Retired 2019",
+  "documented": "322.5 MW of generating capacity, which is not load.",
+  "sources": [
+   "https://www.nyserda.ny.gov/-/media/Project/Climate/Files/2020-12-03-JTWG-meeting-presentation.pdf"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "NY",
+  "town": "Lyonsdale",
+  "site": "Former ReEnergy Lyonsdale biomass plant",
+  "event": "Idled 2017",
+  "documented": "22 MW of generating capacity, which is not load.",
+  "sources": [
+   "https://linkinglewiscounty.com/001712/ReEnergy-Officials-Announce-Lyonsdale-Biomass-Plant-to-Close-December-29.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "NY",
+  "town": "Somerset",
+  "site": "Somerset coal plant",
+  "event": "Retired 2020",
+  "documented": "655.1 MW of generating capacity, which is not load.",
+  "sources": [
+   "https://www.nyserda.ny.gov/-/media/Project/Climate/Files/2020-12-03-JTWG-meeting-presentation.pdf"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "RI",
+  "town": "Pawtucket",
+  "site": "Former Memorial Hospital of Rhode Island",
+  "event": "Closed 2018",
+  "documented": "386,404 sq ft. No electrical figure published.",
+  "sources": [
+   "https://nerej.com/print/62589"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A generator's size or a floor area, no load",
+  "state": "VT",
+  "town": "Bennington",
+  "site": "Energizer battery plant",
+  "event": "Closed 2019",
+  "documented": "About 300,000 sq ft on nine acres, per a 2021 town report. No electrical figure published.",
+  "sources": [
+   "https://cms5.revize.com/revize/bennington/Document%20Center/Government/Documents%20and%20Reports/energizer_report_final_9.29.21.pdf"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "CT",
+  "town": "Cheshire",
+  "site": "Macy's fulfillment centers",
+  "event": "Closing 2026 to 2027",
+  "documented": "993 jobs. No size or electrical figure published.",
+  "sources": [
+   "https://www.retaildive.com/news/macys-layoffs-cheshire-connecticut-fulfillment-center/809837/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "CT",
+  "town": "Sprague",
+  "site": "Fusion Paperboard mill",
+  "event": "Closed 2014",
+  "documented": "145 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.recyclingtoday.com/news/fusion-paperboard-closing-versailles-connecticut-mill"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "Ayer",
+  "site": "Nashoba Valley Medical Center",
+  "event": "Closed 2024",
+  "documented": "500 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.aol.com/articles/2-years-nashoba-valley-hospital-144418000.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "Boston (Dorchester)",
+  "site": "Former Carney Hospital campus, Dorchester",
+  "event": "Closed 2024",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.wbur.org/news/2026/07/23/boston-planning-filing-carney-hospital-developers"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "Great Barrington",
+  "site": "Former Bard College at Simon's Rock Great Barrington campus",
+  "event": "Closed 2025",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://simons-rock.edu/about/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "Holyoke",
+  "site": "Former Hampden Papers complex",
+  "event": "Closed 2020",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.westernmassnews.com/2026/06/03/proposed-data-center-sparks-controversy-holyoke/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "Holyoke",
+  "site": "Former Mt. Tom Generating Station",
+  "event": "Retired 2014",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.engie-na.com/wp-content/uploads/Mt-Tom-CCR-Initial-Inspection-Report.pdf"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "Lee",
+  "site": "Eagle Mill",
+  "event": "Closed 2008",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.masshousing.com/press/eagle-mill-lee/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "North Adams",
+  "site": "Former Crane Stationery North Adams plant",
+  "event": "Closed 2020",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.iberkshires.com/story/74454/Crane-Stationery-Future-Uncertain-With-Reports-of-Layoffs.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "Plymouth",
+  "site": "Pilgrim Nuclear Power Station",
+  "event": "Retired 2019",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://holtecinternational.com/company/divisions/hdi/our-fleet/pilgrim/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "Salem",
+  "site": "Former Salem Harbor oil/coal plant land",
+  "event": "Retired 2014",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.masscec.com/press/masscec-city-salem-and-crowley-announce-agreements-salem-offshore-wind-terminal"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "MA",
+  "town": "West Springfield",
+  "site": "West Springfield Generating Station",
+  "event": "Retired 2022",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.canarymedia.com/articles/batteries/a-big-battery-is-replacing-this-old-massachusetts-fossil-power-plant"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "ME",
+  "town": "Burnham",
+  "site": "Pride Manufacturing plant",
+  "event": "Closed 2026",
+  "documented": "115 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.centralmaine.com/?p=3297855"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "ME",
+  "town": "Lewiston",
+  "site": "Mid Maine CPL bakery",
+  "event": "Closed 2026",
+  "documented": "65 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.bangordailynews.com/2026/01/09/central-maine/central-maine-business/lewiston-maine-dunkin-mid-maine-cpl-closure"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "ME",
+  "town": "Lincoln",
+  "site": "Lincoln Technology Park",
+  "event": "Closed 2015",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.bangordailynews.com/2024/08/08/penobscot/penobscot-business/what-we-know-form-electric-worlds-largest-battery-system-lincoln-maine-joam40zk0w"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "ME",
+  "town": "Old Town",
+  "site": "ND Paper Old Town pulp mill, Portland Ave.",
+  "event": "Idled 2023",
+  "documented": "200 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.bangordailynews.com/2023/03/28/bangor/nd-paper-mill-shutting-down-extended-period"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "ME",
+  "town": "Waterville",
+  "site": "Northern Light Inland Hospital",
+  "event": "Closed 2025",
+  "documented": "392 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.pressherald.com/2026/04/12/inland-hospital-closed-a-year-ago-watervilles-wounds-are-still-fresh/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "ME",
+  "town": "Westbrook",
+  "site": "Sappi Westbrook mill",
+  "event": "Cut back 2020",
+  "documented": "75 jobs. No electrical figure published.",
+  "sources": [
+   "https://paperage.com/2020news/07_09_2020sappi_westbrook_mill_pm9.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NH",
+  "town": "Bow",
+  "site": "Merrimack Station coal plant",
+  "event": "Retired 2025",
+  "documented": "About 400 acres. At the owner's request, Eversource studied the viability of connecting a 350 MW project. No load figure published.",
+  "sources": [
+   "https://www.bostonglobe.com/2026/09/02/metro/bow-nh-data-center/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NH",
+  "town": "Colebrook",
+  "site": "American Performance Polymers glove plant",
+  "event": "Cut back 2022",
+  "documented": "170 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.nhpr.org/nh-news/2022-09-06/35-million-in-federal-aid-helps-colebrook-glove-maker-expand-but-not-avoid-170-layoffs"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NH",
+  "town": "Gorham (extends into Berlin)",
+  "site": "White Mountain Paper Co. mill (former Fraser",
+  "event": "Cut back 2021",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.conwaydailysun.com/business/local/new-owners-to-raze-40-of-gorham-paper-mill/article_6286ede8-d37f-11eb-be82-cfc10f027d3e.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NH",
+  "town": "Keene",
+  "site": "Smiths Medical plant",
+  "event": "Closing announced 2024",
+  "documented": "220 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.massdevice.com/smiths-medical-closing-nh-plant-220-jobs/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NH",
+  "town": "Manchester",
+  "site": "True Value regional distribution center",
+  "event": "Closed 2024",
+  "documented": "84 jobs. No electrical figure published.",
+  "sources": [
+   "https://aol.com/news/true-value-trims-inventory-closes-224900843.html"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NH",
+  "town": "Manchester",
+  "site": "Osram Sylvania plant",
+  "event": "Closed 2014",
+  "documented": "139 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.nhpr.org/nh-news/2014-03-20/state-working-on-job-fair-for-laid-off-osram-sylvania-employees"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NH",
+  "town": "Merrimack",
+  "site": "Saint-Gobain Performance Plastics plant, Daniel Webster Highway",
+  "event": "Closed 2023",
+  "documented": "164 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.nhpr.org/nh-news/2023-08-23/saint-gobain-announces-closure-of-merrimack-facility-at-the-center-of-pfas-controversy"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NH",
+  "town": "Northumberland (Groveton)",
+  "site": "Former Wausau Paper mill, Groveton",
+  "event": "Closed 2007",
+  "documented": "300 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.nhpr.org/north-country/2012-02-23/can-a-700-000-bet-bring-a-new-industry-to-the-north-country"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Buchanan and Cortlandt",
+  "site": "Indian Point Energy Center",
+  "event": "Retired 2021",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://holtecinternational.com/company/divisions/hdi/our-fleet/indian-point/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Deferiet",
+  "site": "Former St. Regis",
+  "event": "Closed 2004",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.nationalgrid.com/news/national-grid-economic-development-program-support-redevelopment-plans-former-paper-mill-deferiet"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Dunkirk",
+  "site": "Carriage House Foods Dunkirk plant",
+  "event": "Closed 2015",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.ny.gov/sites/default/files/atoms/files/Dunkirk.pdf"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Dunkirk",
+  "site": "Dunkirk Generating Station",
+  "event": "Retired 2016",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://chautauquacountyny.gov/liveworkplay/news/local-officials-explore-nuclear-energy-opportunities-former-nrg-site-national"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Fort Edward",
+  "site": "Former GE capacitor manufacturing plant, Route 4/Broadway",
+  "event": "Closed 2016",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.ctinsider.com/news/article/Last-of-GE-s-Fort-Edward-factory-is-removed-15994464.php"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Fredonia",
+  "site": "Carriage House Foods Fredonia plant",
+  "event": "Closed 2015",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.ny.gov/sites/default/files/atoms/files/Dunkirk.pdf"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Massena",
+  "site": "Alcoa Massena East",
+  "event": "Closed 2014",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/4281/000119312514157120/d701633d10q.htm"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Massena",
+  "site": "General Motors Massena Powertrain",
+  "event": "Closed 2009",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.massenany.gov/DocumentCenter/View/1015/MassenaBOA_Executive-Summary"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Newton Falls",
+  "site": "Newton Falls Fine Paper mill",
+  "event": "Closed 2011",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://clui.org/projects/adirondack/explore-adirondack_park/newton-falls-paper-plant"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Niagara Falls",
+  "site": "Former Chemours Niagara Reactive Metals Solutions plant",
+  "event": "Closed 2016",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1627223/000156459018026512/cc-10q_20180930.htm"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Niagara Falls",
+  "site": "Goodyear Niagara Falls chemical plant",
+  "event": "Closed 2026",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://www.btpm.org/local/2026-11-13/dec-to-inspect-niagara-falls-goodyear-plant-as-full-closure-nears-date-unknown"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "NY",
+  "town": "Tonawanda",
+  "site": "Huntley Generating Station",
+  "event": "Retired 2016",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202024/R9/15N24_NRG_Huntley_Landfill_ind_R9_2024.2025-02-27.AR.pdf"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "RI",
+  "town": "East Providence (Rumford)",
+  "site": "Ennovi Advanced Mobility Solutions plant, Rumford",
+  "event": "Closed 2025",
+  "documented": "205 jobs. No electrical figure published.",
+  "sources": [
+   "https://eastprovidenceri.gov/node/6421"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "RI",
+  "town": "Pawtucket",
+  "site": "Hasbro headquarters",
+  "event": "Closing December 24, 2026",
+  "documented": "587 jobs moving to Boston. The company plans to list the building for sale. No electrical figure published.",
+  "sources": [
+   "https://www.newsfromthestates.com/node/432486"
+  ],
+  "status": "Checked twice"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "RI",
+  "town": "Smithfield",
+  "site": "Honeywell factory",
+  "event": "Closed 2023",
+  "documented": "122 jobs. No electrical figure published.",
+  "sources": [
+   "https://pbn.com/honeywell-to-close-smithfield-factory-100-workers-to-be-laid-off/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "RI",
+  "town": "Warren",
+  "site": "TPI Composites plant",
+  "event": "Cut back 2023",
+  "documented": "52 jobs. No electrical figure published.",
+  "sources": [
+   "https://pbn.com/tpi-composites-lays-off-52-employees-in-warren/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "VT",
+  "town": "Barre",
+  "site": "Booth Bros. dairy plant (HP Hood)",
+  "event": "Closed 2026",
+  "documented": "About 50 jobs. No electrical figure published.",
+  "sources": [
+   "https://vtdigger.org/2025/09/25/hood-plans-to-close-dairy-plant-in-barre/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "VT",
+  "town": "Enosburg Falls",
+  "site": "Franklin Foods cream cheese plant",
+  "event": "Closed 2026",
+  "documented": "99 jobs. A new owner plans a smaller operation.",
+  "sources": [
+   "https://www.sevendaysvt.com/food-drink/agriculture/the-closures-of-four-dairy-plants-lead-to-worry-in-vermont/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "VT",
+  "town": "Georgia",
+  "site": "Perrigo infant formula plant",
+  "event": "Phasing out through 2027",
+  "documented": "No electrical figure published.",
+  "sources": [
+   "https://vtdigger.org/2025/03/06/perrigo-to-shut-down-vermont-facility-affecting-more-than-400-employees/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "VT",
+  "town": "Lunenburg",
+  "site": "Former Gilman paper mill",
+  "event": "Closed 2007",
+  "documented": "Mostly empty since. No electrical figure published.",
+  "sources": [
+   "https://www.wcax.com/2025/11/06/lunenburg-looks-grow-with-community-revitalization-projects/?outputType=amp"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "VT",
+  "town": "North Springfield",
+  "site": "JELD-WEN plant",
+  "event": "Closed 2022",
+  "documented": "80 jobs. No electrical figure published.",
+  "sources": [
+   "https://vtdigger.org/2022/06/24/springfield-no-stranger-to-factory-shutdowns-hopeful-laid-off-workers-can-find-work-in-hot-market/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "VT",
+  "town": "Putney",
+  "site": "Putney Paper mill",
+  "event": "Closed 2024",
+  "documented": "127 jobs. The company cited “the high cost of energy in the region.” No electrical figure published.",
+  "sources": [
+   "https://vtdigger.org/2024/01/17/putney-paper-mill-shuts-down-eliminating-jobs-for-127-workers/"
+  ],
+  "status": "First pass"
+ },
+ {
+  "tier": "A closure on record, nothing else",
+  "state": "VT",
+  "town": "St. Albans",
+  "site": "Dairy Farmers of America creamery",
+  "event": "Idled 2026",
+  "documented": "81 jobs. No electrical figure published.",
+  "sources": [
+   "https://www.sevendaysvt.com/food-drink/agriculture/the-closures-of-four-dairy-plants-lead-to-worry-in-vermont/"
+  ],
+  "status": "First pass"
+ }
+]

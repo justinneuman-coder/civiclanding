@@ -1,0 +1,2736 @@
+{
+ "generated": "2026-11-09",
+ "projects": [
+  {
+   "id": "nh-bow-merrimack-station",
+   "state": "NH",
+   "municipality": "Bow",
+   "county": "Merrimack",
+   "project_name": "Merrimack Station data center (feasibility stage)",
+   "site": "Former Merrimack Station coal plant on the Merrimack River, Bow; Granite Shore Power owns 343 acres in the area (Concord Monitor/NHPR) or about 400 acres (Boston Globe)",
+   "developer": "Unnamed; Granite Shore Power, LLC (site owner) requested the interconnection study",
+   "entities": [
+    "Granite Shore Power, LLC (site owner; FERC viability assessment agreement with Eversource)",
+    "Eversource Energy (utility conducting viability assessment)",
+    "Unnamed developer in talks with town officials"
+   ],
+   "size_mw": "350 MW (FERC filing); up to 200 MW (per Consumer Advocate Don Kreis)",
+   "investment_usd": null,
+   "type": "hyperscale data center (reported)",
+   "status": "proposed",
+   "status_detail": "No application has been filed with the town. A viability assessment agreement between Eversource and Granite Shore Power for a 350 MW interconnection was filed with FERC; a town official confirmed high-level discussions with an unnamed company. Governor Ayotte opposes the project. Residents petitioned for a town-wide moratorium vote.",
+   "first_public": "2026-08",
+   "latest_event_date": "2026-11-05",
+   "latest_event": "Protect New Hampshire from Data Centers delivered a petition signed by more than 800 Bow voters to the Planning Board, which voted unanimously to refine a one-year moratorium ordinance and open a public hearing at its Dec. 3 meeting.",
+   "officials": [
+    "Kip McDaniel, Bow Select Board chair and Planning Board member",
+    "Donald (Don) Kreis, New Hampshire Consumer Advocate",
+    "Gov. Kelly Ayotte",
+    "William Hinkle, Eversource spokesperson",
+    "Mary Cate Colapietro, Senior Communications Specialist, ISO New England"
+   ],
+   "notes": "FERC filing date reported as April 2026 (NHPR/Concord Monitor 2026-09-01; Boston Globe 2026-09-02) and as September (NHPR/Concord Monitor 2026-11-06). MW figures differ: 350 MW in FERC documents vs. 'up to 200 MW' per Kreis. Merrimack Station closed September 2025; Granite Shore Power said in October 2025 the site would become a 'renewable energy park' (NHPR 2026-09-23). NHPR 2026-09-23 also refers to the owner as 'Granite State Power'. Bow Selectboard held an hour-long public comment session 2026-09-22 with speakers overwhelmingly opposed.",
+   "sources": [
+    {
+     "title": "Bow in talks to become site of new data center",
+     "outlet": "NHPR (Concord Monitor / Granite State News Collaborative)",
+     "date": "2026-09-01",
+     "url": "https://nhpr.org/nh-news/2026-09-01/bow-in-talks-to-become-site-of-new-data-center"
+    },
+    {
+     "title": "A massive data center could be headed for New Hampshire",
+     "outlet": "Boston Globe",
+     "date": "2026-09-02",
+     "url": "https://www.bostonglobe.com/2026/09/02/metro/bow-nh-data-center/"
+    },
+    {
+     "title": "Ayotte opposes potential Bow data center, plans to propose statewide moratorium",
+     "outlet": "NHPR",
+     "date": "2026-09-02",
+     "url": "https://www.nhpr.org/nh-news/2026-09-02/ayotte-opposes-potential-bow-data-center-plans-to-propose-moratorium-on-data-centers-in-state"
+    },
+    {
+     "title": "Bow residents worry data center could replace former power plant",
+     "outlet": "NHPR",
+     "date": "2026-09-23",
+     "url": "https://www.nhpr.org/nh-news/2026-09-23/were-not-willing-to-trade-lower-taxes-for-this-bow-residents-speak-out-against-proposed-data-centers"
+    },
+    {
+     "title": "Bow residents push for town vote on data center moratorium",
+     "outlet": "NHPR (Concord Monitor / Granite State News Collaborative)",
+     "date": "2026-11-06",
+     "url": "https://www.nhpr.org/nh-news/2026-11-06/bow-residents-push-for-vote-on-data-center-moratorium"
+    }
+   ]
+  },
+  {
+   "id": "ct-cromwell-global-common-geer-st",
+   "state": "CT",
+   "municipality": "Cromwell",
+   "county": "Middlesex",
+   "project_name": "Global Common data center, 76 Geer Street",
+   "site": "76 Geer Street, Cromwell; about 150-160 acres of agricultural fields and a former gravel distributor site next to Cromwell Middle School; zoned Business Park, where 'Data Storage Facilities' are allowed by right",
+   "developer": "Global Common LLC (CEO Bob Foxen)",
+   "entities": [
+    "Global Common LLC"
+   ],
+   "size_mw": "Phase 1 ~40 MW IT; full build-out 300+ MW IT (Hartford Courant via GovTech); 300 MW, ~550,000 sq ft (CT Mirror); residents cite 1.2 million sq ft",
+   "investment_usd": null,
+   "type": "data center with on-site natural-gas-fueled microgrid (fuel cells fed from Enbridge/Algonquin pipelines on site)",
+   "status": "proposed",
+   "status_detail": "No formal zoning or site plan application filed as of 2026-11-05; developer has said it intends to seek approval in early 2027. Planning and Zoning Commission rejected a one-year moratorium 5-2 on 2026-09-24; a six-month moratorium and a resident-filed zoning text amendment are scheduled for a 2026-12-03 hearing. Town Council to discuss an ordinance banning tax abatements and host agreements for data centers on 2026-11-18.",
+   "first_public": "2026-09",
+   "latest_event_date": "2026-11-17",
+   "latest_event": "Global Common hosted a public site tour on 2026-11-17 and released a revised site map moving the nearest building about 1,500 feet from Cromwell Middle School and adding a solar field, 15-foot berm and sound wall; CEO Bob Foxen said no formal application had been submitted and the company would see how the moratorium plays out first.",
+   "officials": [
+    "James Demetriades, Mayor, Cromwell",
+    "Anthony Salvatore, Town Manager, Cromwell",
+    "Alice Kelly, Chair, Planning and Zoning Commission",
+    "Mike Cannata, Vice Chair, Planning and Zoning Commission",
+    "Andrew Armstrong, Planning and Development Director",
+    "Bob Foxen, CEO, Global Common"
+   ],
+   "notes": "FOI-obtained emails show Global Common working with town staff since October 2025 (WFSB 2026-10-24). Site acreage reported as 150+ (CT Mirror) and 159-160 (Courant). Sq ft reported as ~550,000 (CT Mirror) vs 1.2 million (residents, per Courant). Mayor's name spelled Demitriades (WFSB) and Demetriades (Courant).",
+   "sources": [
+    {
+     "title": "Residents in Connecticut Town Fear Giant-Sized Data Center",
+     "outlet": "Hartford Courant (via GovTech)",
+     "date": "2026-10-16",
+     "url": "https://www.govtech.com/artificial-intelligence/residents-in-connecticut-town-fear-giant-sized-data-center"
+    },
+    {
+     "title": "Documents show Cromwell data center discussion dates back over a year",
+     "outlet": "WFSB",
+     "date": "2026-10-24",
+     "url": "https://www.wfsb.com/2026/10/24/documents-show-cromwell-data-center-discussion-dates-back-over-year/"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    },
+    {
+     "title": "Cromwell considers moratorium to pause new data center developments",
+     "outlet": "WFSB",
+     "date": "2026-11-05",
+     "url": "https://www.wfsb.com/2026/11/05/cromwell-considers-moratorium-pause-new-data-center-developments/"
+    },
+    {
+     "title": "Cromwell community gets chance to see site of planned data center project up close",
+     "outlet": "WFSB",
+     "date": "2026-11-17",
+     "url": "https://wfsb.com/2026/11/17/cromwell-community-gets-chance-see-site-planned-data-center-project-up-close"
+    },
+    {
+     "title": "Cromwell Board of Education weighs in on proposed data center at meeting",
+     "outlet": "WFSB",
+     "date": "2026-11-10",
+     "url": "https://www.wfsb.com/2026/11/10/cromwell-board-education-expected-weigh-planned-data-center-meeting/"
+    }
+   ]
+  },
+  {
+   "id": "me-scarborough-technology-park",
+   "state": "ME",
+   "municipality": "Scarborough",
+   "county": "Cumberland",
+   "project_name": "Scarborough Technology Park",
+   "site": "52-acre parcel on the west side of town, just west of the Maine Turnpike (developer bought property in 2022)",
+   "developer": "Daniel Dickinson",
+   "entities": [
+    "Daniel Dickinson (developer/owner)"
+   ],
+   "size_mw": null,
+   "investment_usd": null,
+   "type": "data center (master plan submitted 2026-04-20)",
+   "status": "rejected",
+   "status_detail": "Town rejected the master plan application as incomplete; a 180-day moratorium retroactive to April 1 was adopted June 2026; Town Council voted unanimously 2026-11-04 to prohibit data centers in all zoning districts",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-11-04",
+   "latest_event": "Scarborough Town Council voted unanimously to ban standalone data centers in every zoning district, effective immediately",
+   "officials": [
+    "Daniel Dickinson, developer",
+    "Tom Hall, Scarborough Town Manager",
+    "Cory Fellows, Scarborough Town Council chair",
+    "Larry Cain, Scarborough Town Councilor",
+    "Jon Anderson, Scarborough Town Councilor",
+    "Autumn Speer, Scarborough Planning Director",
+    "Rep. Sophie Warren (D-Scarborough)",
+    "Rep. Ellie Sato (D-Gorham)"
+   ],
+   "notes": "Dickinson argued the retroactive moratorium clause unfairly singled out his project. No MW figure reported.",
+   "sources": [
+    {
+     "title": "Mills vetoed a data center pause. Now Maine towns are passing their own.",
+     "outlet": "Portland Press Herald",
+     "date": "2026-05-18",
+     "url": "https://www.pressherald.com/?p=7645216"
+    },
+    {
+     "title": "Scarborough to vote on data center moratorium",
+     "outlet": "Portland Press Herald",
+     "date": "2026-05-28",
+     "url": "https://www.pressherald.com/?p=7653330"
+    },
+    {
+     "title": "Scarborough council votes unanimously to ban data centers",
+     "outlet": "Portland Press Herald",
+     "date": "2026-11-04",
+     "url": "https://www.pressherald.com/2026/11/04/scarborough-council-votes-unanimously-to-ban-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "me-wiscasset-old-ferry-road-hyperscale",
+   "state": "ME",
+   "municipality": "Wiscasset",
+   "county": "Lincoln",
+   "project_name": "Proposed hyperscale data center on town-owned Old Ferry Road parcel",
+   "site": "300-acre town-owned parcel on Old Ferry Road along the Back River (former Maine Yankee land); data center would use ~200 acres",
+   "developer": "Unnamed California-based site evaluator (identity withheld under town NDA signed 2025-08-19)",
+   "entities": [
+    "Town of Wiscasset (site owner)",
+    "Unnamed site evaluator (NDA)"
+   ],
+   "size_mw": null,
+   "investment_usd": 5000000000,
+   "type": "hyperscale data center (proposed; no formal application filed)",
+   "status": "withdrawn",
+   "status_detail": "Selectboard paused all data center discussions 2025-11-04; town manager said in July 2026 there had been no contact from the site evaluator since November 2025 and no formal proposal was ever submitted; voters approved a 180-day data center moratorium 2026-11-03",
+   "first_public": "2025-09-16",
+   "latest_event_date": "2026-11-03",
+   "latest_event": "Wiscasset voters approved a 180-day data center moratorium with almost 66% in favor",
+   "officials": [
+    "Dennis Simmons, Wiscasset Town Manager",
+    "Aaron Chrostowsky, Wiscasset Economic Development Director",
+    "Alissa Eason, Selectboard Chair",
+    "Sarah Whitfield, Selectman",
+    "Heather Jones, Selectman",
+    "Carrie Kipfer, Lincoln County Administrator",
+    "Evan Goodkowsky, Lincoln County Commissioner"
+   ],
+   "notes": "Lincoln County rescinded a $240,000 ARPA affordable-housing award for the parcel on 2025-05-29 after the town explored using it for the data center; funds reallocated to Waldoboro and Newcastle 2026-03-03. Investment reported as '$5 billion' (Maine Monitor) and 'more than $5 billion' (BDN). Status recorded as withdrawn because the town halted talks and the developer went silent; no formal withdrawal letter reported.",
+   "sources": [
+    {
+     "title": "As data centers look to rural New England, Maine considers a moratorium",
+     "outlet": "The Maine Monitor / Daily Yonder",
+     "date": "2026-02-23",
+     "url": "https://themainemonitor.org/maine-considers-data-centers-moratorium/"
+    },
+    {
+     "title": "How a data center derailed $240,000 for affordable housing in rural Maine",
+     "outlet": "The Maine Monitor / Daily Yonder",
+     "date": "2026-05-12",
+     "url": "https://themainemonitor.org/data-center-derailed-affordable-housing/"
+    },
+    {
+     "title": "Simmons: No hear from data center agent this year",
+     "outlet": "Wiscasset Newspaper",
+     "date": "2026-07-10",
+     "url": "https://www.wiscassetnewspaper.com/article/no-hear-data-center-agent-year/272128"
+    },
+    {
+     "title": "Maine voters pass local data center restrictions",
+     "outlet": "Maine Public",
+     "date": "2026-11-05",
+     "url": "https://www.mainepublic.org/climate/2026-11-05/maine-voters-pass-local-data-center-restrictions"
+    }
+   ]
+  },
+  {
+   "id": "nh-concord-locke-road-micro",
+   "state": "NH",
+   "municipality": "Concord",
+   "county": "Merrimack",
+   "project_name": "Levitate Inc. 'micro' data center, Locke Road (East Concord)",
+   "site": "52 Locke Road, Concord (industrially zoned vacant lot)",
+   "developer": "Levitate Inc.",
+   "entities": [
+    "Levitate Inc. (AI infrastructure company; CEO Ryan Howard)",
+    "Gallagher, Callahan and Gartrell (applicant's counsel)",
+    "Unitil (serving utility)"
+   ],
+   "size_mw": "15 MW, 7,500-square-foot facility per Boston Globe (2026-11-16); about 13.5 MW for servers alone per NHPR (2026-10-26)",
+   "investment_usd": null,
+   "type": "immersion-cooled 'micro' data center with diesel backup generators",
+   "status": "under_review",
+   "status_detail": "Hearing continued to 2026-11-18 after Planning Board deferred its decision on 2026-10-26; Mayor Byron Champlin said the city is not considering a moratorium or ban. A building permit was reported issued per Boston Globe. No outcome of the 2026-11-18 meeting found in published coverage as of 2026-11-19.",
+   "first_public": "2026-09",
+   "latest_event_date": "2026-10-26",
+   "latest_event": "Concord Planning Board deferred its decision and continued the public hearing to November 18, requesting an independent analysis of electricity usage and grid impact.",
+   "officials": [
+    "Ryan Howard, CEO, Levitate Inc.",
+    "Ari Pollack, land use attorney, Gallagher, Callahan and Gartrell (applicant)",
+    "Brent Todd, Concord City Council representative to the Planning Board",
+    "Matthew Hicks, Concord Planning Board member",
+    "Kellie Caron, Concord city planner"
+   ],
+   "notes": "NHPR/Concord Monitor 2026-09-18 referred to this as a data center 'on a vacant lot in East Concord'. Levitate has two other pilots (Montana; Mill Creek, Washington) done with a U.S. National Laboratory, per the article.",
+   "sources": [
+    {
+     "title": "Concord Planning Board defers decision on 'micro' data center proposal",
+     "outlet": "NHPR (Concord Monitor / Granite State News Collaborative)",
+     "date": "2026-10-26",
+     "url": "https://www.nhpr.org/nh-news/2026-10-26/concord-board-defers-decision-micro-data-center-proposal"
+    },
+    {
+     "title": "In policy shift, Republicans say they'll pursue a moratorium on AI data centers in NH",
+     "outlet": "NHPR (Concord Monitor / Granite State News Collaborative)",
+     "date": "2026-09-18",
+     "url": "https://www.nhpr.org/politics/2026-09-18/datacenters-nh-republicans-moratorium-ai-data-centers"
+    },
+    {
+     "title": "Small data centers draw backlash in Salem and Concord",
+     "outlet": "Boston Globe",
+     "date": "2026-11-16",
+     "url": "https://bostonglobe.com/2026/11/16/business/small-data-centers-backlash-salem-concord/"
+    }
+   ]
+  },
+  {
+   "id": "ct-beacon-falls-lopus-road",
+   "state": "CT",
+   "municipality": "Beacon Falls",
+   "county": "New Haven",
+   "project_name": "Beacon Falls data center site, Lopus Road (former gravel quarry)",
+   "site": "40+ acres on Lopus Road beside Route 8, former gravel quarry; marketed for sale as 'Connecticut's largest data center' site",
+   "developer": "O&G Industries (2021-era MOU with town); site marketed by The Agency (NY real estate firm)",
+   "entities": [
+    "O&G Industries",
+    "The Agency (marketing)"
+   ],
+   "size_mw": "Original 2021 plan 32 MW; current marketing 100 MW, ~294,000 sq ft, with on-site fuel cells",
+   "investment_usd": null,
+   "type": "data center (marketed site; no application)",
+   "status": "on_hold",
+   "status_detail": "No application before the town; MOU's tax agreement expired in 2023; land is being marketed. Residents asked Board of Selectmen for a moratorium at Aug. 24, 2026 EDC meeting.",
+   "first_public": "2026-08",
+   "latest_event_date": "2026-10-25",
+   "latest_event": "First Selectman Gerry Smith told CT Mirror nothing is pending",
+   "officials": [
+    "Gerry Smith, First Selectman, Beacon Falls",
+    "Jack Betkowski, Chairman, Economic Development Commission, Beacon Falls"
+   ],
+   "notes": "The 2021-2022 O&G approval predates this tracker's window; the entry is included because the renewed 2026 marketing of the site as a 100 MW campus drew a public fight and moratorium request.",
+   "sources": [
+    {
+     "title": "Beacon Falls holding meeting on data center proposal",
+     "outlet": "WTNH",
+     "date": "2026-08-24",
+     "url": "https://www.wtnh.com/news/connecticut/new-haven/beacon-falls-holding-meeting-on-data-center-proposal/amp/"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  },
+  {
+   "id": "ct-bristol-renew-riverside-ave",
+   "state": "CT",
+   "municipality": "Bristol",
+   "county": "Hartford",
+   "project_name": "ReNew Developers 'micro-cloud' building, Riverside Avenue",
+   "site": "Riverside Avenue, Bristol, near the Pequabuck River",
+   "developer": "ReNew Developers (power provider)",
+   "entities": [
+    "ReNew Developers"
+   ],
+   "size_mw": null,
+   "investment_usd": null,
+   "type": "small data center ('micro-cloud building' per mayor)",
+   "status": "under_review",
+   "status_detail": "Has cleared some administrative steps; Mayor Ellen Zoppo-Sassu backs zoning changes to block large data centers rather than a moratorium",
+   "first_public": "2026-10",
+   "latest_event_date": "2026-10-25",
+   "latest_event": "CT Mirror reported the project had cleared some administrative steps and the mayor supports zoning changes aimed at large data centers",
+   "officials": [
+    "Ellen Zoppo-Sassu, Mayor, Bristol"
+   ],
+   "notes": "Only one fetched source; size and status details are thin.",
+   "sources": [
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  },
+  {
+   "id": "ct-colchester-renew-old-amston-rd",
+   "state": "CT",
+   "municipality": "Colchester",
+   "county": "New London",
+   "project_name": "ReNew Developers Old Amston Road data center buildings",
+   "site": "Old Amston Road, Colchester; remediated brownfield / former auto parts salvage site, wooded area with trails; two buildings proposed",
+   "developer": "ReNew Developers (CEO John Matheson), named as power provider; site owners are other parties",
+   "entities": [
+    "ReNew Developers"
+   ],
+   "size_mw": "Two buildings at 5 MW each (one rack-space building, one 20,000+ sq ft data center)",
+   "investment_usd": null,
+   "type": "small data center / colocation buildings",
+   "status": "proposed",
+   "status_detail": "No application filed as of late October 2026; a zoning change by the Planning and Zoning Commission would be required; residents at an Oct. 7 meeting called for a moratorium",
+   "first_public": "2026-10",
+   "latest_event_date": "2026-10-25",
+   "latest_event": "CT Mirror reported no application had been filed and the commission stressed the proposal was early-stage",
+   "officials": [
+    "Bernie Dennler, First Selectman, Colchester",
+    "John Matheson, CEO, ReNew Developers"
+   ],
+   "notes": "WFSB reported each building at 5 MW; CT Mirror quoted Matheson comparing the size to a Tractor Supply or CVS building.",
+   "sources": [
+    {
+     "title": "Developer proposes two buildings in Colchester, including data center, drawing concern from residents",
+     "outlet": "WFSB",
+     "date": "2026-10-06",
+     "url": "https://www.wfsb.com/2026/10/06/developer-proposes-data-centers-colchester-drawing-concern-residents/"
+    },
+    {
+     "title": "Colchester data center proposal draws resident pushback ahead of town hall meeting",
+     "outlet": "WFSB",
+     "date": "2026-10-07",
+     "url": "https://www.wfsb.com/2026/10/07/colchester-data-center-proposal-draws-resident-pushback-ahead-town-hall-meeting/"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  },
+  {
+   "id": "ct-trumbull-365-aphorio-merritt-blvd",
+   "state": "CT",
+   "municipality": "Trumbull",
+   "county": "Fairfield",
+   "project_name": "365 Data Centers / Aphorio Carter AI conversion of 80 Merritt Blvd",
+   "site": "80 Merritt Blvd., Trumbull; existing data center operating 50+ years (since the 1960s) on about eight acres",
+   "developer": "365 Data Centers with Aphorio Carter",
+   "entities": [
+    "365 Data Centers",
+    "Aphorio Carter (Florida-based data center real estate firm)"
+   ],
+   "size_mw": "existing ~15 MW; conversion to 'high density, AI-ready' with no increase in electrical draw per town conditions",
+   "investment_usd": null,
+   "type": "conversion/upgrade of existing data center to AI computing",
+   "status": "proposed",
+   "status_detail": "Non-binding confidential letter of intent; town says applicant agreed to no increase in electrical draw, noise, water use, or footprint. Town Council passed a 2-year moratorium on new data centers 2026-09-09 that does not cover this upgrade.",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-10-23",
+   "latest_event": "Connecticut Public reported the facility is in the middle of an upgrade from conventional to AI computing; a proposed one-year moratorium that would have limited expansion was rejected by P&Z",
+   "officials": [
+    "Vicki Tesoro, First Selectman, Trumbull",
+    "Derek Gillespie, CEO, 365 Data Centers"
+   ],
+   "notes": "HBJ article on the 365/Aphorio Carter partnership (targeting ~200 MW nationwide) carries no visible date; it says the CT legislative session 'ends Wednesday,' consistent with early May 2026. Residents considering a referendum requiring ~2,400 signatures (CT Mirror 2026-09-11).",
+   "sources": [
+    {
+     "title": "365 Data Centers eyes CT for AI data center as part of national expansion",
+     "outlet": "Hartford Business Journal",
+     "date": "2026-05",
+     "url": "https://hartfordbusiness.com/article/365-data-centers-eyes-ct-for-ai-data-center-as-part-of-national-expansion/"
+    },
+    {
+     "title": "Trumbull could become home to one of CT's first AI data centers, despite new 2-year moratorium",
+     "outlet": "CT Mirror (from Connecticut Public)",
+     "date": "2026-09-11",
+     "url": "https://ctmirror.org/2026/09/11/trumbull-ai-data-center-moratorium/"
+    },
+    {
+     "title": "New England's old buildings and old data centers could be upgraded to handle AI computing",
+     "outlet": "Connecticut Public (via Vermont Public)",
+     "date": "2026-10-23",
+     "url": "https://www.vermontpublic.org/2026-10-23/new-englands-old-buildings-and-old-data-centers-could-be-upgraded-to-handle-ai-computing"
+    }
+   ]
+  },
+  {
+   "id": "ma-taunton-vmd-john-hancock",
+   "state": "MA",
+   "municipality": "Taunton",
+   "county": "Bristol",
+   "project_name": "VMD Companies data center tenant, 50 John Hancock Road",
+   "site": "50 John Hancock Road, Myles Standish Industrial Park (existing industrial building owned by VMD)",
+   "developer": "VMD Companies / VMD Industrial (property owner) for an unnamed technology tenant",
+   "entities": [
+    "VMD Companies (industrial property owner; also reported as VMD Industrial)",
+    "Confidential technology tenant (unnamed)",
+    "Taunton Municipal Lighting Plant (received VMD's load filings)"
+   ],
+   "size_mw": "24 MW across two phases (13 MW phase 1, 11 MW phase 2), per VMD filings with Taunton Municipal Lighting Plant",
+   "investment_usd": null,
+   "type": "data center tenant in existing industrial building",
+   "status": "rejected",
+   "status_detail": "City Council on 2026-10-20 unanimously approved a zoning ban on data centers with no expiration plus a one-year moratorium; Planning Board found the VMD property did not qualify for an exemption because no permit application was pending.",
+   "first_public": "2026-10",
+   "latest_event_date": "2026-10-20",
+   "latest_event": "Taunton City Council unanimously approved a data center ban and a one-year moratorium; VMD's request for an exemption for existing industrial buildings was not granted",
+   "officials": [
+    "Shaunna O'Connell, Mayor of Taunton"
+   ],
+   "notes": "VMD warned in a letter to the mayor that the moratorium would derail a multimillion-dollar deal with a confidential tenant. Neither NBC 10 nor WPRI names the tenant.",
+   "sources": [
+    {
+     "title": "Taunton City Council unanimously approves data center ban",
+     "outlet": "NBC 10 WJAR",
+     "date": "2026-10-20",
+     "url": "https://turnto10.com/news/local/taunton-city-council-unanimously-approves-data-center-ban-october-20-2026"
+    },
+    {
+     "title": "Taunton weighs one-year data center freeze as developer warns deal is at risk",
+     "outlet": "NBC 10 WJAR",
+     "date": "2026-10-19",
+     "url": "https://turnto10.com/news/local/taunton-weighs-one-year-data-center-freeze-as-developer-warns-deal-is-at-risk-october-20-2026"
+    },
+    {
+     "title": "Taunton councilors ban data centers, approve moratorium",
+     "outlet": "WPRI",
+     "date": "2026-10-20",
+     "url": "https://www.wpri.com/news/local-news/se-mass/taunton-councilors-consider-data-center-moratorium/amp/"
+    }
+   ]
+  },
+  {
+   "id": "ma-westfield-servistar",
+   "state": "MA",
+   "municipality": "Westfield",
+   "county": "Hampden",
+   "project_name": "Servistar Realties hyperscale data center campus",
+   "site": "199 Servistar Industrial Way (former F.W. Webb site), ~155-156 acres assembled from 16 lots near Route 202 and Barnes Airport, over the Barnes Aquifer",
+   "developer": "Servistar Realties LLC",
+   "entities": [
+    "Servistar Realties LLC (members include Paul Corey, Erik J. Bartone and Connecticut state Sen. John Fonfara; administratively dissolved by the Secretary of the Commonwealth at end of 2024 for failing to file annual reports)",
+    "Westmass Area Development Corporation (economic development consultant hired by Servistar)",
+    "Westfield Gas & Electric (municipal utility; planned substation)",
+    "Eversource (power supplier; two 115 kV lines cross the site)"
+   ],
+   "size_mw": "274 MW at full build-out (Boston Globe, 2026); 150 MW NSTAR interconnection application (Bisnow, 2021); 18-42 MW critical IT load (The Shoestring, 2026)",
+   "investment_usd": "4000000000",
+   "type": "hyperscale campus, 10 buildings, ~2.7 million sq ft",
+   "status": "rejected",
+   "status_detail": "Planning Board unanimously denied Servistar's request to extend its October 2021 special permit on 2026-10-13, finding no good cause; permit lapsed at end of October 2026. Servistar had 20 days to appeal. A one-year city moratorium (July 2026) bars new applications until July 2027.",
+   "first_public": "2021-08",
+   "latest_event_date": "2026-10-13",
+   "latest_event": "At a roughly two-hour special meeting, the Westfield Planning Board voted unanimously to deny Servistar's special-permit extension; board members cited the unrecorded permit, the lapsed LLC, no land purchased and no wetlands permits filed",
+   "officials": [
+    "Michael McCabe, Mayor of Westfield",
+    "Kristen Mello, At-Large City Councilor and Natural Resources Committee chair, Westfield",
+    "John Beltrandi III, City Council President, Westfield",
+    "William Carellas, Planning Board chair, Westfield",
+    "Cheryl Crowe, Planning Board vice chair, Westfield",
+    "John Bowen, Planning Board member, Westfield",
+    "Jane Magarian, Planning Board member, Westfield",
+    "Jay Vinskey, City Planner, Westfield",
+    "Tom Flaherty, General Manager, Westfield Gas & Electric",
+    "Paul Corey, attorney and co-owner, Servistar Realties",
+    "Erik Bartone, member, Servistar Realties",
+    "Jeremy Dunn, business manager, IBEW Local 7",
+    "Jeff Daley, President, Westmass Area Development Corp.",
+    "Michael Finn, State Representative (D-West Springfield)",
+    "John Velis, State Senator (D-Westfield)",
+    "Kelly Pease, State Representative (R-Westfield)"
+   ],
+   "notes": "Investment figures disagree: $4B (Boston Globe July and Oct 2026), $3B (Boston.com Oct 16 2026), $2.7B (Bisnow Aug 2021), $1B (Rep. Finn via CommonWealth Beacon March 2026). MW figures disagree: 274 MW (Globe), 150 MW NSTAR application (Bisnow 2021), 18-42 MW critical IT load (Shoestring). Vote date: WAMC's Oct 13 preview placed the meeting Tuesday Oct 13; Boston.com inferred Oct 14. Special permit for phase 1 granted 2021-10-19 (City Planner Vinskey via The Reminder); City Council approved the project 9-3 in 2021 with a PILOT (Globe). The Shoestring reported in Dec 2025 that the city had no contact with the developer since 2021, MEPA filings were never made, and Servistar withdrew from a grid study in Feb 2022.",
+   "sources": [
+    {
+     "title": "Westfield Planning Board denies permit extension for hyperscale data center project",
+     "outlet": "New England Public Media via WBUR",
+     "date": "2026-10-14",
+     "url": "https://www.wbur.org/news/2026/10/14/westfield-data-center-plan"
+    },
+    {
+     "title": "In a major reversal, Westfield moves to block massive data center project",
+     "outlet": "Boston Globe",
+     "date": "2026-10-14",
+     "url": "https://www.bostonglobe.com/2026/10/14/business/westfield-data-center/"
+    },
+    {
+     "title": "Westfield planning board kills $3 billion data center project",
+     "outlet": "Boston.com",
+     "date": "2026-10-16",
+     "url": "https://www.boston.com/news/local-news/2026/10/16/westfield-planning-board-kills-3-billion-data-center-project/"
+    },
+    {
+     "title": "Long-awaited Westfield data center permit extension vote on Tuesday agenda",
+     "outlet": "WAMC",
+     "date": "2026-10-13",
+     "url": "https://www.wamc.org/news/2026-10-13/long-awaited-westfield-data-center-permit-extension-vote-on-tuesday-agenda"
+    },
+    {
+     "title": "'I will tie myself to a bulldozer if I have to': Westfield residents are up in arms over $4 billion data center",
+     "outlet": "Boston Globe",
+     "date": "2026-07-14",
+     "url": "https://www.bostonglobe.com/2026/07/14/business/westfield-data-center-backlash-healey/"
+    },
+    {
+     "title": "Westfield council supports moratorium to halt new data centers",
+     "outlet": "The Reminder",
+     "date": "2026-06-29",
+     "url": "https://thereminder.com/?p=101867"
+    },
+    {
+     "title": "AI Hallucination? Proposed Westfield data center appears abandoned by developers",
+     "outlet": "The Shoestring",
+     "date": "2025-12-30",
+     "url": "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/"
+    },
+    {
+     "title": "\"Ban! Ban! Ban!\": Data-center discontent reaches western Massachusetts",
+     "outlet": "The Shoestring",
+     "date": "2026-07-02",
+     "url": "https://theshoestring.org/2026/07/02/ban-ban-ban-data-center-discontent-reaches-western-massachusetts/"
+    },
+    {
+     "title": "Massive Data Center Development Targeting Western Massachusetts Could Be Nation's Biggest",
+     "outlet": "Bisnow",
+     "date": "2021-08-30",
+     "url": "https://www.bisnow.com/news/national/data-center/massive-data-center-development-targeting-western-mass-110033"
+    },
+    {
+     "title": "Shifting politics around data centers scramble Healey AI push",
+     "outlet": "CommonWealth Beacon",
+     "date": "2026-03-17",
+     "url": "https://commonwealthbeacon.org/energy/shifting-politics-around-data-centers-scramble-healey-ai-push/"
+    }
+   ]
+  },
+  {
+   "id": "ny-dresden-vulcan-greenidge",
+   "state": "NY",
+   "municipality": "Torrey (Dresden)",
+   "county": "Yates",
+   "project_name": "Vulcan Infrastructure and Power (formerly Greenidge Generation) AI/HPC conversion at Dresden plant",
+   "site": "Greenidge generating station, Dresden, on Seneca Lake; 104 MW gas-fired plant with bitcoin mining since 2019",
+   "developer": "Vulcan Infrastructure and Power Inc. (formerly Greenidge Generation Holdings)",
+   "entities": [
+    "Vulcan Infrastructure and Power Inc. (Nasdaq: VIP, formerly GREE), HQ moved to Pittsford",
+    "Atlas Holdings (majority owner, stake to fall from 66.2% to 17% under $39.4M recapitalization)"
+   ],
+   "size_mw": "64 MW 'immediately available for AI/HPC conversion'; 260 MW total grid request (one 60 MW application approved; 'Greenidge 200 MW Data Center Project' in NYISO queue); company reports 104 MW energized and 654 MW development pipeline across sites",
+   "investment_usd": null,
+   "type": "conversion of bitcoin-mining power plant to AI data center (plant would become net buyer of grid power)",
+   "status": "proposed",
+   "status_detail": "Company rebranded July 2026 and pitched AI/HPC conversion to investors; grid interconnection requests pending; Title V air permit renewal still unresolved (denied 2022, stipulation with state Nov 2025); residents at an Oct 2026 Penn Yan forum urged a 12-month town moratorium.",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-10-13",
+   "latest_event": "Residents at a community forum in Penn Yan opposed the Vulcan AI data center plan and circulated a petition asking town leaders to enact a 12-month moratorium.",
+   "officials": [
+    "Jordan Kovler, CEO, Vulcan Infrastructure and Power",
+    "Tim Fazio, co-founder and managing partner, Atlas Holdings"
+   ],
+   "notes": "Greenidge Q1 2026 results release (May 2026) referenced advancing AI/HPC expansion. Rename to Vulcan effective 2026-07-20 per FingerLakes1 Aug 24; ticker change 2026-07-24 per FingerLakes1 Aug 2. Plant can withdraw up to 139 million gallons/day from Seneca Lake. A $33.1M loan was due Oct 31, 2026; outcome not verified.",
+   "sources": [
+    {
+     "title": "Dresden power plant could shift from bitcoin mining to AI data centers",
+     "outlet": "FingerLakes1.com",
+     "date": "2026-08-24",
+     "url": "https://www.fingerlakes1.com/2026/08/24/dresden-power-plant-could-shift-from-bitcoin-mining-to-ai-data-centers/"
+    },
+    {
+     "title": "Greenidge is now called Vulcan as it shifts from bitcoin to AI infrastructure",
+     "outlet": "FingerLakes1.com",
+     "date": "2026-08-02",
+     "url": "https://www.fingerlakes1.com/2026/08/02/greenidge-is-now-called-vulcan-as-it-shifts-from-bitcoin-to-ai-infrastructure/"
+    },
+    {
+     "title": "Yates County residents push back against proposed AI data center near Seneca Lake",
+     "outlet": "RochesterFirst (WROC)",
+     "date": "2026-10-13",
+     "url": "https://www.rochesterfirst.com/news/local-news/yates-county-residents-push-back-against-proposed-ai-data-center-near-seneca-lake/amp/"
+    }
+   ]
+  },
+  {
+   "id": "ri-smithfield-hanton-city-corporate-complex",
+   "state": "RI",
+   "municipality": "Smithfield",
+   "county": "Providence",
+   "project_name": "Smithfield Corporate Complex (Hanton City business park with data center)",
+   "site": "364 George Washington Highway, near the Fidelity Investments campus; six parcels off Hanton City Trail, Hanton City Road and Route 116 listed as collateral in a December 2025 mortgage filing",
+   "developer": "Hanton City Investments LLC (Ryan Polumbo/Palumbo of Revity Energy and John Branca) with ROK LLC; Ralph Palumbo named as owner/principal/landowner",
+   "entities": [
+    "Hanton City Investments LLC",
+    "ROK LLC",
+    "Revity Energy (Warwick solar developer; spokesperson/legal counsel)"
+   ],
+   "size_mw": null,
+   "investment_usd": null,
+   "type": "industrial/business park including data center(s)",
+   "status": "under_review",
+   "status_detail": "Major land development application filed 2026-05-04, one day before the Town Council enacted a data center ban; town twice certified the application incomplete (June 11 decision). Developers' appeal before the Zoning Board of Review continued to January 2027; a Superior Court lawsuit against the town and planning director has been filed.",
+   "first_public": "2026-04",
+   "latest_event_date": "2026-10-07",
+   "latest_event": "Zoning Board of Review continued the developers' appeal of the second certificate of incompleteness to January 2027; counsel said a Superior Court suit had been filed against the town and planning director",
+   "officials": [
+    "John Tassoni Jr., President, Smithfield Town Council",
+    "Michael Iannotti, Vice President, Smithfield Town Council",
+    "Rachel Toppi, Town Councilor, Smithfield",
+    "Gregory Guertin, Planning Director/Town Planner, Smithfield",
+    "Richard Leveille, Chair, Zoning Board of Review",
+    "Nick Nybo, senior legal counsel, Revity Energy / spokesperson for Hanton City Investments",
+    "John Branca, Hanton City representative"
+   ],
+   "notes": "Described by Ocean State Media as 'Rhode Island's first major data center proposal.' Developer projected ~$59 million in revenue to the town over 30 years (~$42 million net). Developer principal's surname appears as Polumbo (Ocean State Media, citing Valley Breeze) and Palumbo (RI Current/PBN, Valley Breeze). Acreage not reported in any fetched source; an aggregator claimed ~500 acres and Digital Realty involvement but that conflicts with primary reporting and is not used.",
+   "sources": [
+    {
+     "title": "As Smithfield moves to ban data centers, lawmakers debate how to define them",
+     "outlet": "Rhode Island Current (via Providence Business News)",
+     "date": "2026-04-13",
+     "url": "https://pbn.com/as-smithfield-moves-to-ban-data-centers-lawmakers-debate-how-to-define-them/"
+    },
+    {
+     "title": "Proposed data center still looms over Smithfield even after Town Council enacts ban",
+     "outlet": "Ocean State Media (The Public's Radio)",
+     "date": "2026-05-13",
+     "url": "https://www.oceanstatemedia.org/technology/2026-05-13/proposed-data-center-still-looms-over-smithfield-even-after-town-council-enacts-ban"
+    },
+    {
+     "title": "Data center appeal again postponed in Smithfield",
+     "outlet": "Valley Breeze",
+     "date": "2026-09-03",
+     "url": "https://www.valleybreeze.com/news/data-center-appeal-again-postponed-in-smithfield/article_b4363df4-6206-49c7-9de4-19f3968701f0.html"
+    },
+    {
+     "title": "Recap: Smithfield Zoning Board approves three projects, continues corporate complex appeal",
+     "outlet": "Uprise RI",
+     "date": "2026-10-08",
+     "url": "https://upriseri.com/article/recap-smithfield-zoning-board-approves-three-projects-continues-corporate-complex-appeal/"
+    }
+   ]
+  },
+  {
+   "id": "ny-chateaugay-greencloud",
+   "state": "NY",
+   "municipality": "Chateaugay",
+   "county": "Franklin",
+   "project_name": "New York GreenCloud data center (former wood chip plant)",
+   "site": "About 19 acres a few miles south of downtown Chateaugay, former wood chip plant, purchased 2022 for $500,000",
+   "developer": "New York GreenCloud (founder/CEO Joseph Church)",
+   "entities": [
+    "New York GreenCloud",
+    "Joseph Church, Plattsburgh veterinarian, founder and CEO"
+   ],
+   "size_mw": "up to 15 MW (company website)",
+   "investment_usd": null,
+   "type": "small data center",
+   "status": "on_hold",
+   "status_detail": "Company website lists project as 'in construction' but Church acknowledged it has stalled; contractors and credit card companies have obtained judgments totaling about $92,000; Chateaugay Town Board agreed to draft a one-year moratorium banning data centers. Below EO 62's 50 MW threshold.",
+   "first_public": "2026",
+   "latest_event_date": "2026-10-07",
+   "latest_event": "Chateaugay Town Board agreed to draft a one-year moratorium that would bar data centers in the town.",
+   "officials": [
+    "Don Bilow, Chateaugay Town Supervisor"
+   ],
+   "notes": "Included despite small size because it drew a public fight and a town moratorium.",
+   "sources": [
+    {
+     "title": "A Plattsburgh man planned a data center in Chateaugay. Locals are pushing back",
+     "outlet": "NCPR via WAMC",
+     "date": "2026-10-07",
+     "url": "https://www.wamc.org/news/2026-10-07/a-plattsburgh-man-planned-a-data-center-in-chateaugay-locals-are-pushing-back"
+    }
+   ]
+  },
+  {
+   "id": "ny-east-fishkill-treetop-1gw",
+   "state": "NY",
+   "municipality": "East Fishkill (Hopewell Junction)",
+   "county": "Dutchess",
+   "project_name": "Treetop 1 GW data center (\"1 Gig Data Center East Fishkill\")",
+   "site": "Treetop's Fishkill-1 site off I-84 and Lime Kiln Road, where Treetop had been planning a 1,161,515 sq ft warehouse; ~800,000 sq ft data center floated",
+   "developer": "Treetop Companies (also reported as Treetop Development)",
+   "entities": [
+    "Treetop Companies / Treetop Development (developer; also site developer for the Fishkill-1 warehouse)"
+   ],
+   "size_mw": "1,000 MW (1 GW)",
+   "investment_usd": null,
+   "type": "hyperscale/AI data center (proposed in place of a planned warehouse)",
+   "status": "on_hold",
+   "status_detail": "Never formally applied to the town; NYISO interconnection request filed July 2025 but WAMC reported on 2026-06-26 it no longer appeared in the NYISO queue; town adopted a 3-year moratorium on data centers over 20 MW on 2026-06-25; Treetop has not responded to press inquiries",
+   "first_public": "2025-07",
+   "latest_event_date": "2026-10-06",
+   "latest_event": "Gov. Hochul, Rep. Ocasio-Cortez and Rep. Pat Ryan held a roundtable at Fishkill Farms in East Fishkill citing the 1 GW proposal and the town's 3-year moratorium; Hochul said data center developers should get no tax breaks and floated $1 million per MW community payments",
+   "officials": [
+    "Nicholas (Nick) D'Alessandro, East Fishkill Town Supervisor",
+    "Marianne Flores, East Fishkill Councilmember",
+    "Anil R. Beephan Jr., NYS Assemblymember (R-East Fishkill)",
+    "Sarahana Shrestha, NYS Assemblymember (co-sponsor of statewide moratorium bill)",
+    "Kathy Hochul, Governor",
+    "Alexandria Ocasio-Cortez, U.S. Representative",
+    "Pat Ryan, U.S. Representative",
+    "Kristen Gonzalez, NYS Senator",
+    "Michelle Hinchey, NYS Senator"
+   ],
+   "notes": "Square footage of the data center reported as 800,000 sq ft by Food & Water Watch (2026-08-27); News12 and WAMC give only the 1 GW figure. Town board minutes (2026-06-25) show the moratorium was advertised as 3 years with a 20 MW threshold modeled on the state bill; the minutes PDF fetched was truncated before the adoption vote, so the unanimous tally rests on WAMC, Spectrum and A Little Beacon Blog. Site described as 'edge of East Fishkill just south of I-84' (News12) and 'off I-84 and Lime Kiln Road' (FWW).",
+   "sources": [
+    {
+     "title": "East Fishkill passes 3-year data center freeze",
+     "outlet": "WAMC Northeast Public Radio",
+     "date": "2026-06-26",
+     "url": "https://www.wamc.org/2026-06-26/east-fishkill-passes-3-year-data-center-freeze"
+    },
+    {
+     "title": "East Fishkill to pass moratorium on data centers as developers float possibility of project in town",
+     "outlet": "News 12 Hudson Valley",
+     "date": "2026-06-25",
+     "url": "https://hudsonvalley.news12.com/east-fishkill-to-pass-moratorium-on-data-centers-as-developers-float-possibility-of-project-in-town"
+    },
+    {
+     "title": "By Unanimous Vote, East Fishkill Town Board Passes 3 Year Moratorium On Data Centers",
+     "outlet": "A Little Beacon Blog",
+     "date": "2026-06-25",
+     "url": "https://www.alittlebeaconblog.com/blog/by-unanimous-vote-east-fishkill-town-board-passes-3-year-moratorium-on-data-centers"
+    },
+    {
+     "title": "East Fishkill data center moratorium",
+     "outlet": "Spectrum News",
+     "date": "2026-06-26",
+     "url": "https://spectrumlocalnews.com/nys/hudson-valley/news/2026/06/27/east-fishkill-data-center-moratorium"
+    },
+    {
+     "title": "Hudson Valley Residents Rally Against Massive Data Center Proposal in East Fishkill",
+     "outlet": "Food & Water Watch (press release)",
+     "date": "2026-05-22",
+     "url": "https://www.foodandwaterwatch.org/2026/05/22/hudson-valley-residents-rally-against-massive-data-center-proposal-in-east-fishkill/"
+    },
+    {
+     "title": "Local Activists Highlight East Fishkill Data Center Fight, Call on Gov. Hochul to Sign Responsible Data Center Development Act",
+     "outlet": "Food & Water Watch (press release)",
+     "date": "2026-08-27",
+     "url": "https://www.foodandwaterwatch.org/?p=15411"
+    },
+    {
+     "title": "Town Board June 25, 2026 Minutes",
+     "outlet": "Town of East Fishkill",
+     "date": "2026-06-25",
+     "url": "https://eastfishkillny.gov/wp-content/uploads/2026/08/TB-June-25-2026-Minutes.pdf"
+    },
+    {
+     "title": "Rush Transcript: Governor Hochul and Representatives Ocasio-Cortez and Ryan roundtable at Fishkill Farms",
+     "outlet": "governor.ny.gov",
+     "date": "2026-10-06",
+     "url": "https://governor.ny.gov/news/b-roll-video-audio-photos-rush-transcript-governor-hochul-and-representatives-ocasio-cortez"
+    },
+    {
+     "title": "Gov. Hochul, with AOC and Pat Ryan, says 'not a single tax break' for data centers",
+     "outlet": "WAMC Northeast Public Radio",
+     "date": "2026-10-07",
+     "url": "https://www.wamc.org/news/2026-10-07/gov-hochul-with-aoc-and-pat-ryan-says-not-a-single-tax-break-for-data-centers"
+    }
+   ]
+  },
+  {
+   "id": "ny-lansing-terawulf-cayuga-data",
+   "state": "NY",
+   "municipality": "Lansing",
+   "county": "Tompkins",
+   "project_name": "TeraWulf Cayuga Data / Lake Hawkeye Data campus (former Cayuga/Milliken Station coal plant)",
+   "site": "Former Cayuga Power Plant (Milliken Station) site on Cayuga Lake; 438 acres per filings (Cornell Sun), 183-acre 80-year ground lease (Ithacan), about 180 acres (E&E News); three data buildings in Phase 1, one or two more in Phase 2",
+   "developer": "TeraWulf Inc.",
+   "entities": [
+    "TeraWulf Inc. (Maryland)",
+    "Cayuga Operating Co. LLC (landowner / TeraWulf subsidiary)",
+    "Lake Hawkeye LLC (TeraWulf subsidiary)",
+    "Cayuga Solar (operates on-site solar farm)"
+   ],
+   "size_mw": "400 MW (Cornell Sun, filings); 300 MW (FingerLakes1 June 2026); Rochester Beacon reports 300 or 400 MW",
+   "investment_usd": null,
+   "type": "AI/HPC hyperscale data center on retired coal plant site",
+   "status": "under_review",
+   "status_detail": "Planning Board review continues and no permits are approved. Town Board voted 3-2 on 2026-11-18 for a zoning amendment barring data centers; a TeraWulf landowner protest petition (signers representing nearly a third of Lansing's land) could raise the required vote to four and was awaiting a town determination as of 2026-11-19. TeraWulf said it is committed to remaining in Lansing for the long run and scheduled a public open house for 2026-12-01 at 6 p.m. at Lansing Middle School. Lake Hawkeye LLC filed a records case in Tompkins County Supreme Court.",
+   "first_public": "2025-08",
+   "latest_event_date": "2026-11-18",
+   "latest_event": "Lansing Town Board voted 3-2 for a data center ban; TeraWulf submitted a landowner protest petition at the 2026-11-17 hearing",
+   "officials": [
+    "Ruth Groff, Lansing Town Supervisor",
+    "Joseph Wetmore, Lansing Councilmember",
+    "Lori Hemmings, Lansing Councilmember",
+    "Judy Drake, Lansing Councilmember",
+    "Megan Doherty, Lansing Town Attorney",
+    "Mike Sigler, Tompkins County Legislator",
+    "Dean Shea, Lansing Planning Board member",
+    "Al Fiorille, Lansing Planning Board member",
+    "Pace Rally, VP Project Development, TeraWulf",
+    "Kerri Langlais, Chief Strategy Officer, TeraWulf",
+    "Sean Farrell, COO, TeraWulf"
+   ],
+   "notes": "Acreage reported variously as 438 acres (Cornell Sun, filings), 183 acres (Ithacan) and about 180 acres (E&E News). Capacity reported as 300 MW and 400 MW. A proposed one-year town-wide development moratorium was withdrawn unanimously by the Town Board on 2025-11-19. Opposition petitions reported at 17,000 (June 2026) and over 20,000 signatures (July 2026). Sigler cited roughly $10 million in anticipated taxes and community funding, a figure the town did not adopt. TeraWulf's August 2025 press release targeted partial operation in 2026.",
+   "sources": [
+    {
+     "title": "Lansing moves toward data center ban as TeraWulf debate reaches turning point",
+     "outlet": "FingerLakes1.com",
+     "date": "2026-10-02",
+     "url": "https://www.fingerlakes1.com/2026/10/02/lansing-moves-toward-data-center-ban-as-terawulf-debate-reaches-turning-point/"
+    },
+    {
+     "title": "Hochul Signs Moratorium on Data Center Permitting, Putting Lansing Data Center Plans in Question",
+     "outlet": "The Cornell Daily Sun",
+     "date": "2026-07-18",
+     "url": "https://www.cornellsun.com/article/2026/07/k9fstjzcajbc"
+    },
+    {
+     "title": "Data center opponents see executive order as partial win",
+     "outlet": "Rochester Beacon",
+     "date": "2026-07-22",
+     "url": "https://rochesterbeacon.com/2026/07/22/data-center-opponents-see-executive-order-as-partial-win/"
+    },
+    {
+     "title": "Town of Lansing Hears TeraWulf Plans, With No Public Comment",
+     "outlet": "The Cornell Daily Sun",
+     "date": "2026-04-30",
+     "url": "https://www.cornellsun.com/article/2026/04/pkauft5sq45u"
+    },
+    {
+     "title": "Opponents deliver 17,000-signature petition against proposed Lansing data center",
+     "outlet": "FingerLakes1.com",
+     "date": "2026-06-18",
+     "url": "https://www.fingerlakes1.com/2026/06/18/opponents-deliver-17000-signature-petition-against-proposed-lansing-data-center/"
+    },
+    {
+     "title": "TeraWulf AI data center set to proceed construction without yearlong delay",
+     "outlet": "The Ithacan",
+     "date": "2025-11-20",
+     "url": "https://theithacan.org/64667/news/terawulf-ai-data-center-set-to-proceed-construction-without-yearlong-delay/"
+    },
+    {
+     "title": "Lansing Town Board to discuss zoning moratorium amid controversy over data center",
+     "outlet": "WSKG",
+     "date": "2025-10-15",
+     "url": "https://www.wskg.org/regional-news/2025-10-15/lansing-town-board-to-discuss-zoning-moratorium-amid-controversy-over-data-center"
+    },
+    {
+     "title": "Finger Lakes data center proposal sparks political uproar",
+     "outlet": "E&E News",
+     "date": "2025-11-10",
+     "url": "https://www.eenews.net/articles/finger-lakes-data-center-proposal-sparks-political-uproar"
+    },
+    {
+     "title": "Lansing Data Center Ban Hinges on Landowner Protest",
+     "outlet": "The Energy Mag",
+     "date": "2026-11-19",
+     "url": "https://www.theenergymag.com/news/market-news/lansing-data-center-landowner-protest"
+    }
+   ]
+  },
+  {
+   "id": "ny-ilion-remington-turin",
+   "state": "NY",
+   "municipality": "Ilion (Village)",
+   "county": "Herkimer",
+   "project_name": "Former Remington Arms campus redevelopment / data center power requests (Turin Management)",
+   "site": "Former Remington Arms factory campus, 44 industrial buildings in the village center; plan referenced two 250,000 sq ft data halls and a 4-acre substation",
+   "developer": "Turin Management LLC",
+   "entities": [
+    "Turin Management LLC (majority owner Kristen O'Neill, Long Island attorney); bought site in 2025 for $2.1M",
+    "Herkimer County Industrial Development Agency (issued nearly $2.5M in bonds)"
+   ],
+   "size_mw": "power requests of 100 MW initially plus an additional 400 MW (500 MW combined)",
+   "investment_usd": null,
+   "type": "data center (power requests and data-hall plans; owner now says no data center 'on the table')",
+   "status": "unknown",
+   "status_detail": "Data center plans and power requests triggered a June 2026 write-in mayoral upset; owner said in Oct 2026 'there's no data center on the table right now'; village board tabled a proposed one-year moratorium on commercial projects drawing 2 MW or more at a 2026-09-28 hearing.",
+   "first_public": "2026",
+   "latest_event_date": "2026-09-28",
+   "latest_event": "Ilion Village Board tabled a vote on a one-year moratorium covering commercial projects drawing 2 MW or more from the village utility, pending further research.",
+   "officials": [
+    "David Murray, Mayor of Ilion",
+    "Kristen O'Neill, majority owner, Turin Management LLC",
+    "John Piseck, CEO, Herkimer County IDA"
+   ],
+   "notes": "Source is a syracuse.com report (Tim Knauss) read via GovTech republication. Brownfield cleanup estimated at $40M-$80M. Some village officials had signed NDAs that expired before the sale closed.",
+   "sources": [
+    {
+     "title": "How Data Center Angst Upended a New York Factory Village",
+     "outlet": "syracuse.com via GovTech",
+     "date": "2026-10-12",
+     "url": "https://www.govtech.com/artificial-intelligence/how-data-center-angst-upended-a-new-york-factory-village"
+    }
+   ]
+  },
+  {
+   "id": "vt-vernon-vermont-yankee",
+   "state": "VT",
+   "municipality": "Vernon",
+   "county": "Windham",
+   "project_name": "Vermont Yankee site redevelopment (PowerTransitions)",
+   "site": "Former Vermont Yankee nuclear plant, 140 acres; PowerTransitions would use roughly 15 acres",
+   "developer": "PowerTransitions",
+   "entities": [
+    "PowerTransitions (Texas-based, private-equity backed; Seven Days gives HQ as Houston)",
+    "NorthStar Group Services (site owner since 2019; 2024 lease to PowerTransitions)"
+   ],
+   "size_mw": "110-440 MW battery storage proposed; data center ruled out",
+   "investment_usd": null,
+   "type": "data center floated then ruled out; battery energy storage proposed",
+   "status": "withdrawn",
+   "status_detail": "PowerTransitions representatives discussed a small nuclear reactor and a data center at a May 2026 Vernon planning commission meeting; on 2026-09-24 the company said it has no intent to develop a data center and pitched a 110-440 MW battery facility instead. Company says it will not seek state siting approval without majority local support.",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-09-25",
+   "latest_event": "At a Vernon community information meeting attended by more than 100 people, PowerTransitions said it will not build a data center and proposed a 110-440 MW battery storage facility; work could start in three to five years if the project proceeds.",
+   "officials": [
+    "Carrie Hitt, head of external affairs, PowerTransitions",
+    "Derek Porter, Northeast development, PowerTransitions",
+    "Scott State, CEO, NorthStar Group Services",
+    "Brandon Bucossi, Vernon Selectboard chair",
+    "Jim Pinkerton, Vernon Selectboard member and Planning Commission chair",
+    "Shelli Harvey, Vernon Selectboard member",
+    "Kerrick Johnson, Commissioner, Vermont Department of Public Service"
+   ],
+   "notes": "Vermont Public (2026-09-25) reports 58 spent-fuel canisters will remain on site. Green Mountain Power's 2026 load study tested 50-200 MW data center loads at four sites including Vernon adjacent to the Vermont Yankee site (VTDigger 2026-02-24); that study is not a proposal. Decommissioning scheduled to finish by end of 2026 (VTDigger 2026-07-09).",
+   "sources": [
+    {
+     "title": "Energy development company makes its pitch for Vermont Yankee property in Vernon",
+     "outlet": "Vermont Public",
+     "date": "2026-09-25",
+     "url": "https://www.vermontpublic.org/local-news/2026-09-25/energy-development-company-makes-pitch-vermont-yankee-property-vernon"
+    },
+    {
+     "title": "'Broken' trust: Energy site redevelopment company seeks input from Vernon community on uses for former Vermont Yankee plant",
+     "outlet": "VTDigger",
+     "date": "2026-07-09",
+     "url": "https://vtdigger.org/2026/07/09/broken-trust-energy-site-redevelopment-company-seeks-input-from-vernon-community-on-uses-for-former-vermont-yankee-plant/"
+    },
+    {
+     "title": "Absent State Action, Vermont Towns Move to Block Data Centers",
+     "outlet": "Seven Days",
+     "date": "2026-09-09",
+     "url": "https://www.sevendaysvt.com/?p=217007"
+    }
+   ]
+  },
+  {
+   "id": "ma-salem-prime-group-shetland-park",
+   "state": "MA",
+   "municipality": "Salem",
+   "county": "Essex",
+   "project_name": "Prime Group Holdings 'low-latency inference center' at Shetland Park",
+   "site": "Shetland Park office complex, Salem; 12,000 sq ft building",
+   "developer": "Prime Group Holdings (New York)",
+   "entities": [
+    "Prime Group Holdings (New York real estate / private equity firm; founder and CEO Bob Moser)"
+   ],
+   "size_mw": "not reported",
+   "investment_usd": null,
+   "type": "small AI inference facility (developer disputes 'data center' label)",
+   "status": "rejected",
+   "status_detail": "Building permit issued 2026-05-18, revoked late June 2026 as a non-conforming data center use; Zoning Board of Appeals unanimously upheld the revocation 2026-09-16. City Council then banned data centers citywide (final vote reported 2026-10-12).",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-09-16",
+   "latest_event": "Salem Zoning Board of Appeals voted unanimously to uphold the city's revocation of Prime Group's building permit",
+   "officials": [
+    "Dominick Pangallo, Mayor of Salem",
+    "Bob Moser, founder, owner and CEO, Prime Group Holdings"
+   ],
+   "notes": "Below the 5 MW scope threshold in all likelihood (no MW reported) but included because it drew a public permit fight and prompted the citywide ban. Moser: the city 'just see[s] a bunch of computers and they think it's a data center.'",
+   "sources": [
+    {
+     "title": "Salem zoning board rejects developer's plan for data center as mayor seeks to ban them outright",
+     "outlet": "GBH News",
+     "date": "2026-09-16",
+     "url": "https://www.wgbh.org/news/local/2026-09-16/salem-zoning-board-rejects-developers-plan-for-data-center-as-mayor-seeks-to-ban-them-outright"
+    },
+    {
+     "title": "Salem, Mass., Leaders Approve Data Center Ban",
+     "outlet": "The Salem News via GovTech",
+     "date": "2026-10-12",
+     "url": "https://www.govtech.com/artificial-intelligence/salem-mass-leaders-approve-data-center-ban"
+    }
+   ]
+  },
+  {
+   "id": "ny-massena-nydig-alcoa-east",
+   "state": "NY",
+   "municipality": "Massena",
+   "county": "St. Lawrence",
+   "project_name": "NYDIG / NCCS Massena East data center expansion (former Alcoa East site)",
+   "site": "Former Alcoa East aluminum smelter site, Massena; three new buildings of roughly 535,000, 515,000 and 400,000 sq ft (about 1.45-1.5 million sq ft combined)",
+   "developer": "New York Digital Investment Group (NYDIG)",
+   "entities": [
+    "New York Digital Investment Group (NYDIG), owned by Stone Ridge Asset Management",
+    "North Country Colocation Services (NCCS), existing operator at the site; project described as expansion of existing Massena operations (nccs.one/massena)",
+    "Coinmint (earlier operator at site)",
+    "New York Power Authority (power supplier named in plan)"
+   ],
+   "size_mw": "635 MW at full buildout (NNY360, WWNY, NCPR); 400 MW from NYPA cited in Sept 2026 plan (WWNY via WCAX)",
+   "investment_usd": null,
+   "type": "AI/HPC data center expansion on existing bitcoin-mining site",
+   "status": "under_review",
+   "status_detail": "Site plan under review by Town of Massena Planning Board after St. Lawrence County Planning Board review on 2026-05-18 reached no decision; developer and town supervisor say project is exempt from EO 62 because no further discretionary DEC permits are needed; governor's office says DEC is still evaluating. Construction start reported as planned for late 2026.",
+   "first_public": "2026-04",
+   "latest_event_date": "2026-09-16",
+   "latest_event": "Massena Town Board rejected a proposed six-month local data center moratorium by a 3-2 vote.",
+   "officials": [
+    "Ray Lancto, Massena Town Supervisor",
+    "Sam Carbone Jr., Massena Town Board member",
+    "Fleury, Chairman, Town of Massena Planning Board (first name not given in source)",
+    "Julia Rose, Chair, St. Lawrence County Planning Board",
+    "Patrick Kelly, CEO, St. Lawrence County IDA",
+    "Kristin Devoe, spokesperson for Gov. Hochul",
+    "Jim Hidy, former Massena village mayor"
+   ],
+   "notes": "Power figures differ: 635 MW (NNY360 2026-05-18, WWNY 2026-05-27, NCPR 2026-10-07) vs 400 MW from NYPA with closed-loop cooling in the plan described at the September 2026 town board meeting (WWNY/WCAX). NNY360 reported 316 diesel backup generators proposed, about 20 running at a time, and a $250,000 review escrow. WWNY reported ten data center proposals under consideration in the Massena area, with this one furthest along; the others were not named. The Lancto and Devoe quotes come from a syracuse.com story read via a republished rewrite (iRecruit, 2026-09-30).",
+   "sources": [
+    {
+     "title": "County Planning Board: Massena data center site plan contains more questions than answers",
+     "outlet": "Watertown Daily Times / NNY360",
+     "date": "2026-05-18",
+     "url": "https://www.nny360.com/news/stlawrencecounty/county-planning-board-massena-data-center-site-plan-contains-more-questions-than-answers/article_8cfc5871-eee7-5db0-be86-6bc56f761d5c.html"
+    },
+    {
+     "title": "Massena sees 10 data center proposals",
+     "outlet": "WWNY 7 News",
+     "date": "2026-05-27",
+     "url": "https://www.wwnytv.com/2026/05/27/massena-sees-10-data-center-proposals/"
+    },
+    {
+     "title": "Massena town board votes down data center moratorium",
+     "outlet": "WWNY via WCAX",
+     "date": "2026-09-17",
+     "url": "https://www.wcax.com/2026/09/17/massena-town-board-votes-down-data-center-moratorium/?outputType=amp"
+    },
+    {
+     "title": "A Plattsburgh man planned a data center in Chateaugay. Locals are pushing back",
+     "outlet": "NCPR via WAMC",
+     "date": "2026-10-07",
+     "url": "https://www.wamc.org/news/2026-10-07/a-plattsburgh-man-planned-a-data-center-in-chateaugay-locals-are-pushing-back"
+    },
+    {
+     "title": "St. Lawrence County Planning Board minutes, April 9, 2026",
+     "outlet": "St. Lawrence County",
+     "date": "2026-04-09",
+     "url": "https://www.stlawco.gov/sites/default/files/Item/Planning%20Board%20Meeting%20Agenda%20and%20Minutes/Minutes/2026/CPB%20Mins%204.09.26.pdf"
+    },
+    {
+     "title": "New York town finds moratorium can't stop data center project (rewrite of syracuse.com report)",
+     "outlet": "iRecruit (rewrite of syracuse.com)",
+     "date": "2026-09-30",
+     "url": "https://www.irecruit.co/insights/new-york-town-finds-moratorium-cant-stop-data-center-project"
+    }
+   ]
+  },
+  {
+   "id": "nh-nottingham-business-park",
+   "state": "NH",
+   "municipality": "Nottingham",
+   "county": "Rockingham",
+   "project_name": "Nottingham Business Park warehouse conversion to data center",
+   "site": "Vacant ~200,000 sq ft warehouse on Route 4, Nottingham Business Park (former proposed USA Springs bottling site); property about 100 acres, roughly 40 acres proposed for use, much of the land wetlands",
+   "developer": "Thomas (Tom) Moulton",
+   "entities": [
+    "Thomas Moulton, Seacoast entrepreneur and property owner",
+    "Nottingham Business Park, LLC (owner entity per NHPR 2026-10-20)"
+   ],
+   "size_mw": null,
+   "investment_usd": null,
+   "type": "data center (warehouse conversion)",
+   "status": "withdrawn",
+   "status_detail": "Conceptual consultation withdrawn by letter from Moulton's lawyer around 1:30 p.m. on 2026-05-27, hours before the Planning Board meeting; Moulton said he may return with the project later. Town then adopted a 12-month moratorium on 2026-09-08.",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-09-08",
+   "latest_event": "Nottingham voters approved a 12-month moratorium on data center development 1,335-143 at a special town meeting vote held with the state primary.",
+   "officials": [
+    "Drew Stevens, Nottingham Planning Board chair",
+    "Ellen White, Nottingham Town Administrator",
+    "Rep. Scott Byer (R-Northwood)"
+   ],
+   "notes": "No MW figure was reported. Opposition change.org petition exceeded 25,000 signatures by 2026-05-27 (NHPR). 244 people had signed up to speak at the May 27 meeting (NHPR via WBUR 2026-10-21). A linked Planning Board document filename references 'PCC Nottingham Business Park LLC' and 145 Old Turnpike Rd, but the article body does not confirm either (NHPR 2026-05-26). Portsmouth Herald reported 2026-06-29 that the developer was considering reintroducing the plan (per NHPR 2026-07-03).",
+   "sources": [
+    {
+     "title": "Nottingham data center proposal withdrawn after backlash",
+     "outlet": "NHPR",
+     "date": "2026-05-27",
+     "url": "https://www.nhpr.org/nh-news/2026-05-27/nottingham-data-center-proposal-withdrawn-after-backlash"
+    },
+    {
+     "title": "Data center proposal in Nottingham stirs controversy and statewide attention",
+     "outlet": "NHPR",
+     "date": "2026-05-26",
+     "url": "https://www.nhpr.org/nh-news/2026-05-26/data-center-nottingham-nh-newhampshire-proposal"
+    },
+    {
+     "title": "AI Data Center Paused Amid Uproar in Nottingham",
+     "outlet": "InDepthNH",
+     "date": "2026-05-27",
+     "url": "https://indepthnh.org/2026/05/27/ai-data-center-paused-amid-uproar-in-nottingham/"
+    },
+    {
+     "title": "In New England, towns are using a very old approach to take on data centers",
+     "outlet": "WBUR (NHPR / New England News Collaborative)",
+     "date": "2026-10-21",
+     "url": "https://www.wbur.org/news/2026/10/21/data-centers-town-meeting-local-control-new-england"
+    },
+    {
+     "title": "Nottingham voters overwhelmingly approve moratorium on data centers",
+     "outlet": "WSHU (NHPR / New England News Collaborative)",
+     "date": "2026-09-09",
+     "url": "https://www.wshu.org/2026-09-09/nottingham-voters-approve-moratorium-data-centers-nh-newhampshire"
+    }
+   ]
+  },
+  {
+   "id": "ct-windsor-cigna-griffin-road",
+   "state": "CT",
+   "municipality": "Windsor",
+   "county": "Hartford",
+   "project_name": "Cigna Windsor data center renovation",
+   "site": "9 Griffin Road North, Windsor; 153,462 sq ft building built in 1982",
+   "developer": "Cigna Corp.",
+   "entities": [
+    "Cigna Corp. (owner/operator)"
+   ],
+   "size_mw": null,
+   "investment_usd": 386000000,
+   "type": "renovation of existing corporate data center",
+   "status": "operating",
+   "status_detail": "Only project to date to use Connecticut's 2021 data center sales tax exemption; saved an estimated $17 million of $21 million in sales taxes on $386 million in projected improvements through 2025-07-01 (DECD annual report via CT Mirror). Spending planned over five years.",
+   "first_public": "2022-06",
+   "latest_event_date": "2026-09-03",
+   "latest_event": "Cited in gubernatorial campaign debate as the sole beneficiary of the 2021 incentive; Fazio called for ending the sales tax benefit",
+   "officials": [
+    "Patrick McMahon, Economic Development Director, Windsor",
+    "Ryan Fazio, State Senator and Republican gubernatorial candidate",
+    "James Maroney, State Senator (D-Milford)"
+   ],
+   "notes": "Pre-2025 project included because it is the only user of the state incentive and central to 2026 policy debate. HBJ article on the $386M plan carries no visible date (town council vote June 20, year not shown); first_public is approximate. $386M comprises $100M software and $286M taxable personal property (HBJ).",
+   "sources": [
+    {
+     "title": "Cigna plans $386M renovation of Windsor data center",
+     "outlet": "Hartford Business Journal",
+     "date": "2022",
+     "url": "https://hartfordbusiness.com/article/cigna-plans-386m-renovation-of-windsor-data-center"
+    },
+    {
+     "title": "Fazio opposed to data-center tax break, not data centers",
+     "outlet": "CT Mirror",
+     "date": "2026-09-03",
+     "url": "https://ctmirror.org/2026/09/03/fazio-opposed-to-data-center-tax-break-not-data-centers/"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  },
+  {
+   "id": "ny-lysander-hencle-blvd",
+   "state": "NY",
+   "municipality": "Lysander",
+   "county": "Onondaga",
+   "project_name": "Proposed 300 MW data center at 22 Hencle Blvd, Lysander",
+   "site": "22 Hencle Blvd (Baldwinsville area), Lysander; 124-acre parcel per WAER",
+   "developer": "unnamed local developer (not identified in fetched news sources)",
+   "entities": [
+    "Town of Lysander (host; Data Center Advisory Committee formed during moratorium)",
+    "Onondaga County (commissioned $500,000 data center study)"
+   ],
+   "size_mw": "300 MW",
+   "investment_usd": null,
+   "type": "data center (hyperscale-class, by MW)",
+   "status": "proposed",
+   "status_detail": "Town adopted a six-month moratorium (Local Law #4 of 2026, hearing 2026-05-07) and formed an advisory committee; no application was before the town as of Aug 2026 and the developer was awaiting a state grid-connection answer; Supervisor Rode said a data center would be an allowed use under current zoning and that the EO 62 pause applies in Lysander.",
+   "first_public": "2026-04",
+   "latest_event_date": "2026-08-29",
+   "latest_event": "State Sens. Gonzalez and May told a Lysander forum that the state moratorium does not stop local review; Supervisor Rode said the town knows of no DEC permit application for the parcel.",
+   "officials": [
+    "Kevin Rode, Lysander Town Supervisor",
+    "Kristen Gonzalez, State Senator (59th District)",
+    "Rachel May, State Senator (48th District)",
+    "Ryan McMahon, Onondaga County Executive"
+   ],
+   "notes": "An aggregator (cleanview.co) lists the developer as 'Ranalli Super DC LLC'; this was not confirmed in any fetched news or official source and is excluded from the developer field. Over 1,800 residents signed a petition opposing the moratorium (WAER). The May 7 town board vote outcome is reported as adopted by later sources (WAER June 16: 'approved a six-month moratorium this spring').",
+   "sources": [
+    {
+     "title": "State moratorium does not halt local review of proposed Lysander data center",
+     "outlet": "CNY Central (WSTM)",
+     "date": "2026-08-29",
+     "url": "https://cnycentral.com/news/local/state-moratorium-does-not-halt-local-review-of-proposed-lysander-data-center"
+    },
+    {
+     "title": "Lysander Town Board voting tonight on temporary data center moratorium",
+     "outlet": "WAER",
+     "date": "2026-05-07",
+     "url": "https://www.waer.org/2026-05-07/lysander-town-board-voting-tonight-on-temporary-data-center-moratorium"
+    },
+    {
+     "title": "Onondaga County forms task force to study impact of data centers",
+     "outlet": "WAER",
+     "date": "2026-06-16",
+     "url": "https://www.waer.org/news/2026-06-16/onondaga-county-forms-task-force-to-study-impact-of-data-centers"
+    },
+    {
+     "title": "Data center moratorium updates (Local Law #4 of 2026 hearing notice)",
+     "outlet": "Town of Lysander",
+     "date": "2026-05",
+     "url": "https://lysanderny.gov/sites/default/files/2026-05/data_center_moratorium_updates.pdf"
+    },
+    {
+     "title": "Auburn council backs statewide data center moratorium as Hochul freezes projects",
+     "outlet": "CNY Signal",
+     "date": "2026-07-15",
+     "url": "https://cnysignal.com/auburn-council-data-center-moratorium-hochul-freeze/"
+    }
+   ]
+  },
+  {
+   "id": "me-eastport-deepgreen-western-passage",
+   "state": "ME",
+   "municipality": "Eastport",
+   "county": "Washington",
+   "project_name": "DeepGreen Western Passage subsea AI data center with tidal power",
+   "site": "Western Passage off Kendall's Head, Eastport (Passamaquoddy Bay / Bay of Fundy); 27.1 acres of active infrastructure within a reduced permit envelope",
+   "developer": "DeepGreen Western Passage SPV LLC (Delaware SPV; parent DeepGreen Holdings LLC; managing member Louis Wolfson, Needham MA)",
+   "entities": [
+    "DeepGreen Western Passage SPV LLC",
+    "DeepGreen Holdings LLC",
+    "Louis Wolfson (managing member; Golden Development Corp. background)"
+   ],
+   "size_mw": "Originally 51 MW tidal; revised to max 15 MW in two phases (16 turbines Phase I, 34 Phase II)",
+   "investment_usd": 415000000,
+   "type": "submerged subsea AI data center powered behind-the-meter by tidal turbines",
+   "status": "under_review",
+   "status_detail": "FERC accepted the revised 48-month preliminary permit application for filing in August 2026 (study permit, not construction); Eastport enacted a 180-day moratorium 2026-08-12 and Planning Board recommended a permanent citywide ban 2026-08-24",
+   "first_public": "2026-03-03",
+   "latest_event_date": "2026-08-26",
+   "latest_event": "Eastport Planning Board unanimously recommended the City Council adopt a permanent data center ban covering all districts; council set to take it up September 9; FERC comment/intervention deadline October 19",
+   "officials": [
+    "Louis Wolfson, managing member, DeepGreen Holdings",
+    "Brian Schuth, Eastport City Manager",
+    "Karen Raye, Eastport City Councilor",
+    "Michael Morse, Chair, Eastport Planning Board",
+    "Chris Gardner, Executive Director, Eastport Port Authority",
+    "Emily Carter, chief, FERC New England branch, Division of Hydropower Licensing",
+    "Celeste Miller, acting director of media relations, FERC",
+    "Stuart Davis, CEO, Ocean Renewable Power Co."
+   ],
+   "notes": "Cost reported as $415 million (BDN/Quoddy Tides, March 2026) and $100 million (BDN/Maine Monitor, August 2026, after downsizing). Passamaquoddy Tribe and Eastport Coalition for Healthy Oceans oppose.",
+   "sources": [
+    {
+     "title": "Developer wants to build underwater AI data center Down East",
+     "outlet": "Bangor Daily News / The Quoddy Tides",
+     "date": "2026-03-03",
+     "url": "https://www.bangordailynews.com/2026/03/03/down-east/eastport-maine-ai-data-center-underwater-proposal/"
+    },
+    {
+     "title": "Eastport Council unanimously adopts moratorium on DeepGreen underwater data center proposal",
+     "outlet": "The Maine Monitor",
+     "date": "2026-08-13",
+     "url": "https://themainemonitor.org/eastport-adopts-moratorium-underwater-data-center-proposal/"
+    },
+    {
+     "title": "Federal regulators accept preliminary permit for underwater data center off Eastport",
+     "outlet": "Bangor Daily News / The Maine Monitor",
+     "date": "2026-08-24",
+     "url": "https://bangordailynews.com/2026/08/24/down-east/downeast-government/eastport-maine-ferc-underwater-data-center-preliminary-permit-approval/"
+    },
+    {
+     "title": "Eastport Planning Board recommends city adopt ordinance to permanently ban data centers",
+     "outlet": "The Maine Monitor",
+     "date": "2026-08-26",
+     "url": "https://themainemonitor.org/eastport-planning-board-recommends-banning-data-centers/"
+    },
+    {
+     "title": "Ordinance to ban data centers recommended by planning board",
+     "outlet": "The Quoddy Tides",
+     "date": "2026-08-28",
+     "url": "https://www.quoddytides.com/ordinance-to-ban-data-centers-recommended-by-planning-board/"
+    }
+   ]
+  },
+  {
+   "id": "ny-orangetown-databank-phase2",
+   "state": "NY",
+   "municipality": "Orangetown (Orangeburg)",
+   "county": "Rockland",
+   "project_name": "DataBank Orangeburg Phase II expansion",
+   "site": "Corporate Drive, Orangeburg; existing 145,000 sq ft Phase I data center opened 2025; Phase II adds 77,862 sq ft plus 4,900 sq ft office and 22,000 sq ft yard; near Lake Tappan reservoir",
+   "developer": "DataBank",
+   "entities": [
+    "DataBank (operator/applicant)",
+    "Bleakley Platt (applicant's counsel)",
+    "AKRF (town planning consultant)"
+   ],
+   "size_mw": "Phase II 15 MW per DataBank's attorney; combined campus reported as 40 MW (public commenter, RCBJ) and 45 MW (Spectrum News); estimated use 214,445 MWh/yr Phase I and 107,222 MWh/yr Phase II",
+   "investment_usd": null,
+   "type": "colocation data center expansion",
+   "status": "under_review",
+   "status_detail": "Orangetown Planning Board issued a Positive SEQRA Declaration on 2026-07-08 requiring a full Environmental Impact Statement; Orangetown's 6-month moratorium adopted 2026-08-25 explicitly exempts this application; DataBank says the project is below the 50 MW state executive-order threshold",
+   "first_public": "2025",
+   "latest_event_date": "2026-08-25",
+   "latest_event": "Orangetown Town Board approved a six-month moratorium on new data center and battery storage applications that does not apply to DataBank's pending Phase II application",
+   "officials": [
+    "Teresa Kenny, Orangetown Supervisor",
+    "Thomas Warren, Orangetown Planning Board Chairman",
+    "Lino Sciarretta, attorney (Bleakley Platt) for DataBank",
+    "Raul Martynek, DataBank CEO",
+    "JP Laqueur, DataBank SVP of marketing",
+    "Beth Davidson, Chair, Rockland County Legislature environmental committee",
+    "Cait Conley, Democratic nominee NY-17 (urged rejection)"
+   ],
+   "notes": "MW figures conflict: 15 MW (Phase II, applicant attorney, RCBJ 2026-07-14), 40 MW combined (commenter, RCBJ 2026-07-09), 45 MW total with expansion (Spectrum 2026-08-27). Phase II includes 21 diesel generators limited to 148 hours/yr each; applicant dropped a planned new substation. Rockland County Planning declined the application, so approval requires a planning board supermajority (RCBJ). Expansion was halved from an original mirror-image of Phase I. Positive declaration date derived from News12 (meeting rescheduled to July 8) and RCBJ (vote on a Wednesday, article 2026-07-09). Orangetown moratorium vote date derived from News12 (published evening of 2026-08-25 reporting the approval) and FWW ('On Tuesday', released 2026-08-26); no tally reported.",
+   "sources": [
+    {
+     "title": "A Positive SEQRA Declaration on DataBank's Expansion Plans in Orangeburg Sets the Stage for More Rigorous Environmental Review",
+     "outlet": "Rockland County Business Journal",
+     "date": "2026-07-09",
+     "url": "https://rcbizjournal.com/2026/07/09/a-positive-seqra-declaration-on-databanks-expansion-plans-in-orangeburg-sets-the-stage-for-more-rigorous-environmental-review/"
+    },
+    {
+     "title": "Governor Hochul Signs Executive Order Imposing One-Year Moratorium on Large Data Centers",
+     "outlet": "Rockland County Business Journal",
+     "date": "2026-07-14",
+     "url": "https://rcbizjournal.com/2026/07/14/governor-hochul-signs-executive-order-imposing-one-year-moratorium-on-large-data-centers/"
+    },
+    {
+     "title": "A data center battle unfolds 30 miles north of Manhattan",
+     "outlet": "Spectrum News NY1",
+     "date": "2026-08-27",
+     "url": "https://spectrumlocalnews.com/nys/rochester/politics/2026/08/27/a-data-center-battle-unfolds-30-miles-north-of-manhattan"
+    },
+    {
+     "title": "Hudson Valley residents dissatisfied with data center moratorium",
+     "outlet": "WAMC Northeast Public Radio",
+     "date": "2026-08-27",
+     "url": "https://www.wamc.org/news/2026-08-27/hudson-valley-residents-dissatisfied-with-data-center-moratorium"
+    },
+    {
+     "title": "Orangetown board approves moratorium on new data center applications",
+     "outlet": "News 12",
+     "date": "2026-08-25",
+     "url": "https://newjersey.news12.com/orangetown-board-approves-moratorium-on-new-data-center-applications"
+    },
+    {
+     "title": "Data center fight grows in Orangetown as moratoriums loom",
+     "outlet": "News 12 Hudson Valley",
+     "date": "2026-06-09",
+     "url": "https://hudsonvalley.news12.com/2026/06/10/data-center-fight-grows-in-orangetown-as-moratoriums-loom/25YFvik9WRPAKLeJVaPFEC"
+    },
+    {
+     "title": "Orangetown data center expansion sparks protest over environment and AI",
+     "outlet": "News 12 Hudson Valley",
+     "date": "2026-05-27",
+     "url": "https://hudsonvalley.news12.com/orangetown-data-center-expansion-sparks-protest-over-environment-and-ai"
+    },
+    {
+     "title": "Orangetown Considers Data Center Moratorium as Demand for AI Infrastructure Grows",
+     "outlet": "Real Estate In-Depth (HGAR)",
+     "date": "2026-06-11",
+     "url": "https://www.hgar.com/orangetown-considers-data-center-moratorium-as-demand-for-ai-infrastructure-grows"
+    },
+    {
+     "title": "Orangetown Passes Six-Month Moratorium on New Data Centers, Exempting Existing DataBank Expansion Proposal",
+     "outlet": "Food & Water Watch (press release)",
+     "date": "2026-08-26",
+     "url": "https://www.foodandwaterwatch.org/?p=15402"
+    }
+   ]
+  },
+  {
+   "id": "ny-albany-kenwood-commons-ekg",
+   "state": "NY",
+   "municipality": "Albany",
+   "county": "Albany",
+   "project_name": "Kenwood Commons data center (former Kenwood Academy / Doane Stuart / convent site)",
+   "site": "451 Southern Boulevard, South End, Albany; 76-acre former convent and school campus damaged by 2023 fire; mixed-use plan with data center, research labs, offices, 300 apartments, retail",
+   "developer": "EKG Group / Guild Ventures",
+   "entities": [
+    "EKG Group (New York City), led by Michael-Henry Elghanian-Krayem",
+    "Guild Ventures (EKG subsidiary; landowner)"
+   ],
+   "size_mw": "about 180 MW (WAMC, June 2026); developers said in Aug 2026 the load was not yet determined",
+   "investment_usd": "570,000,000 (could grow to 2,000,000,000)",
+   "type": "data center within mixed-use redevelopment",
+   "status": "proposed",
+   "status_detail": "No formal application filed as of Aug 2026; developer seeking rezoning to light industrial and said it was weeks to months from applying; target online date December 2028; Albany Common Council passed a resolution supporting the state moratorium and is reviewing zoning (city has no data center zoning category). Whether EO 62 applies is unclear.",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-08-11",
+   "latest_event": "U.S. Rep. Paul Tonko said data centers 'should be built in communities that want them' as EKG continued community meetings ahead of a zoning application.",
+   "officials": [
+    "Michael-Henry Elghanian-Krayem, EKG Group / director, Guild Ventures",
+    "Dan McCoy, Albany County Executive",
+    "Deborah Zamer, Albany Common Council member",
+    "Meghan Keegan, Albany Common Council member",
+    "Gabriella Romero, Assemblymember",
+    "Pat Fahy, State Senator",
+    "Paul Tonko, U.S. Representative"
+   ],
+   "notes": "Data center size reported as 500,000 sq ft (Real Deal) and 250,000 sq ft (WAMC Aug 2026). County Executive McCoy said the property is in bankruptcy and the county has no authority over the site. Sen. Gonzalez's statewide tour included Kenwood Commons (cnycentral, Aug 2026).",
+   "sources": [
+    {
+     "title": "NYC developer in hot pursuit of Albany data center",
+     "outlet": "The Real Deal",
+     "date": "2026-06-29",
+     "url": "https://therealdeal.com/new-york/tristate/2026/06/29/nyc-developer-in-hot-pursuit-of-albany-data-center/"
+    },
+    {
+     "title": "What does moratorium mean for future of Kenwood data center in Albany?",
+     "outlet": "WAMC",
+     "date": "2026-07-17",
+     "url": "https://www.wamc.org/news/2026-07-17/what-does-moratorium-mean-for-future-of-kenwood-data-center-in-albany"
+    },
+    {
+     "title": "Kenwood data center developers try to assuage community concerns",
+     "outlet": "WAMC",
+     "date": "2026-08-06",
+     "url": "https://www.wamc.org/news/2026-08-06/kenwood-data-center-albany-community-meeting"
+    },
+    {
+     "title": "Tonko on Kenwood: 'Data centers should be built in communities that want them'",
+     "outlet": "WAMC",
+     "date": "2026-08-11",
+     "url": "https://www.wamc.org/news/2026-08-11/tonko-kenwood-project-data-center"
+    },
+    {
+     "title": "Data center regs advance as opposition to Albany site grows",
+     "outlet": "WAMC",
+     "date": "2026-06-03",
+     "url": "https://www.wamc.org/news/2026-06-03/albany-data-center-regulations-advance"
+    },
+    {
+     "title": "Albany County Executive weighs in on proposed data center",
+     "outlet": "Spectrum News",
+     "date": "2026-05-28",
+     "url": "https://spectrumlocalnews.com/nys/capital-region/news/2026/05/28/albany-county-executive-proposed-data-center"
+    }
+   ]
+  },
+  {
+   "id": "ma-lowell-markley",
+   "state": "MA",
+   "municipality": "Lowell",
+   "county": "Middlesex",
+   "project_name": "Markley Group Lowell data center and expansion",
+   "site": "Former Prince pasta/Prince Macaroni plant, 14-acre site, Sacred Heart / South Lowell neighborhood; 352,000 sq ft; expansion sites in Sacred Heart area and Ayer's City industrial zone",
+   "developer": "Markley Group LLC",
+   "entities": [
+    "Markley Group LLC (operator; CEO Jeff Markley)",
+    "Markley Lowell LLC (plaintiff in Land Court challenge to moratorium)",
+    "Tanner Street Investco LLC (plaintiff; owned by Jeff Markley)",
+    "National Grid (upgraded 199 poles to serve the site)"
+   ],
+   "size_mw": "~50 MW (Bisnow)",
+   "investment_usd": null,
+   "type": "colocation data center (opened 2015); expansion with 27 backup diesel generators and 16 cooling towers under MassDEP air permit",
+   "status": "operating",
+   "status_detail": "Operating since 2015. Expansion frozen by a 360-day city moratorium (2026-03-10). Superior Court stayed the MassDEP air permit for four uninstalled generators on 2026-08-10; the residents' challenge to the permit remains pending in Middlesex Superior Court. Markley's Land Court suit against the moratorium was dismissed by agreement in July 2026.",
+   "first_public": "2015",
+   "latest_event_date": "2026-08-10",
+   "latest_event": "Superior Court Justice C. William Barrett granted residents' motion to stay the MassDEP air permit as to four not-yet-installed backup diesel generators; Markley may run the four already installed",
+   "officials": [
+    "Jeff Markley, CEO, Markley Group",
+    "Charlie Desourdy, Chief Information Officer, Markley Group",
+    "Kim Scott, City Councilor, Lowell",
+    "Rita Mercier, City Councilor, Lowell",
+    "Dan Rourke, City Councilor, Lowell (abstained on moratorium)",
+    "C. William Barrett, Justice, Massachusetts Superior Court",
+    "Bonnie Heiple, Commissioner, MassDEP (denied residents' administrative appeal 2026-07-10)",
+    "Alex St. Pierre, Vice President for Environmental Justice, Conservation Law Foundation",
+    "Adam Reynolds, environmental justice fellow, Conservation Law Foundation",
+    "Stephanie Safdi, Director, Yale Environmental Justice Law and Advocacy Clinic"
+   ],
+   "notes": "Generator counts: Markley held air permits for 19 generators and applied for 8 more (27 total) per InsideLowell; CLF describes the permit as covering 27 generators and 16 cooling towers. Residents' suit (named plaintiff Jacob Fortes, with CLF, Yale clinic and Fitch Law Partners) filed in Superior Court around 2026-04-26/30 against MassDEP. Markley Lowell LLC and Tanner Street Investco LLC sued the city in Land Court on 2026-04-13 arguing their ANR plans predated the moratorium; parties agreed to dismiss (reported by Lowell Sun 2026-07-13, which could not be fetched; relayed via The Cool Down). Markley also operates a ~30 MW facility in Downtown Crossing, Boston. 2015 city tax break reported as $77M (CommonWealth Beacon).",
+   "sources": [
+    {
+     "title": "Court orders pause Lowell data center expansion",
+     "outlet": "GBH News",
+     "date": "2026-08-11",
+     "url": "https://wgbh.org/news/local/2026-08-11/court-orders-pause-lowell-data-center-expansion"
+    },
+    {
+     "title": "Court Rules Against Markley and DEP on Backup Generators",
+     "outlet": "InsideLowell",
+     "date": "2026-08-10",
+     "url": "https://insidelowell.com/court-rules-against-markley-and-dep-on-backup-generators/"
+    },
+    {
+     "title": "Court Orders Markley to Pause Lowell Data Center Expansion",
+     "outlet": "Conservation Law Foundation",
+     "date": "2026-08-10",
+     "url": "https://www.clf.org/newsroom/court-orders-markley-to-pause-lowell-data-center-expansion/"
+    },
+    {
+     "title": "Lowell Residents File Lawsuit Challenging Data Center Expansion",
+     "outlet": "Conservation Law Foundation",
+     "date": "2026-04-30",
+     "url": "https://www.clf.org/newsroom/lowell-residents-file-lawsuit-challenging-data-center-expansion/"
+    },
+    {
+     "title": "Massachusetts City Imposes One-Year Moratorium On Data Centers",
+     "outlet": "Bisnow",
+     "date": "2026-03-11",
+     "url": "https://www.bisnow.com/news/boston/data-center-development/massachusetts-city-imposes-one-year-moratorium-on-data-centers-133606"
+    },
+    {
+     "title": "Opposition to data centers grows in Mass. cities and towns",
+     "outlet": "WBUR via New England News Collaborative",
+     "date": "2026-04-06",
+     "url": "https://www.nenc.news/wbur/2026-04-06/opposition-to-data-centers-grows-in-mass-cities-and-towns"
+    },
+    {
+     "title": "Challenge to Massachusetts data center moratorium fizzles as developer agrees to dismiss case",
+     "outlet": "The Cool Down (citing Lowell Sun)",
+     "date": "2026-07-18",
+     "url": "https://www.thecooldown.com/?p=739798"
+    },
+    {
+     "title": "Lowell Politics: March 15, 2026",
+     "outlet": "richardhowe.com",
+     "date": "2026-03-15",
+     "url": "https://richardhowe.com/?p=48518"
+    },
+    {
+     "title": "Shifting politics around data centers scramble Healey AI push",
+     "outlet": "CommonWealth Beacon",
+     "date": "2026-03-17",
+     "url": "https://commonwealthbeacon.org/energy/shifting-politics-around-data-centers-scramble-healey-ai-push/"
+    }
+   ]
+  },
+  {
+   "id": "me-sanford-sanford-woods",
+   "state": "ME",
+   "municipality": "Sanford",
+   "county": "York",
+   "project_name": "Sanford Woods Industrial and Technical Campus (data center component)",
+   "site": "More than 1,000 acres along and near the Mousam River, eastern Sanford; parcels owned by New England Energy Co.",
+   "developer": "Randy Gibbs (primary developer)",
+   "entities": [
+    "Randy Gibbs (developer)",
+    "New England Energy Co. (landowner per Press Herald)"
+   ],
+   "size_mw": null,
+   "investment_usd": 300000000,
+   "type": "data center campus with proposed behind-the-meter solar, battery storage and fuel cells",
+   "status": "on_hold",
+   "status_detail": "Halted by Sanford's emergency moratorium (2026-05-19) and 180-day extension (2026-08-04, expires 2027-01-31); developer publicly supported the moratorium",
+   "first_public": "2026-02-12",
+   "latest_event_date": "2026-08-04",
+   "latest_event": "Sanford City Council unanimously extended the data center moratorium by 180 days to January 31, 2027",
+   "officials": [
+    "Randy Gibbs, developer, Sanford Woods",
+    "Becky Brink, Sanford Mayor",
+    "Maura Herlihy, Sanford Deputy Mayor",
+    "Steven Buck, Sanford City Manager",
+    "Sen. Matt Harrington (R-York)",
+    "David Parent, Superintendent, Sanford Water District"
+   ],
+   "notes": "$300 million figure comes from the Maine Monitor/BDN Jay article (March 2026) referencing 'a $300 million project in Sanford'; Press Herald pieces give no dollar figure. Estimated water use 300,000-500,000 gal/day (Press Herald Feb 18, 2026). Sen. Harrington first raised the project at the EUT committee on 2026-02-12 without naming the town.",
+   "sources": [
+    {
+     "title": "Another data center proposed, this time in southern Maine",
+     "outlet": "Portland Press Herald (via RESTORE Maine Environmental News)",
+     "date": "2026-02-13",
+     "url": "https://www.restore.org/maineenvironews/2026/2/15/another-data-center-proposed-this-time-in-southern-maine"
+    },
+    {
+     "title": "New details emerge about proposed southern Maine data center",
+     "outlet": "Portland Press Herald (via RESTORE Maine Environmental News)",
+     "date": "2026-02-18",
+     "url": "https://www.restore.org/maineenvironews/2026/2/19/new-details-emerge-about-proposed-southern-maine-data-center"
+    },
+    {
+     "title": "Proposed Maine data center ban would kill plans for an old paper mill",
+     "outlet": "The Maine Monitor / Bangor Daily News",
+     "date": "2026-03-16",
+     "url": "https://themainemonitor.org/proposed-data-center-ban-kill-jay-mill-plans/"
+    },
+    {
+     "title": "Sanford imposes emergency data center moratorium, halting Mousam River project",
+     "outlet": "Portland Press Herald",
+     "date": "2026-05-19",
+     "url": "https://www.pressherald.com/2026/05/19/sanford-imposes-emergency-data-center-moratorium-halting-mousam-river-project/"
+    },
+    {
+     "title": "Sanford extends data center moratorium for 180 days",
+     "outlet": "Portland Press Herald",
+     "date": "2026-08-05",
+     "url": "https://www.pressherald.com/2026/08/05/sanford-extends-data-center-moratorium-for-180-days/"
+    }
+   ]
+  },
+  {
+   "id": "ny-tonawanda-riverview-coke-site",
+   "state": "NY",
+   "municipality": "Tonawanda (Town)",
+   "county": "Erie",
+   "project_name": "Riverview Innovation & Technology Campus AI data center (former Tonawanda Coke site)",
+   "site": "Former Tonawanda Coke plant, River Road, on the Niagara River; 140 acres (WKBW) or 160 acres (Assemblyman Conrad's statement); 500,000 sq ft building; $50 million substation",
+   "developer": "Riverview Innovation & Technology Campus",
+   "entities": [
+    "Riverview Innovation & Technology Campus (site owner/remediator; principal John Williams per Assemblyman Conrad)",
+    "NYISO and National Grid (power availability studies)"
+   ],
+   "size_mw": "about 300 MW",
+   "investment_usd": "2,000,000,000",
+   "type": "AI data center on remediated brownfield",
+   "status": "on_hold",
+   "status_detail": "Developer paused its SEQRA and site plan review before the Town Planning Board in June 2026 pending NYISO/National Grid power and transmission information; town then adopted a one-year moratorium on data centers of 20 MW or more (2026-08-03). Developer said it is reviewing its path forward with legal counsel.",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-08-03",
+   "latest_event": "Town of Tonawanda Board unanimously adopted a one-year moratorium barring applications for data centers with peak demand of 20 MW or more; Supervisor Flynn said this is the only data center application in the town.",
+   "officials": [
+    "John J. Flynn, Town of Tonawanda Supervisor",
+    "Bill Conrad, Assemblymember, 140th District",
+    "Kevin Lanahan, SVP External Affairs, NYISO"
+   ],
+   "notes": "Acreage reported as 140 (WKBW) and 160 (Conrad). Hundreds attended the June 3, 2026 Planning Board meeting in opposition (BTPM). Governor's July 29 remarks compared the Tonawanda-area plan's power use to the towns of Amherst and Tonawanda combined.",
+   "sources": [
+    {
+     "title": "Developer: Proposed $2B AI data center on River Road not on hold, process 'temporarily delayed'",
+     "outlet": "WKBW",
+     "date": "2026-06-03",
+     "url": "https://www.wkbw.com/news/local-news/northtowns/developer-proposed-2b-ai-data-center-on-river-road-not-on-hold-process-temporarily-delayed"
+    },
+    {
+     "title": "Tonawanda Town Board passes data center moratorium",
+     "outlet": "Buffalo Toronto Public Media (BTPM)",
+     "date": "2026-08-04",
+     "url": "https://www.btpm.org/local/2026-08-04/tonawanda-town-board-passes-data-center-moratorium"
+    },
+    {
+     "title": "Town of Tonawanda approves one-year moratorium on data centers",
+     "outlet": "WKBW",
+     "date": "2026-08-03",
+     "url": "https://www.wkbw.com/news/local-news/town-of-tonawanda-approves-one-year-moratorium-on-data-centers"
+    },
+    {
+     "title": "Push still on for more extensive data center legislation after Hochul executive order",
+     "outlet": "Buffalo Toronto Public Media (BTPM)",
+     "date": "2026-07-14",
+     "url": "https://www.btpm.org/local/2026-07-14/push-still-on-for-more-extensive-data-center-legislation-after-hochul-executive-order"
+    }
+   ]
+  },
+  {
+   "id": "ny-yaphank-wildflower-brookhaven-digital",
+   "state": "NY",
+   "municipality": "Brookhaven (Yaphank)",
+   "county": "Suffolk",
+   "project_name": "Brookhaven Digital Infrastructure Facility (Wildflower)",
+   "site": "Existing warehouses in Yaphank to be converted; 549,000 sq ft on 71 acres",
+   "developer": "Wildflower Ltd. (WF Industrial)",
+   "entities": [
+    "Wildflower Ltd. / WF Industrial (developer)",
+    "Charles River Associates (grid consultant for Wildflower)",
+    "Nelson Pope Voorhis (planning consultant for Wildflower)",
+    "Long Island Power Authority (utility; said it did not expect issues serving the load pending engineering review)",
+    "Suffolk County Water Authority (no water availability application filed as of June 2026)"
+   ],
+   "size_mw": null,
+   "investment_usd": "more than $1 billion",
+   "type": "AI data center (warehouse conversion)",
+   "status": "on_hold",
+   "status_detail": "Blocked by Brookhaven's 18-month moratorium adopted 2026-07-16 and, if over 50 MW, by state Executive Order 62; Brookhaven IDA voted not to accept data center applications (May 2026); developer said it was 'moving ahead' and called the moratorium unnecessary",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-07-16",
+   "latest_event": "Brookhaven Town Board unanimously adopted an 18-month moratorium on data centers after a nearly six-hour public hearing",
+   "officials": [
+    "Dan Panico, Brookhaven Town Supervisor",
+    "Jonathan Kornreich, Brookhaven Councilman",
+    "Annette Eaderesto, Brookhaven Town Attorney",
+    "Kevin LaValle, Brookhaven Town Clerk",
+    "Joseph DiStefano, NYS Assemblymember",
+    "Michael Bowden, Director of Development, Wildflower",
+    "Matt DeCourcey, Charles River Associates (for Wildflower)",
+    "Carrie O'Farrell, Senior Partner, Nelson Pope Voorhis (for Wildflower)"
+   ],
+   "notes": "MW not reported in any source fetched; DCD headline ($1bn) could not be fetched (client error). Developer-stated figures: closed-loop cooling with a one-time ~700,000-gallon fill; site property taxes rising from $1.8M to $40M/yr with ~$30M to Longwood CSD (Fire Island News). Panico said in May 2026 no application was pending with the town. A 2023 NYREJ item records WF Industrial XII LLC (Wildflower affiliate) closing Brookhaven IDA benefits for a ~550,000 sq ft, $162M three-building warehouse development west of Sills Road in Yaphank; sources reviewed do not state whether this is the same site.",
+   "sources": [
+    {
+     "title": "Brookhaven approves 18-month data center moratorium after marathon hearing",
+     "outlet": "Fire Island News",
+     "date": "2026-07-24",
+     "url": "https://www.fireislandnews.com/suffolk-county/brookhaven-approves-18-month-data-center-moratorium-after-marathon-hearing/"
+    },
+    {
+     "title": "Brookhaven votes on 18-month AI data center moratorium",
+     "outlet": "News 12 Long Island",
+     "date": "2026-07-17",
+     "url": "https://longisland.news12.com/brookhaven-votes-on-18-month-ai-data-center-moratorium"
+    },
+    {
+     "title": "Proposed AI data center in Yaphank meets opposition from residents and town leaders",
+     "outlet": "News 12 Long Island",
+     "date": "2026-06-25",
+     "url": "https://longisland.news12.com/2026/06/26/proposed-ai-data-center-in-yaphank-meets-opposition-from-residents-and-town-leaders/4dG9mouCvXwvgvC6Mjsvkr"
+    },
+    {
+     "title": "Town supervisor says no data centers are coming to Brookhaven",
+     "outlet": "News 12 Long Island",
+     "date": "2026-05-28",
+     "url": "https://longisland.news12.com/2026/05/28/town-supervisor-says-no-data-centers-are-coming-to-brookhaven/7sClcSCaQm6YIIO7kVqeT1"
+    },
+    {
+     "title": "The debate about data centers as state leaders place moratorium",
+     "outlet": "PoliticsNY / Long Island Press",
+     "date": "2026-07-15",
+     "url": "https://politicsny.com/2026/07/15/the-debate-about-data-centers-as-state-leaders-place-moratorium/"
+    },
+    {
+     "title": "Brookhaven Eyes Pause On AI Data Centers",
+     "outlet": "South Shore Press",
+     "date": "2026-06",
+     "url": "https://southshorepress.com/stories/682454772-brookhaven-eyes-pause-on-ai-data-centers"
+    },
+    {
+     "title": "Brookhaven IDA closes on benefits package for $162 million Yaphank warehouse development",
+     "outlet": "New York Real Estate Journal",
+     "date": "2023-05-16",
+     "url": "https://nyrej.com/brookhaven-ida-closes-on-benefits-package-for-162-million-yaphank-warehouse-development"
+    }
+   ]
+  },
+  {
+   "id": "ny-alabama-stream-stamp",
+   "state": "NY",
+   "municipality": "Alabama",
+   "county": "Genesee",
+   "project_name": "Stream Data Centers hyperscale campus at STAMP (Science, Technology and Advanced Manufacturing Park)",
+   "site": "STAMP, off Route 63, Town of Alabama; three buildings totaling 2.2 million sq ft on about 90 acres; adjacent to Tonawanda Seneca Nation territory and Iroquois National Wildlife Refuge",
+   "developer": "Stream Data Centers (Stream US Data Centers LLC)",
+   "entities": [
+    "Stream US Data Centers LLC (Dallas; affiliate of Apollo Global Management)",
+    "Genesee County Economic Development Center (GCEDC) (site owner/IDA)",
+    "Unnamed Fortune 50 tenant under NDA",
+    "New York Power Authority and National Grid (power to STAMP substation)"
+   ],
+   "size_mw": "500 MW (about 83% of power available at STAMP); IDA building a 600 MW substation",
+   "investment_usd": "19,400,000,000 to 19,460,000,000 (reported as $19.4B, $19.46B, $19.5B, $19B)",
+   "type": "hyperscale AI data center",
+   "status": "under_review",
+   "status_detail": "SEQR application filed December 2025; GCEDC held incentive hearings (Apr 16, 2026) on roughly $1.43-1.5 billion in sales and mortgage tax exemptions; Alabama Planning Board site plan review and state environmental review pending; GCEDC said 'business as usual' after legislature's bill passed; Sierra Club and Tonawanda Seneca Nation sued in NYS Supreme Court on 2026-07-14 to void the Town of Alabama / GCEDC zoning agreement. Governor and WSKG describe the project as likely affected by EO 62.",
+   "first_public": "2025-12",
+   "latest_event_date": "2026-07-14",
+   "latest_event": "Sierra Club and Tonawanda Seneca Nation filed suit in New York State Supreme Court challenging the Town of Alabama / GCEDC zoning agreement governing STAMP; the same day Gov. Hochul named the Stream project when announcing EO 62.",
+   "officials": [
+    "Mark Masse, President and CEO, GCEDC",
+    "Oisin O Murchu, Chief Development Officer, Stream Data Centers",
+    "Bradley Wells, Site Selection and Development Manager, Stream Data Centers",
+    "Michael Lahoud, CEO, Stream Data Centers",
+    "Grandell Logan, spokesperson, Tonawanda Seneca Nation",
+    "Kathy Hochul, Governor of New York"
+   ],
+   "notes": "This replaces an earlier Stream proposal ('Project Double Reed'): $6.32B, 900,000 sq ft on 59.2 acres, about 250 MW, 122 jobs, $471.56M in tax exemptions, recommended by GCEDC staff March 2025 and approved by the GCEDC board March 2025, then canceled after the Tonawanda Seneca Nation sued (Investigative Post, Orleans Hub, DCD). Incentive figure reported as $1.4B (Real Deal), ~$1.5B (Spectrum), $1.46B (RBJ), $1.43B (Orleans Hub). Jobs: 120 (Investigative Post) vs about 125 (Spectrum). Investment: $19.4B (Real Deal), $19.46B (Spectrum), ~$19.5B (RBJ), $19B (Orleans Hub).",
+   "sources": [
+    {
+     "title": "Proposed $19.4B NY data center faces hurdles",
+     "outlet": "The Real Deal",
+     "date": "2026-03-19",
+     "url": "https://therealdeal.com/new-york/tristate/2026/03/19/proposed-19-4b-ny-data-center-faces-hurdles"
+    },
+    {
+     "title": "Massive Western N.Y. data center plan sparks heated debate",
+     "outlet": "Spectrum News",
+     "date": "2026-04-17",
+     "url": "https://www.spectrumlocalnews.com/nys/rochester/news/2026/04/17/massive-western-n-y--data-center-plan-sparks-heated-debate"
+    },
+    {
+     "title": "What New York's data center moratorium could mean for Genesee County project",
+     "outlet": "Rochester Business Journal",
+     "date": "2026-06-15",
+     "url": "https://rbj.net/2026/06/15/new-york-moratorium-genesee-county-data-center/"
+    },
+    {
+     "title": "Sierra Club and Tonawanda Seneca Nation File Lawsuit",
+     "outlet": "Sierra Club Niagara Group",
+     "date": "2026-07-14",
+     "url": "https://www.sierraclub.org/atlantic/niagara/blog/2026/07/sierra-club-and-tonawanda-seneca-nation-file-lawsuit"
+    },
+    {
+     "title": "STAMP data center could jack up power bills",
+     "outlet": "Investigative Post",
+     "date": "2025-12-17",
+     "url": "https://www.investigativepost.org/2025/12/17/stamp-data-center-could-jack-up-power-bills"
+    },
+    {
+     "title": "GCEDC staff recommends Project Double Reed data center project at STAMP",
+     "outlet": "Orleans Hub",
+     "date": "2025-03-03",
+     "url": "https://orleanshub.com/?p=220466"
+    },
+    {
+     "title": "Stream proposes large data center in Genesee County, New York",
+     "outlet": "Data Center Dynamics",
+     "date": "2025-03",
+     "url": "https://datacenterdynamics.com/en/news/stream-proposes-large-data-center-in-genesee-county-new-york"
+    },
+    {
+     "title": "Hochul draws cheers, jeers over statewide data center moratorium",
+     "outlet": "WSKG",
+     "date": "2026-07-14",
+     "url": "https://www.wskg.org/2026-07-14/hochul-draws-cheers-jeers-over-statewide-data-center-moratorium"
+    },
+    {
+     "title": "NY puts one-year moratorium on large-scale data centers",
+     "outlet": "Orleans Hub",
+     "date": "2026-07-14",
+     "url": "https://orleanshub.com/?p=247661"
+    },
+    {
+     "title": "Rush Transcript: In Finger Lakes Region, Governor Hochul Highlights First Statewide Moratorium on New Hyperscale Data Centers",
+     "outlet": "governor.ny.gov",
+     "date": "2026-07-29",
+     "url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-finger-lakes-region-governor-hochul-highlights-first"
+    }
+   ]
+  },
+  {
+   "id": "ny-portland-sugar-hill-four-winds",
+   "state": "NY",
+   "municipality": "Portland",
+   "county": "Chautauqua",
+   "project_name": "Proposed hyperscale data center at former Sugar Hill Golf Course",
+   "site": "7060 Route 5, Portland, former Sugar Hill Golf Course on the Lake Erie shoreline",
+   "developer": "Four Winds of Lake Erie LLC (property owner)",
+   "entities": [
+    "Four Winds of Lake Erie LLC (property owner; no separate developer named)"
+   ],
+   "size_mw": null,
+   "investment_usd": "11,000,000,000 (figure cited by board member Tammy Thompson; unconfirmed by the town)",
+   "type": "hyperscale data center (described by town)",
+   "status": "proposed",
+   "status_detail": "Town Board passed a 'general approval' resolution 2026-03-11 contingent on full review; no application, site plan or formal notice has been filed; town attorney says data centers are not a permitted use under the town code, so a code amendment would be required. A July 2026 request to rescind the resolution drew no motion.",
+   "first_public": "2026-03-11",
+   "latest_event_date": "2026-07-09",
+   "latest_event": "At the July Town Board meeting Supervisor Lewis invited a motion to rescind the March resolution; no board member made one.",
+   "officials": [
+    "Richard (Rich) Lewis, Portland Town Supervisor",
+    "Tammy Thompson, Portland Town Board member",
+    "Joel Seachrist, Portland Town Attorney",
+    "Legislator Penhollow, Chautauqua County Legislature"
+   ],
+   "notes": "The $11 billion figure was spoken by one board member and the town has not confirmed it. Residents formed the Grape Belt Community Group in opposition. County planning committee minutes (2026-05-20) note data centers are not a permitted use in Portland.",
+   "sources": [
+    {
+     "title": "Portland Town Board addresses confusion and concern over proposed data center",
+     "outlet": "WKBW",
+     "date": "2026-05-14",
+     "url": "https://www.wkbw.com/chautauqua-county/portland-town-board-addresses-confusion-and-concern-over-proposed-data-center"
+    },
+    {
+     "title": "Request to rescind Portland resolution ignored",
+     "outlet": "The Post-Journal",
+     "date": "2026-07-10",
+     "url": "https://www.post-journal.com/news/community/2026/07/request-to-rescind-portland-resolution-ignored/"
+    },
+    {
+     "title": "'An important first step': Portland residents express relief after Hochul pauses hyperscale data centers",
+     "outlet": "WKBW",
+     "date": "2026-07-14",
+     "url": "https://www.wkbw.com/chautauqua-county/an-important-first-step-portland-residents-express-relief-after-hochul-pauses-hyperscale-data-centers"
+    },
+    {
+     "title": "Planning & Economic Development Committee minutes, May 20, 2026",
+     "outlet": "Chautauqua County Legislature",
+     "date": "2026-05-20",
+     "url": "https://chautauquacountyny.gov/sites/default/files/document-files/2026-08/MPED052026%20-%20Minutes.pdf"
+    }
+   ]
+  },
+  {
+   "id": "me-jay-androscoggin-mill-sentinel",
+   "state": "ME",
+   "municipality": "Jay",
+   "county": "Franklin",
+   "project_name": "Sentinel Data Centers at former Androscoggin Mill (JGT2 Redevelopment)",
+   "site": "Former Androscoggin Mill (International Paper 1965; later Pixelle Specialty Solutions; closed 2023); planned 1 million sq ft data center across two floors",
+   "developer": "JGT2 Redevelopment LLC (site owner); Sentinel Data Centers LLC (New York City) as data center operator",
+   "entities": [
+    "JGT2 Redevelopment LLC (site owner; principal Tony McDonald, Boulos Co.)",
+    "Sentinel Data Centers LLC (New York City)",
+    "New Mill Capital Holdings, Infinity Asset Solutions, Camjay LLC (partners named by BDN/Maine Monitor)",
+    "Pixelle Specialty Solutions (former mill operator)"
+   ],
+   "size_mw": "Not stated as data center load; developer described up to 150 MW on-site solar with no more than 25 MW drawn from CMP (CMP supply in Jay 82 MW)",
+   "investment_usd": 550000000,
+   "type": "AI/colocation data center in redeveloped paper mill",
+   "status": "proposed",
+   "status_detail": "Pre-application paperwork filed with the Maine Department of Environmental Protection shows plans to convert the former Androscoggin Mill into a data center are back on track; JGT2 Redevelopment intends to apply for state environmental permits and to enter an agreement with Sentinel Data Centers to reuse the mill space. Plans include computing equipment in existing mill buildings, a new septic system, HVAC in the rail yard and two 3.25-megawatt diesel emergency generators. Investment, facility size and timeline were not reported.",
+   "first_public": "2026-03-16",
+   "latest_event_date": "2026-11-09",
+   "latest_event": "Maine Public reported that pre-application paperwork filed with Maine DEP shows the Jay mill data center plan is moving forward again; the developer plans to apply for state environmental permits and intends to enter an agreement with Sentinel.",
+   "officials": [
+    "Tony McDonald, principal, JGT2 Redevelopment LLC / Boulos Co.",
+    "Shiloh LaFreniere, Jay Town Manager",
+    "Gary McGrane, Jay Selectman (abstained on support letter)",
+    "Lee Ann Dalessandro and Tom Goding, Jay Selectboard members (moved/seconded support letter)",
+    "Gov. Janet Mills",
+    "Ben Goodman, spokesperson for Gov. Mills",
+    "Rep. Melanie Sachs (D-Freeport), LD 307 sponsor",
+    "Tom Saviello, Jeff Gilbert, Tom Skolfield, Franklin County commissioners",
+    "Tony Buxton, Preti Flaherty, energy lobbyist for the project"
+   ],
+   "notes": "Jay Selectboard voted 4-0-1 on 2026-03-23 to have the town manager sign a letter of support urging a Jay exemption from LD 307 (official minutes). Developer claims: 800-1,000 construction jobs, 125-150 operations jobs; ~300,000 gal/day river water; groundbreaking had been planned for July 2026, building delivery to Sentinel by end of 2026, opening early 2028. Jobs figure reported as 'more than 100' (Maine Public) and '125-150' (Maine Monitor).",
+   "sources": [
+    {
+     "title": "Proposed Maine data center ban would kill plans for an old paper mill",
+     "outlet": "The Maine Monitor / Bangor Daily News",
+     "date": "2026-03-16",
+     "url": "https://themainemonitor.org/proposed-data-center-ban-kill-jay-mill-plans/"
+    },
+    {
+     "title": "Jay Select Board approves town meeting warrant, backs data center plan",
+     "outlet": "The Maine Monitor",
+     "date": "2026-03-25",
+     "url": "https://themainemonitor.org/jay-backs-data-center-plan/"
+    },
+    {
+     "title": "Jay Selectboard Minutes, March 23, 2026",
+     "outlet": "Town of Jay",
+     "date": "2026-03-23",
+     "url": "https://www.jay-maine.org/wp-content/uploads/2026/04/Minutes-3-23-2026.pdf"
+    },
+    {
+     "title": "Jay data center can proceed after clearing legislative hurdle",
+     "outlet": "The Maine Monitor",
+     "date": "2026-04-29",
+     "url": "https://themainemonitor.org/jay-data-center-can-proceed/"
+    },
+    {
+     "title": "Developer halts plans for data center at former Jay paper mill",
+     "outlet": "Maine Public (via NHPR)",
+     "date": "2026-06-12",
+     "url": "https://www.nhpr.org/2026-06-12/developer-halts-plans-for-data-center-at-former-jay-paper-mill"
+    },
+    {
+     "title": "Jay data center developer sought to give Janet Mills 'cover' for key veto, emails show",
+     "outlet": "Bangor Daily News",
+     "date": "2026-07-06",
+     "url": "https://www.bangordailynews.com/2026/07/06/politics/jay-data-center-developer-cover-janet-mills-veto-emails-show-joam40zk0w/"
+    },
+    {
+     "title": "Former Jay paper mill again eyed for data center",
+     "outlet": "Maine Public (via NHPR)",
+     "date": "2026-11-09",
+     "url": "https://www.nhpr.org/2026-11-09/former-jay-paper-mill-again-eyed-for-data-center"
+    }
+   ]
+  },
+  {
+   "id": "ny-east-fishkill-ipark84",
+   "state": "NY",
+   "municipality": "East Fishkill",
+   "county": "Dutchess",
+   "project_name": "iPark 84 data center (NYISO filing)",
+   "site": "iPark 84 (former IBM East Fishkill campus), Lime Kiln Road; site holds an existing Redevelopment Special Permit",
+   "developer": null,
+   "entities": [
+    "iPark 84 (site; developer of the data center filing not named in sources)"
+   ],
+   "size_mw": "150 MW (figure cited by speakers at the 2026-06-25 town board hearing as an iPark NYISO queue project; Supervisor said he had not seen it)",
+   "investment_usd": null,
+   "type": "data center (NYISO interconnection filing)",
+   "status": "unknown",
+   "status_detail": "Named by Food & Water Watch as a second East Fishkill data center filed with NYISO; discussed at the town's 2026-06-25 moratorium hearing; no town application reported; covered by the town's 3-year moratorium on data centers over 20 MW",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-06-25",
+   "latest_event": "Speakers at the East Fishkill town board hearing referenced a 150 MW iPark queue project before the board adopted its 3-year moratorium",
+   "officials": [
+    "Nicholas D'Alessandro, East Fishkill Town Supervisor"
+   ],
+   "notes": "Thinly sourced: the only sources are an advocacy press release and town minutes recording public comments. Developer and MW not confirmed by any news outlet fetched. Search budget was exhausted before this could be run down further.",
+   "sources": [
+    {
+     "title": "Hudson Valley Residents Rally Against Massive Data Center Proposal in East Fishkill",
+     "outlet": "Food & Water Watch (press release)",
+     "date": "2026-05-22",
+     "url": "https://www.foodandwaterwatch.org/2026/05/22/hudson-valley-residents-rally-against-massive-data-center-proposal-in-east-fishkill/"
+    },
+    {
+     "title": "Town Board June 25, 2026 Minutes",
+     "outlet": "Town of East Fishkill",
+     "date": "2026-06-25",
+     "url": "https://eastfishkillny.gov/wp-content/uploads/2026/08/TB-June-25-2026-Minutes.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ma-holyoke-chestnut-river",
+   "state": "MA",
+   "municipality": "Holyoke",
+   "county": "Hampden",
+   "project_name": "Chestnut River Power and Infrastructure 'micro facility' data center",
+   "site": "Former Hampden Papers complex, 100 Water Street, along the Holyoke canal system",
+   "developer": "Chestnut River Power and Infrastructure (Boston)",
+   "entities": [
+    "Chestnut River Power and Infrastructure (Boston-based developer; co-managing director Benjamin Marshall)",
+    "Green Thumb Industries (site owner, per The Shoestring)"
+   ],
+   "size_mw": "20 MW (WAMC); 21 MW (The Reminder)",
+   "investment_usd": "200000000",
+   "type": "20 MW closed-loop-cooled data center in former paper mill",
+   "status": "rejected",
+   "status_detail": "Project was in planning only. Holyoke City Council passed a citywide zoning prohibition on new data centers 9-4 on 2026-06-16; Mayor Garcia signed 2026-06-18. Developer said it was reviewing the decision.",
+   "first_public": "2026-05",
+   "latest_event_date": "2026-06-18",
+   "latest_event": "Mayor Joshua Garcia signed the zoning ordinance barring new data centers citywide, two days after the 9-4 council vote",
+   "officials": [
+    "Joshua Garcia, Mayor of Holyoke",
+    "Tessa Murphy-Romboletti, City Council President, Holyoke (voted against the ban)",
+    "Anne Thalheimer, Ward 3 City Councilor, Holyoke (ban sponsor)",
+    "Meg Magrath-Smith, Ward 7 Councilor, Council Vice President and Ordinance Committee chair, Holyoke",
+    "Linda Vacon, Ward 5 City Councilor, Holyoke (opposed)",
+    "Juan Anderson-Burgos, City Councilor, Holyoke",
+    "Israel Rivera, At-Large City Councilor, Holyoke",
+    "Richard Purcell, City Councilor, Holyoke",
+    "Mimi Panitch, City Councilor, Holyoke",
+    "John Velis, State Senator (D-Westfield), represents Holyoke",
+    "Benjamin Marshall, Co-Managing Director, Chestnut River Power and Infrastructure"
+   ],
+   "notes": "Marshall's statement to WAMC after the vote: 'We're still taking in the Council's decision and want to review it carefully before we say more.' Mayor Garcia said the facility would be comparable in power use to the MGHPCC but for-profit; projected property taxes over $2M/yr vs MGHPCC PILOT of $90,000/yr. The ban exempts the Massachusetts Green High Performance Computing Center (permitted up to 12 MW). Ordinance timeline: order filed 2026-01-20, hearings 2026-02-04 and 2026-04-14, sent back to Ordinance Committee 2026-06-02, committee advanced 4-1, council passed 2026-06-16.",
+   "sources": [
+    {
+     "title": "Holyoke City Council approves data center ban",
+     "outlet": "WAMC",
+     "date": "2026-06-17",
+     "url": "https://www.wamc.org/news/2026-06-17/holyoke-city-council-approves-data-center-ban"
+    },
+    {
+     "title": "Holyoke councilors mull data center ban as developer seeks former complex",
+     "outlet": "WAMC",
+     "date": "2026-06-16",
+     "url": "https://www.wamc.org/news/2026-06-16/holyoke-councilors-mull-data-center-ban-as-developer-seeks-former-complex"
+    },
+    {
+     "title": "Proposed Holyoke Data Center causes heated debate",
+     "outlet": "The Reminder",
+     "date": "2026-06-09",
+     "url": "https://thereminder.com/local-news/hampden-county/holyoke/proposed-holyoke-data-center-causes-heated-debate/"
+    },
+    {
+     "title": "\"Ban! Ban! Ban!\": Data-center discontent reaches western Massachusetts",
+     "outlet": "The Shoestring",
+     "date": "2026-07-02",
+     "url": "https://theshoestring.org/2026/07/02/ban-ban-ban-data-center-discontent-reaches-western-massachusetts/"
+    }
+   ]
+  },
+  {
+   "id": "ny-north-tonawanda-digipowerx-erie-ave",
+   "state": "NY",
+   "municipality": "North Tonawanda",
+   "county": "Niagara",
+   "project_name": "Digi Power X (Digihost) crypto-to-AI conversion at Fortistar North Tonawanda plant",
+   "site": "Erie Avenue crypto mining operation at the Fortistar North Tonawanda 55 MW gas cogeneration plant (1070 Erie Ave.); proposed two-story, roughly 80,000 sq ft enclosed building inside existing fence line",
+   "developer": "Digi Power X Inc. (formerly Digihost Technology Inc.)",
+   "entities": [
+    "Digi Power X Inc. (Nasdaq: DGXX), formerly Digihost",
+    "World Generation X (subsidiary; applicant before Planning Commission)",
+    "Fortistar North Tonawanda cogeneration plant (55 MW, per state utility records)"
+   ],
+   "size_mw": "not stated for conversion; host plant is 55 MW",
+   "investment_usd": null,
+   "type": "conversion of bitcoin mine to AI data center",
+   "status": "on_hold",
+   "status_detail": "City Planning Committee named the applicant lead agency and tabled plans on 2026-06-08 pending Niagara County Planning referral; Common Council then voted unanimously in June 2026 to extend the city's data center moratorium one year, halting the proposal for now.",
+   "first_public": "2026-06",
+   "latest_event_date": "2026-06-16",
+   "latest_event": "North Tonawanda Common Council voted unanimously to extend the city's data center moratorium for one year.",
+   "officials": [
+    "Austin Tylec, Mayor of North Tonawanda",
+    "Dan Rotunno, plant manager / company representative, World Generation X"
+   ],
+   "notes": "Exact council vote date not given in sources (theenergymag says 'Tuesday,' published 2026-06-18; a Tuesday in that week was June 16). The city's prior two-year moratorium on new crypto mining was set to expire July 2026.",
+   "sources": [
+    {
+     "title": "Digihost presents plans to transition to AI data center in North Tonawanda",
+     "outlet": "WBEN",
+     "date": "2026-06-09",
+     "url": "https://www.audacy.com/wben/news/local/digihost-presents-plans-to-transition-to-ai-data-center-in-north-tonawanda"
+    },
+    {
+     "title": "North Tonawanda Extends Data Center Pause as AI Conversion Plan Faces Pushback",
+     "outlet": "The Energy Mag",
+     "date": "2026-06-18",
+     "url": "https://theenergymag.com/news/2026-06-17/north-tonawanda-ai-data-center-moratorium"
+    }
+   ]
+  },
+  {
+   "id": "ny-niagara-falls-nfr-digital-campus",
+   "state": "NY",
+   "municipality": "Niagara Falls",
+   "county": "Niagara",
+   "project_name": "Niagara Digital Campus data center (Niagara Falls Redevelopment / Urbacon)",
+   "site": "About 53 acres downtown near 10th and Falls Streets, adjacent to Seneca Niagara Casino; NFR-owned land",
+   "developer": "Niagara Falls Redevelopment (NFR)",
+   "entities": [
+    "Niagara Falls Redevelopment (NFR), landowner",
+    "Urbacon Data Centre Solutions (Toronto), development partner",
+    "City of Niagara Falls (eminent domain litigation over Falls Street parcel for Centennial Park)"
+   ],
+   "size_mw": null,
+   "investment_usd": "1,480,000,000",
+   "type": "data center campus",
+   "status": "under_review",
+   "status_detail": "NFR filed a PUD petition and High Energy Use Law text amendment with the City Planning Board on 2025-05-14; on 2026-06-03 the City Council approved a settlement in the eminent domain litigation under which the city receives 10 acres for Centennial Park and NFR can pursue the campus; Mayor Restaino said the vote was not approval of the data center itself.",
+   "first_public": "2025-05",
+   "latest_event_date": "2026-06-03",
+   "latest_event": "Niagara Falls City Council approved a litigation settlement agreement with NFR over the Falls Street parcel; the mayor said the process for the data center is not over.",
+   "officials": [
+    "Robert (Rob) Restaino, Mayor of Niagara Falls",
+    "Councilmember Zajac, Niagara Falls City Council"
+   ],
+   "notes": "Project cost reported as $1.5B (Spectrum) and $1.48B (NFR release via Niagara Express). Lockport Union-Sun & Journal (Aug 2026) also listed proposed Niagara Falls data centers by Whattum Management (Portage Road) and three Globe Digital Holdings sites (Packard Road, Highland Avenue); no details found.",
+   "sources": [
+    {
+     "title": "Contentious Niagara Falls City Council meeting leads to approval of new data center",
+     "outlet": "Spectrum News",
+     "date": "2026-06-04",
+     "url": "https://spectrumlocalnews.com/nys/buffalo/news/2026/06/04/contentious-niagara-falls-city-council-meeting-leads-to-approval-of-new-data-center"
+    },
+    {
+     "title": "Niagara Falls Redevelopment presses on data center",
+     "outlet": "Niagara Express",
+     "date": "2025-05-21",
+     "url": "https://niagaraexpress.town.news/g/niagara-falls-ny/n/301889/niagara-falls-redevelopment-presses-data-center"
+    },
+    {
+     "title": "New York State Senator Hits Road for Data Center Tour",
+     "outlet": "Lockport Union-Sun & Journal via GovTech",
+     "date": "2026-08-21",
+     "url": "https://www.govtech.com/artificial-intelligence/new-york-state-senator-hits-road-for-data-center-tour"
+    }
+   ]
+  },
+  {
+   "id": "ny-somerset-terawulf-lake-mariner",
+   "state": "NY",
+   "municipality": "Somerset (Barker)",
+   "county": "Niagara",
+   "project_name": "TeraWulf Lake Mariner AI/HPC campus (former Somerset coal plant)",
+   "site": "Former Somerset Generation Plant site, Barker/Somerset, on Lake Ontario; TeraWulf owns about 400 acres",
+   "developer": "TeraWulf Inc.",
+   "entities": [
+    "TeraWulf Inc.",
+    "Fluidstack (tenant; leases including CB-5 160 MW)",
+    "Google (about $3.2B in lease backstop and project financing; warrants raising stake to ~14%)",
+    "Core42 (anchor tenant per Data Center Frontier)",
+    "Schneider Electric / Motivair (more than $290M infrastructure)"
+   ],
+   "size_mw": "about 360 MW contracted critical IT load as of Aug 2025 (200+ MW earlier Fluidstack deals plus 160 MW CB-5); campus expected to support up to 750 MW",
+   "investment_usd": null,
+   "type": "bitcoin mining campus converting/expanding to AI/HPC colocation",
+   "status": "under_construction",
+   "status_detail": "Phased AI/HPC buildout under way; CB-5 (160 MW, Fluidstack) expected operational second half of 2026; Data Center Frontier (May 2026) describes operational data halls and phased infrastructure delivery complete for described equipment; Rochester Beacon reports a fire at the Niagara County facilities in early June 2026.",
+   "first_public": "2024-10",
+   "latest_event_date": "2026-05-26",
+   "latest_event": "Data Center Frontier profiled the campus as rapidly transforming, with Schneider Electric and Motivair having delivered more than $290M of infrastructure within a twelve-month window.",
+   "officials": [
+    "Drew Riley, planning consultant, Town of Somerset",
+    "John Marabella, Project Manager, TeraWulf (Somerset)"
+   ],
+   "notes": "Niagara Gazette (Oct 2024) reported the first AI buildings needed 20 MW from a NYSEG substation, with an existing 250 MW allocation that could rise to 500 MW pending state approval; later company announcements give 360 MW contracted and up to 750 MW campus capacity. Contracted revenue of $3.7B over initial term for 10-year leases announced Aug 14, 2025. No local permit fight found in 2025-26 sources; included as a crypto-to-AI conversion.",
+   "sources": [
+    {
+     "title": "TeraWulf, Fluidstack Expand AI Campus to 360 MW with Google's $3.2B Backing",
+     "outlet": "The Energy Mag",
+     "date": "2025-08-18",
+     "url": "https://www.theenergymag.com/news/2025-08-18/terawulf-fluidstack-ai-expand"
+    },
+    {
+     "title": "TeraWulf's Lake Mariner Campus: How a Retired Coal Plant Became an AI Factory Prototype",
+     "outlet": "Data Center Frontier",
+     "date": "2026-05-26",
+     "url": "https://www.datacenterfrontier.com/site-selection/article/55379784/terawulfs-lake-mariner-campus-how-a-retired-coal-plant-became-an-ai-factory-prototype"
+    },
+    {
+     "title": "Somerset AI data center proposal (Niagara Gazette via Yahoo)",
+     "outlet": "Niagara Gazette (via Yahoo Tech)",
+     "date": "2024-10-24",
+     "url": "https://tech.yahoo.com/ai/articles/somerset-ai-data-center-proposal-214700588.html"
+    },
+    {
+     "title": "Data center opponents see executive order as partial win",
+     "outlet": "Rochester Beacon",
+     "date": "2026-07-22",
+     "url": "https://rochesterbeacon.com/2026/07/22/data-center-opponents-see-executive-order-as-partial-win/"
+    }
+   ]
+  },
+  {
+   "id": "ny-orangeburg-jpmorgan-second-building",
+   "state": "NY",
+   "municipality": "Orangetown (Orangeburg)",
+   "county": "Rockland",
+   "project_name": "JPMorgan Chase second data center building, Orangeburg campus",
+   "site": "140 Old Orangeburg Road, Orangeburg; former Rockland Psychiatric Center property; existing JPMorgan data center campus",
+   "developer": "JPMorgan Chase",
+   "entities": [
+    "JPMorgan Chase (owner/operator)",
+    "Rockland County Industrial Development Agency (incentive approval)",
+    "Orange and Rockland Utilities (grid review)"
+   ],
+   "size_mw": null,
+   "investment_usd": null,
+   "type": "enterprise data center expansion",
+   "status": "under_review",
+   "status_detail": "Rockland County IDA approved roughly $77 million in projected sales tax exemptions (reported 2026-04-23); Orange and Rockland Utilities reviewing grid impact; Orangetown's review status not reported",
+   "first_public": "2026-04",
+   "latest_event_date": "2026-04-23",
+   "latest_event": "Rockland County IDA's ~$77 million sales-tax exemption package drew criticism from State Sen. James Skoufis, who called it the largest per-job subsidy in state history; IDA projected 1,400+ construction jobs over a decade",
+   "officials": [
+    "James Skoufis, NYS Senator",
+    "Steven Porath, CEO, Rockland County IDA"
+   ],
+   "notes": "No MW or square footage reported. Critics cited one permanent job; JPMorgan cited ~150 local construction jobs; IDA CEO said existing data centers on site paid $11 million+ in property taxes over five years.",
+   "sources": [
+    {
+     "title": "JPMorgan data center tax breaks spark debate in Rockland County",
+     "outlet": "News 12 Westchester",
+     "date": "2026-04-23",
+     "url": "https://westchester.news12.com/2026/04/23/jpmorgan-data-center-tax-breaks-spark-debate-in-rockland-county/68aZ2sODz1X55T4gWtjCQf"
+    }
+   ]
+  },
+  {
+   "id": "me-limestone-loring-liquidcool",
+   "state": "ME",
+   "municipality": "Limestone",
+   "county": "Aroostook",
+   "project_name": "Loring LiquidCool Data Center (Green 4 Maine campus, former Loring Air Force Base)",
+   "site": "Building No. 7230 (115,000 sq ft former warehouse) on the 450-acre Green 4 Maine-owned portion of former Loring AFB",
+   "developer": "Loring LiquidCool Data Center, LLC (LiquidCool Solutions, Minnesota)",
+   "entities": [
+    "Loring LiquidCool Data Center, LLC",
+    "LiquidCool Solutions (Minnesota; technology provider)",
+    "Green 4 Maine (site owner/landlord)",
+    "Versant Power (utility; 24 MW will-serve agreement)"
+   ],
+   "size_mw": "Start 5-6 MW (BDN Oct 2025) or 2 MW already in building (Maine Monitor Feb 2026); Versant will-serve for 24 MW additional; company says could expand to 50 MW",
+   "investment_usd": null,
+   "type": "AI colocation data center with immersion cooling in existing building",
+   "status": "proposed",
+   "status_detail": "Long-term lease signed Oct 2025; as of March 2026 financing not finalized, operation expected roughly six months after funding",
+   "first_public": "2025-10-14",
+   "latest_event_date": "2026-03-10",
+   "latest_event": "LiquidCool vice chair Herb Zien said the company could 'live with' LD 307's 20 MW cap and hoped to close financing within about a month and operate ~six months later",
+   "officials": [
+    "Herb Zien, Vice Chair, LiquidCool Solutions",
+    "Scott Hinkel, co-founder, Green 4 Maine"
+   ],
+   "notes": "Initial MW figures differ: BDN (Oct 2025) says start at 5-6 MW with 2 MW preloaded; Maine Monitor (Feb 2026) says open at 2 MW with Versant will-serve for 24 more MW. No source found confirming operation as of Nov 2026; status left at proposed.",
+   "sources": [
+    {
+     "title": "Maine's 1st AI data center planned for Aroostook County",
+     "outlet": "Bangor Daily News",
+     "date": "2025-10-14",
+     "url": "https://www.bangordailynews.com/2025/10/14/aroostook/aroostook-business/ai-data-center-loring-air-force-base/"
+    },
+    {
+     "title": "As data centers look to rural New England, Maine considers a moratorium",
+     "outlet": "The Maine Monitor / Daily Yonder",
+     "date": "2026-02-23",
+     "url": "https://themainemonitor.org/maine-considers-data-centers-moratorium/"
+    },
+    {
+     "title": "Maine's proposed data center ban could restrict facility planned at Loring",
+     "outlet": "The County (Bangor Daily News)",
+     "date": "2026-03-10",
+     "url": "https://thecounty.me/?p=299747"
+    }
+   ]
+  },
+  {
+   "id": "ct-waterford-ne-edge-millstone",
+   "state": "CT",
+   "municipality": "Waterford",
+   "county": "New London",
+   "project_name": "NE Edge data center at Millstone Power Station",
+   "site": "About 55 acres on the North Parcel of Millstone Power Station, off Rope Ferry Road; two two-story data center buildings (~1.5 million sq ft total) plus an electric switchyard, interconnected directly to Millstone Units 2 and 3",
+   "developer": "NE Edge, LLC (Belmont, MA); host fee agreement later assigned to subsidiary NE Edge-Waterford, LLC",
+   "entities": [
+    "NE Edge, LLC (developer)",
+    "NE Edge-Waterford, LLC (assignee of host fee agreement)",
+    "Dominion Energy Nuclear Connecticut, Inc. (site owner; petitioner to Siting Council)"
+   ],
+   "size_mw": "approx. 300 MW maximum load (per CSC Petition 1586 decision)",
+   "investment_usd": null,
+   "type": "data center co-located with nuclear plant (direct interconnection)",
+   "status": "withdrawn",
+   "status_detail": "Host Fee Agreement between NE Edge-Waterford, LLC and the Town of Waterford ended due to a default and expired without renewal in 2026; First Selectman Rob Brule said he will not support any data centers in town in the future. Siting Council had declined (without prejudice) Dominion's petition for a declaratory ruling on 2024-01-04.",
+   "first_public": "2023-03",
+   "latest_event_date": "2026-03",
+   "latest_event": "Town host fee agreement with NE Edge-Waterford, LLC expired; The Day reported the plan 'likely over' and Brule said he would not support future data centers in town",
+   "officials": [
+    "Robert (Rob) Brule, First Selectman, Waterford",
+    "Melanie Bachman, Executive Director, Connecticut Siting Council",
+    "William McCoy, attorney for NE Edge",
+    "George McLaughlin, NE Edge",
+    "Michael O'Connor, Millstone site vice president, Dominion"
+   ],
+   "notes": "Host fee agreement: $231 million over 30 years in lieu of property taxes, signed March 2023 (CT Mirror 2024-01-19; FFCCT/The Day 2025-04-17). Waterford Board of Selectmen voted 2-1 in April 2025 to let NE Edge assign the agreement to a subsidiary; NE Edge then had until March 2026 to obtain building permits (FFCCT repost of The Day). The Day story on the agreement's expiration could only be read as headline/metadata (paywall); its exact publication date was not retrievable and is recorded here as 2026-03 based on the March 2026 permit deadline reported in April 2025. CSC Petition No. 1586 filed 2023-07-28; Council declined to issue declaratory ruling without prejudice 2024-01-04; no subsequent CSC filings in 2025-2026 listed on the docket page. Op-ed author Bryan Sayles (CCWEL) says agreement 'ended due to a default'; the default is not specified in any fetched source.",
+   "sources": [
+    {
+     "title": "Petition No. 1586 - Dominion Energy Nuclear Connecticut, Inc. (docket page)",
+     "outlet": "Connecticut Siting Council",
+     "date": "2024-01-04",
+     "url": "https://portal.ct.gov/csc/3_petitions/petition-nos-1501-1600/pe1586"
+    },
+    {
+     "title": "Petition No. 1586 Decision Letter and Staff Report",
+     "outlet": "Connecticut Siting Council",
+     "date": "2024-01-04",
+     "url": "https://portal.ct.gov/-/media/CSC/3_Petitions-medialibrary/Petitions_MediaLibrary/MediaPetitionNos1501-1600/PE1586/DecisionStaffReport/PE1586_DCLTR_a.pdf"
+    },
+    {
+     "title": "Proposed data center would get power from Millstone nuclear plant",
+     "outlet": "CT Mirror",
+     "date": "2024-01-19",
+     "url": "https://ctmirror.org/?p=1062441"
+    },
+    {
+     "title": "NE Edge transfers Waterford data center rights to new company (repost of The Day)",
+     "outlet": "Foundation for Fair Contracting of Connecticut (reposting The Day)",
+     "date": "2025-04-17",
+     "url": "https://ffcct.org/ne-edge-transfers-waterford-data-center-rights-to-new-company/"
+    },
+    {
+     "title": "Waterford data center plan likely over as host agreement expires",
+     "outlet": "The Day",
+     "date": "2026-03",
+     "url": "https://theday.com/news/869285/waterford-data-center-plan-likely-over-as-host-agreement-expires/"
+    },
+    {
+     "title": "Opinion: Tale of a defeated data center in CT",
+     "outlet": "CT Mirror (Viewpoints, Bryan Sayles/CCWEL)",
+     "date": "2026-04-15",
+     "url": "https://ctmirror.org/2026/04/15/tale-of-a-defeated-ct-data-center/"
+    },
+    {
+     "title": "Are AI data centers coming to CT towns? Backlash and anxieties rise",
+     "outlet": "CT Mirror",
+     "date": "2026-10-25",
+     "url": "https://ctmirror.org/?p=1184861"
+    }
+   ]
+  },
+  {
+   "id": "vt-st-albans-data-center",
+   "state": "VT",
+   "municipality": "St. Albans",
+   "county": "Franklin",
+   "project_name": "St. Albans data center inquiry",
+   "site": "Parcel in St. Albans (not specified)",
+   "developer": "Unnamed developer",
+   "entities": [
+    "Unnamed developer",
+    "Town of St. Albans (then-town manager Sean Adkins)"
+   ],
+   "size_mw": "Two options: 8-12 MW or 50 MW",
+   "investment_usd": null,
+   "type": "data center",
+   "status": "withdrawn",
+   "status_detail": "Described as Vermont's first known attempt to bring a large-scale data center; fell through because grid connection would have required a roughly $30 million substation.",
+   "first_public": "2026-02",
+   "latest_event_date": "2026-02-24",
+   "latest_event": "VTDigger reported the 2025 proposal had fallen through over an estimated $30 million substation cost; Adkins, now at the Rutland Development Authority, said he wants to bring similar projects to Rutland.",
+   "officials": [
+    "Sean Adkins, former St. Albans town manager; Executive Director, Rutland Development Authority",
+    "Kerrick Johnson, Commissioner, Vermont Department of Public Service",
+    "Candace Morgan, Director of Regulatory and Government Affairs, Green Mountain Power"
+   ],
+   "notes": "The 50 MW option was reported to carry about 1,000 temporary construction jobs and 20 permanent jobs. Vermont Public (2026-02-26) says developers withdrew after finding costly transmission investments were needed. Seven Days (2026-09-09) attributes to Commissioner Johnson that one developer inquired about a St. Albans parcel and lost interest. Project timing (2025) is as reported in Feb 2026 coverage; exact dates were not reported.",
+   "sources": [
+    {
+     "title": "Vermont plugs into the data center conversation",
+     "outlet": "VTDigger",
+     "date": "2026-02-24",
+     "url": "https://vtdigger.org/2026/02/24/vermont-plugs-into-the-data-center-conversation/"
+    },
+    {
+     "title": "Concern over big data centers is growing. Is Vermont likely to get one?",
+     "outlet": "Vermont Public",
+     "date": "2026-02-26",
+     "url": "https://www.vermontpublic.org/local-news/2026-02-26/concern-over-big-data-centers-is-growing-is-vermont-likely-to-get-one"
+    }
+   ]
+  },
+  {
+   "id": "me-lewiston-bates-mill-millcompute",
+   "state": "ME",
+   "municipality": "Lewiston",
+   "county": "Androscoggin",
+   "project_name": "MillCompute AI data center at Bates Mill No. 3",
+   "site": "Bates Mill No. 3, downtown Lewiston; 85,000 sq ft; former TD Bank call center space",
+   "developer": "MillCompute LLC (developer identified by BDN as Bill Johnson)",
+   "entities": [
+    "MillCompute LLC"
+   ],
+   "size_mw": "24 MW (Maine Monitor)",
+   "investment_usd": 300000000,
+   "type": "AI data center and tech office/innovation space in historic mill",
+   "status": "rejected",
+   "status_detail": "City Council unanimously rejected the 20-year TIF/credit enhancement agreement on 2025-12-16; project did not proceed",
+   "first_public": "2025-12-11",
+   "latest_event_date": "2025-12-16",
+   "latest_event": "Lewiston City Council voted unanimously to reject the TIF and credit enhancement agreement after a standing-room-only meeting",
+   "officials": [
+    "David Chittim, Lewiston City Council President / Ward 6 Councilor",
+    "Bryan Kaenrath, Lewiston City Administrator",
+    "Joshua Nagine, Lewiston City Councilor",
+    "Scott Harriman, Lewiston City Councilor",
+    "John Blais, Lewiston acting economic development director"
+   ],
+   "notes": "BDN/Maine Public reported 'unanimous' without a tally, so the numeric count is not confirmed here. TIF terms: 90% of property taxes returned years 1-10, 85% years 11-20. Timeline per BDN: developer approached city spring 2025; non-binding LOI signed 2025-06-05; details public roughly six days before vote. ~30 jobs estimated. BDN Oct 28 2026 reported Lewiston has since adopted a data center ordinance.",
+   "sources": [
+    {
+     "title": "Lewiston City Council shoots down data center proposal",
+     "outlet": "Bangor Daily News / Maine Public",
+     "date": "2025-12-17",
+     "url": "https://www.bangordailynews.com/2025/12/17/central-maine/central-maine-environment/lewiston-city-council-rejects-ai-data-center"
+    },
+    {
+     "title": "Maine treads lightly amid AI data center expansion",
+     "outlet": "The Maine Monitor",
+     "date": "2025-12-19",
+     "url": "https://themainemonitor.org/maine-treads-lightly-data-center-expansion/"
+    },
+    {
+     "title": "The secretive plan for a Maine data center collapsed in 6 days",
+     "outlet": "Bangor Daily News",
+     "date": "2026-04-06",
+     "url": "https://www.bangordailynews.com/2026/04/06/mainefocus/mainefocus-environment/secretive-plan-maine-data-center-joam40zk0w/"
+    }
+   ]
+  },
+  {
+   "id": "ny-buchanan-holtec-indian-point-hi-cloud",
+   "state": "NY",
+   "municipality": "Buchanan / Cortlandt",
+   "county": "Westchester",
+   "project_name": "Holtec HI-CLOUD data center campus at Indian Point",
+   "site": "Indian Point Energy Center (decommissioning), ~240 acres, Buchanan; Holtec says power delivery systems can support up to 2,000 MW",
+   "developer": "Holtec International (Holtec Decommissioning International)",
+   "entities": [
+    "Holtec International (site owner, decommissioning licensee)",
+    "NYISO (200 MW load feasibility request, Oct 2024)",
+    "Con Edison (transmission system the load would draw from)"
+   ],
+   "size_mw": "200 MW initial target (Holtec, 2025-07-31); 200 MW NYISO load request (Oct 2024)",
+   "investment_usd": null,
+   "type": "data center campus on decommissioned nuclear site; Holtec also floats SMR-300 deployment and a ~$10B reactor restart",
+   "status": "proposed",
+   "status_detail": "Concept stage; Holtec says it has no data center partner; any new nuclear generation requires agreement of state, county, town, village and school district under the decommissioning agreement; Cortlandt Supervisor Richard Becker opposes a restart",
+   "first_public": "2024-12-05",
+   "latest_event_date": "2025-10-01",
+   "latest_event": "At the Sept. 25, 2025 Indian Point Decommissioning Oversight Board meeting, officials and residents reacted to Holtec's restart/SMR/data center remarks; Westchester Legislator Emiljana Ulaj said the county was moving legislation to keep Holtec focused on decommissioning",
+   "officials": [
+    "Frank Spagnuolo, Indian Point Site Vice President, Holtec",
+    "Patrick O'Brien, spokesperson, Holtec",
+    "Kelly Trice, President, Holtec International",
+    "Richard Becker, Cortlandt Town Supervisor",
+    "Emiljana Ulaj, Westchester County Legislator",
+    "Pete Harckham, NYS Senator",
+    "Dana Levenberg, NYS Assemblymember",
+    "Kelly Turturro, DEC Regional Director"
+   ],
+   "notes": "Holtec first disclosed the 200 MW NYISO inquiry at the 2024-12-05 oversight board meeting (pre-2025, included because the proposal stayed active through 2025). Examiner News (via blog repost, Oct 2025) attributes a '200 MW, one-million-square-foot hyperscale data center' proposal to Gov. Hochul; no primary source for a Hochul proposal was found and the figure matches Holtec's own HI-CLOUD target, so that attribution is not relied on. Aggregators (Cleanview, interconnection.fyi '450 Broadway Buchanan') list the project but cite no documents. No 2026 developments located before search budget ran out.",
+   "sources": [
+    {
+     "title": "Holtec Highlights 40.16: HI-CLOUD data center campuses anchored at Indian Point",
+     "outlet": "Holtec International",
+     "date": "2025-07-31",
+     "url": "https://holtecinternational.com/hh-40-16/"
+    },
+    {
+     "title": "Holtec tells decommissioning board it wants to bring data center to Indian Point",
+     "outlet": "Peekskill Herald",
+     "date": "2024-12-11",
+     "url": "https://peekskillherald.com/21026/environment/holtec-tells-decommissioning-board-it-wants-to-bring-data-center-to-indian-point"
+    },
+    {
+     "title": "Legislators, Officials, Residents React to Talk of Nuclear Expansion at Indian Point",
+     "outlet": "Peekskill Herald",
+     "date": "2025-10-01",
+     "url": "https://peekskillherald.com/31270/environment/legislators-officials-residents-react-to-talk-of-nuclear-expansion-at-indian-point/"
+    },
+    {
+     "title": "Indian Point owner floats restart of shuttered New York reactors",
+     "outlet": "E&E News / POLITICO",
+     "date": "2025-09-10",
+     "url": "https://www.eenews.net/articles/indian-point-owner-floats-restart-of-shuttered-new-york-reactors"
+    },
+    {
+     "title": "Key officials oppose Indian Point revival pitch",
+     "outlet": "E&E News / POLITICO",
+     "date": "2025-09-17",
+     "url": "https://www.eenews.net/articles/key-officials-oppose-indian-point-revival-pitch/"
+    },
+    {
+     "title": "Holtec's Indian Point Proposal Draws Community Scrutiny (Examiner News, reposted)",
+     "outlet": "Everything Croton blog / The Examiner News",
+     "date": "2025-10-03",
+     "url": "https://everythingcroton.blogspot.com/2025/10/examiner-news-holtecs-indian-point.html"
+    }
+   ]
+  },
+  {
+   "id": "ny-upton-bnl-doe-ai-data-center",
+   "state": "NY",
+   "municipality": "Brookhaven (Upton)",
+   "county": "Suffolk",
+   "project_name": "DOE AI data center RFI site at Brookhaven National Laboratory",
+   "site": "~90-acre area in the southwest of BNL's 5,322-acre federal site, Upton; RFI suggested power from a new 750 MW gas turbine plant at Caithness Long Island Energy Center, Yaphank",
+   "developer": "U.S. Department of Energy (RFI; no developer selected)",
+   "entities": [
+    "U.S. Department of Energy",
+    "Brookhaven National Laboratory (federal site)",
+    "Caithness Energy (owner of adjacent 350 MW plant named in RFI)"
+   ],
+   "size_mw": "not stated; RFI referenced a new 750 MW gas plant to power it",
+   "investment_usd": null,
+   "type": "federal AI data center (RFI)",
+   "status": "withdrawn",
+   "status_detail": "BNL was one of 16 federal sites in DOE's April 2025 RFI but was not among the four sites DOE selected in July 2025 (Idaho, Oak Ridge, Paducah, Savannah River); Brookhaven Supervisor Panico said in May 2026 there was no formal proposal at BNL",
+   "first_public": "2025-04-07",
+   "latest_event_date": "2025-07-28",
+   "latest_event": "DOE announced four selected federal sites for AI data centers; BNL not included",
+   "officials": [
+    "Chris Wright, U.S. Energy Secretary",
+    "Dan Panico, Brookhaven Town Supervisor"
+   ],
+   "notes": "RFI responses were due 2025-05-07; DOE targeted operation by end of 2027. amNY (2026-01-09) still described a BNL AI data center as 'slated to be operational by 2027' and said four projects in the DOE filing were in the next stage; this conflicts with the July 2025 selection list, which omits BNL.",
+   "sources": [
+    {
+     "title": "U.S. energy department eyes Brookhaven Lab for AI data center in new national infrastructure push",
+     "outlet": "RiverheadLOCAL",
+     "date": "2025-04-08",
+     "url": "https://riverheadlocal.com/2025/04/08/u-s-energy-department-eyes-brookhaven-lab-for-ai-data-center-in-new-national-infrastructure-push/"
+    },
+    {
+     "title": "US DoE selects four federal sites for AI DC projects",
+     "outlet": "RCR Wireless News",
+     "date": "2025-07-28",
+     "url": "https://rcrwireless.com/20250728/ai-infrastructure/doe-ai-dc"
+    },
+    {
+     "title": "AI data centers: Is big tech coming to New York?",
+     "outlet": "amNY",
+     "date": "2026-01-09",
+     "url": "https://www.amny.com/news/ai-data-centers-big-tech-coming-new-york"
+    },
+    {
+     "title": "Brookhaven Eyes Pause On AI Data Centers",
+     "outlet": "South Shore Press",
+     "date": "2026-06",
+     "url": "https://southshorepress.com/stories/682454772-brookhaven-eyes-pause-on-ai-data-centers"
+    }
+   ]
+  },
+  {
+   "id": "me-millinocket-nautilus",
+   "state": "ME",
+   "municipality": "Millinocket",
+   "county": "Penobscot",
+   "project_name": "Nautilus Data Technologies data center at former Great Northern Paper mill",
+   "site": "13 acres of the 1,400-acre former Great Northern Paper mill site (One Katahdin)",
+   "developer": "Nautilus Data Technologies",
+   "entities": [
+    "Nautilus Data Technologies (CEO James Connaughton)",
+    "One Katahdin (nonprofit site owner)",
+    "One North (site operator)"
+   ],
+   "size_mw": "60 MW",
+   "investment_usd": 300000000,
+   "type": "data center (announced 2021)",
+   "status": "withdrawn",
+   "status_detail": "Nautilus halted work in 2024 and never publicly announced the end; One Katahdin called the project 'dead' in April 2025",
+   "first_public": "2021-06-05",
+   "latest_event_date": "2025-04-09",
+   "latest_event": "BDN reported the $300M, 60 MW project was canceled; One Katahdin said it could not secure an AI customer because the site could not generate enough power; replacement tenants EME Biofuels and Great Northern Salmon pursuing permits",
+   "officials": [
+    "Steve Sanders, director of mill site redevelopment, One Katahdin",
+    "Shane Flynn, tenant recruitment manager, One North"
+   ],
+   "notes": "",
+   "sources": [
+    {
+     "title": "$300M data center at former Millinocket paper mill is canceled",
+     "outlet": "Bangor Daily News",
+     "date": "2025-04-09",
+     "url": "https://www.bangordailynews.com/2025/04/09/mainefocus/mainefocus-business/300m-data-center-former-millinocket-paper-mill-canceled"
+    }
+   ]
+  },
+  {
+   "id": "ma-sutton-kraft-data-center",
+   "state": "MA",
+   "municipality": "Sutton",
+   "county": "Worcester",
+   "project_name": "Kraft Group data center campus, Sutton",
+   "site": "Off Providence Road and Boston Road, Sutton (per Boston 25)",
+   "developer": "The Kraft Group (owned by New England Patriots owner Robert Kraft), with Unified Global Packaging Group",
+   "entities": [
+    "The Kraft Group",
+    "Unified Global Packaging Group",
+    "ISO New England (power availability inquiry)"
+   ],
+   "size_mw": "About 900 MW for the full development",
+   "investment_usd": 16000000000,
+   "type": "data center campus, 10 buildings of about 250,000 sq ft each (Boston 25)",
+   "status": "proposed",
+   "status_detail": "Tentative; per a town memorandum applications have not been filed and details on power, water, equipment and site impacts are still to come. Sutton has no data center zoning and the Planning Board is exploring a data center bylaw. If approved, two buildings would open each year starting in 2029. A petition with more than 300 signatures calls for a special town meeting to define and prohibit data centers.",
+   "first_public": "2026-11-10",
+   "latest_event_date": "2026-11-16",
+   "latest_event": "About 75 residents attended the Nov. 16 Planning Board meeting; a petition with more than 300 signatures sought a special town meeting to prohibit data centers.",
+   "officials": [
+    "Gov. Maura Healey"
+   ],
+   "notes": "Boston 25 (2026-11-10) reports officials estimate about $10.4 million a year in property taxes from the first two buildings by FY2031 rising to about $27.8 million by FY2035, plus about $31 million in one-time permit fees; WBUR reports nearly $28 million annual tax revenue. WBUR gave $16 billion, 10 buildings, 900 MW from a town memo.",
+   "sources": [
+    {
+     "title": "Kraft Group proposes 10-building data center development in Mass. town",
+     "outlet": "Boston 25 News",
+     "date": "2026-11-10",
+     "url": "https://www.boston25news.com/news/local/kraft-group-proposes-10-building-data-center-development-mass-town/4MZNVA6NBZEC5DRHWE7DBQPMJQ/"
+    },
+    {
+     "title": "Kraft Group data center proposal draws Sutton residents",
+     "outlet": "WBUR",
+     "date": "2026-11-17",
+     "url": "https://www.wbur.org/news/2026/11/17/kraft-group-data-center-sutton-residents"
+    }
+   ]
+  },
+  {
+   "id": "ma-swansea-edge-inference-point",
+   "state": "MA",
+   "municipality": "Swansea",
+   "county": "Bristol",
+   "project_name": "Inference point facility, Swansea",
+   "site": "Not stated in published coverage",
+   "developer": "Edge and Prime Group Holdings, LLC (per town agenda)",
+   "entities": [
+    "Edge",
+    "Prime Group Holdings, LLC (reported operator of the storage facility at the former Swansea Mall)"
+   ],
+   "size_mw": "Not stated",
+   "investment_usd": null,
+   "type": "AI inference facility; the developers call it an \"inference point facility\" rather than a data center",
+   "status": "proposed",
+   "status_detail": "A public meeting with town officials set for 2026-11-10 was postponed because of the size of the turnout; no new date published as of 2026-11-11. Size, site and power figures not yet public.",
+   "first_public": "2026-11-10",
+   "latest_event_date": "2026-11-10",
+   "latest_event": "Public meeting postponed for capacity after a large resident turnout",
+   "officials": [],
+   "notes": "",
+   "sources": [
+    {
+     "title": "Public meeting on proposed AI facility in Swansea postponed due to capacity concerns",
+     "outlet": "NBC 10 WJAR",
+     "date": "2026-11-11",
+     "url": "https://turnto10.com/news/local/public-meeting-on-proposed-ai-facility-in-swansea-postponed-due-to-capacity-concerns"
+    }
+   ]
+  }
+ ]
+}

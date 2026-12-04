@@ -1,0 +1,1325 @@
+{
+ "generated": "2026-11-19",
+ "cases": [
+  {
+   "id": "ma-westfield-servistar",
+   "place": "Westfield, MA",
+   "project": "Servistar Realties data center campus (10 buildings, 162 acres off Ampad Way / Servistar Industrial Park Way)",
+   "outcome": "Planning Board unanimously denied special-permit extension 2026-10-13 (no good cause shown); Servistar had 20 days to appeal; no litigation reported as of sources read",
+   "timeline": [
+    {
+     "date": "2021-05",
+     "event": "Developers approach Westfield (The Shoestring)"
+    },
+    {
+     "date": "2021-10",
+     "event": "Special permit approved; City Council votes 10-3 on Oct. 21 for a Chapter 121A/6A tax agreement (The Westfield News, Oct. 23, 2021)"
+    },
+    {
+     "date": "2022-02",
+     "event": "Servistar withdraws from a grid-improvement study (The Shoestring)"
+    },
+    {
+     "date": "2024-late",
+     "event": "Servistar LLC administratively dissolved / status lapsed (The Shoestring; WBUR)"
+    },
+    {
+     "date": "2026-07",
+     "event": "Special City Council meeting July 6, 2026 passes 365-day moratorium unanimously; Servistar exempt (The Reminder; WBUR)"
+    },
+    {
+     "date": "2026-10-13",
+     "event": "Planning Board unanimously denies permit extension; permit would expire end of Oct. 2026 (WBUR)"
+    }
+   ],
+   "months_elapsed": 60,
+   "months_note": "Approximately 60 months from Oct 2021 approval to Oct 2026 denial; about 65 months from May 2021 first approach. WBUR says Servistar pursued the project since 2019 (about 85 months).",
+   "public_money": [],
+   "private_money": [
+    {
+     "item": "Servistar lobbying for state sales-tax exemption, 2022-2024",
+     "amount": "about $180,000",
+     "payer": "Servistar",
+     "source_url": "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
+     "quote": "Servistar spent about $180,000 lobbying for the sales tax exemption, 2022-2024. (fetch summary; not verbatim)"
+    },
+    {
+     "item": "Servistar land purchase",
+     "amount": "none; land never bought",
+     "payer": "Servistar",
+     "source_url": "https://www.wbur.org/news/2026/10/14/westfield-data-center-plan",
+     "quote": "Board chair William Carellas: \"Last time I knew you guys haven't bought land yet.\""
+    },
+    {
+     "item": "Servistar consultants (wetland survey, government relations firm, energy talks with Westfield Gas & Electric)",
+     "amount": "not stated",
+     "payer": "Servistar",
+     "source_url": "https://www.wbur.org/news/2026/10/14/westfield-data-center-plan",
+     "quote": "Servistar brought in environmental surveyors for wetland delineation; retained a government relations firm (fetch summary)"
+    },
+    {
+     "item": "Unverified: a resident told the City Council at the July 6, 2026 moratorium meeting that developers had spent 'almost $700,000 on to date'",
+     "amount": "almost $700,000 (claim, unconfirmed)",
+     "payer": "Servistar (claimed)",
+     "source_url": "https://thereminder.com/local-news/hampden-county/westfield/westfield-city-council-approves-data-center-moratorium/",
+     "quote": "asked the council to find out what the original developers spent 'almost $700,000 on to date, and where it went' (article states it does not confirm the figure)"
+    }
+   ],
+   "announced_value": [
+    {
+     "item": "Announced investment (2021)",
+     "amount": "$2.7 billion",
+     "source_url": "https://thewestfieldnews.com/council-approves-tax-break-for-data-center-project/"
+    },
+    {
+     "item": "Investment as described Oct 2026",
+     "amount": "$4 billion; 274 MW; decade build-out",
+     "source_url": "https://www.bostonglobe.com/2026/10/14/business/westfield-data-center/"
+    },
+    {
+     "item": "Promised payments to city under 121A agreement (Westfield News)",
+     "amount": "about $360 million over 40 years",
+     "source_url": "https://thewestfieldnews.com/council-approves-tax-break-for-data-center-project/"
+    },
+    {
+     "item": "Same payments per The Shoestring",
+     "amount": "$352 million over 40 years; 40-year clock starts only at certificate of occupancy; agreement not currently in effect per state EOHLC",
+     "source_url": "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/"
+    },
+    {
+     "item": "Jobs",
+     "amount": "no number published; IBEW Local 7 expected 'hundreds of jobs to union electricians'",
+     "source_url": "https://www.bostonglobe.com/2026/10/14/business/westfield-data-center/"
+    }
+   ],
+   "who_paid_summary": "No public-money figure was found for Westfield. The only dollar spending located is private: about $180,000 Servistar lobbying at the state level. The 121A agreement was never in effect and no payments were made. A resident's unconfirmed claim of almost $700,000 developer spending was voiced at the July 6, 2026 council meeting.",
+   "not_published": [
+    {
+     "what": "City outside counsel / consultant invoices related to Servistar, the moratorium, and the permit extension",
+     "where_to_ask": "City of Westfield City Solicitor / Law Department and Auditor, public records request (M.G.L. c. 66 s. 10); also FY2026 and FY2027 budget line items"
+    },
+    {
+     "what": "Planning Board staff time and any peer-review consultants on the extension",
+     "where_to_ask": "Westfield Planning Department (City Planner) and City Clerk"
+    },
+    {
+     "what": "Westfield Gas & Electric studies, interconnection or load studies, and any cost to ratepayers; Servistar withdrew from a grid study Feb 2022",
+     "where_to_ask": "Westfield Gas & Electric Light Board / General Manager, public records request"
+    },
+    {
+     "what": "Servistar's total spending (legal, engineering, wetland survey, lobbyist fees beyond $180,000)",
+     "where_to_ask": "Servistar Realties / counsel (private); partial: MA Secretary of the Commonwealth lobbying disclosures; Westmass Area Development Corp. (quasi-public) records"
+    },
+    {
+     "what": "Any appeal or litigation filed after the Oct 13 denial",
+     "where_to_ask": "Hampden Superior Court / Land Court docket; Westfield City Clerk (20-day appeal window)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Westfield planning board denies permit extension",
+     "outlet": "WBUR",
+     "date": "2026-10-14",
+     "url": "https://www.wbur.org/news/2026/10/14/westfield-data-center-plan"
+    },
+    {
+     "title": "Council approves tax break for data center project",
+     "outlet": "The Westfield News",
+     "date": "2021-10-23",
+     "url": "https://thewestfieldnews.com/council-approves-tax-break-for-data-center-project/"
+    },
+    {
+     "title": "Proposed Westfield data center appears abandoned by developers",
+     "outlet": "The Shoestring",
+     "date": "2025-12-30",
+     "url": "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/"
+    },
+    {
+     "title": "Westfield data center",
+     "outlet": "Boston Globe",
+     "date": "2026-10-14",
+     "url": "https://www.bostonglobe.com/2026/10/14/business/westfield-data-center/"
+    },
+    {
+     "title": "Westfield City Council approves data center moratorium",
+     "outlet": "The Reminder",
+     "date": "2026-07",
+     "url": "https://thereminder.com/local-news/hampden-county/westfield/westfield-city-council-approves-data-center-moratorium/"
+    }
+   ],
+   "kind": "Data center"
+  },
+  {
+   "id": "ct-waterford-ne-edge",
+   "place": "Waterford, CT",
+   "project": "NE Edge-Waterford LLC data center at Millstone Power Station",
+   "outcome": "Host Fee Agreement ended on default; First Selectman Brule announced March 17, 2026 (per CCWEL page); Siting Council petition 1586 denied as premature Jan 2024",
+   "timeline": [
+    {
+     "date": "2023-02",
+     "event": "NE Edge proposes about 1.5M sq ft data center (CT Examiner headline 2023-02-16)"
+    },
+    {
+     "date": "2023-03",
+     "event": "Host fee agreement signed with Waterford (CT Mirror)"
+    },
+    {
+     "date": "2023-08",
+     "event": "Residents meet at Waterford Public Library; CCWEL forms (CT Navigator)"
+    },
+    {
+     "date": "2024-01",
+     "event": "Siting Council declines Dominion petition 1586 as premature (CT Mirror, 2024-01-19)"
+    },
+    {
+     "date": "2026-03-17",
+     "event": "First Selectman announces project ended due to NE Edge-Waterford default (CCWEL site)"
+    }
+   ],
+   "months_elapsed": 37,
+   "months_note": "Feb 2023 to Mar 2026. CCWEL says its effort lasted nearly three years. April 2025 assignment not confirmed.",
+   "public_money": [],
+   "private_money": [],
+   "announced_value": [
+    {
+     "item": "Host fee total benefit over 30 years (Exhibit A)",
+     "amount": "$231,037,500 (base fees Bldg 1 $128,000,000 + Bldg 2 $48,037,500; supplemental $168,000,000 + $63,037,500 as stated in exhibit; exhibit's own totals not reconciled here)",
+     "source_url": "https://waterfordct.org/DocumentCenter/View/4463/Data-Center-Project-backup-21523"
+    },
+    {
+     "item": "Year-one payments per Exhibit A",
+     "amount": "$18,562,500",
+     "source_url": "https://waterfordct.org/DocumentCenter/View/4463/Data-Center-Project-backup-21523"
+    },
+    {
+     "item": "Required qualified investment",
+     "amount": "at least $200,000,000 (or $400,000,000 if state agreement exceeds 20 years)",
+     "source_url": "https://waterfordct.org/DocumentCenter/View/4463/Data-Center-Project-backup-21523"
+    }
+   ],
+   "who_paid_summary": "No dollar figure for Waterford's legal or consultant costs, the Siting Council petition, CCWEL spending, or NE Edge spending was found. The agreement as posted by the town contains no provision requiring NE Edge to reimburse Waterford's legal fees for negotiating it, and says NE Edge pays the project coordinator and permit fees. Because the agreement defaulted before payments began, the promised $231 million was never received.",
+   "not_published": [
+    {
+     "what": "Town attorney and consultant invoices for negotiating and reviewing the host fee agreement (including sound consultant under section 8)",
+     "where_to_ask": "Town of Waterford First Selectman's Office / Finance Director; Town Attorney; FOIA request under CT FOIA"
+    },
+    {
+     "what": "Whether NE Edge paid the section 9(c) project coordinator and permit fees, and any payments received before default",
+     "where_to_ask": "Waterford Finance Director / Town Clerk"
+    },
+    {
+     "what": "Default notice and assignment documents (April 2025 assignment unverified here)",
+     "where_to_ask": "First Selectman's Office / Town Clerk; Representative Town Meeting minutes"
+    },
+    {
+     "what": "Siting Council staff costs, any billed-back costs, and filings on petition 1586",
+     "where_to_ask": "Connecticut Siting Council, Executive Director (docket PE1586, public portal)"
+    },
+    {
+     "what": "CCWEL funds raised or spent",
+     "where_to_ask": "CCWEL directly (contact on its resources site); any state or IRS registration if incorporated"
+    },
+    {
+     "what": "NE Edge's spending",
+     "where_to_ask": "NE Edge LLC / counsel William McCoy (private); Dominion for Millstone-side costs"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Host Fee Agreement backup (Data Center Project 2/15/23)",
+     "outlet": "Town of Waterford",
+     "date": "2023",
+     "url": "https://waterfordct.org/DocumentCenter/View/4463/Data-Center-Project-backup-21523"
+    },
+    {
+     "title": "Millstone data center",
+     "outlet": "CT Mirror",
+     "date": "2024-01-19",
+     "url": "https://ctmirror.org/2024/01/19/millstone-power-plant-ct-data-center-nuclear/"
+    },
+    {
+     "title": "Tale of a defeated CT data center",
+     "outlet": "CT Mirror",
+     "date": "2026-04-15",
+     "url": "https://ctmirror.org/2026/04/15/tale-of-a-defeated-ct-data-center/"
+    },
+    {
+     "title": "CCWEL Resources",
+     "outlet": "Concerned Citizens (group site)",
+     "date": "2026",
+     "url": "https://sites.google.com/view/ccwel-resources/"
+    }
+   ],
+   "kind": "Data center"
+  },
+  {
+   "id": "me-wiscasset",
+   "place": "Wiscasset, ME",
+   "project": "Proposed $5 billion data center on town-owned Old Ferry Road land",
+   "outcome": "Inquiry ended with no proposal planned (Wiscasset Newspaper, Aug 2026); Nov 3, 2026 ballot: six-month moratorium question (Venable lists it as approved; no vote count found)",
+   "timeline": [
+    {
+     "date": "2024-11-05",
+     "event": "Lincoln County awards Wiscasset $240,000 ARPA for affordable housing on Old Ferry Road"
+    },
+    {
+     "date": "2024-11-07",
+     "event": "Data center discussions begin, per public records"
+    },
+    {
+     "date": "2025-03-27",
+     "event": "County withholds the funds"
+    },
+    {
+     "date": "2025-05-29",
+     "event": "County rescinds the offer"
+    },
+    {
+     "date": "2025-08-19",
+     "event": "Town manager signs NDA with developer's inquirer"
+    },
+    {
+     "date": "2025-09",
+     "event": "Project becomes public"
+    },
+    {
+     "date": "2026-08-18",
+     "event": "Selectmen first discuss moratorium; 180-day term if approved"
+    },
+    {
+     "date": "2026-11-03",
+     "event": "Moratorium vote"
+    }
+   ],
+   "months_elapsed": 24,
+   "months_note": "Nov 2024 first talks to Nov 2026 vote is 24 months; Sept 2025 public to Nov 2026 vote is about 14 months.",
+   "public_money": [
+    {
+     "item": "ARPA affordable-housing award rescinded after plan was redirected toward a data center feasibility study (funds lost to Wiscasset, reallocated to Waldoboro and Newcastle March 3, 2026)",
+     "amount": "$240,000",
+     "period": "awarded 2024-11-05, rescinded 2025-05-29",
+     "payer": "Lincoln County (federal ARPA funds); loss to Wiscasset",
+     "source_url": "https://themainemonitor.org/data-center-derailed-affordable-housing/",
+     "quote": "county 'no longer have confidence that the funds will be used for the advancement of the development of affordable workforce housing.'"
+    },
+    {
+     "item": "Neighboring Westport Island Select Board hired environmental consultant (Community & Environmental Defense Services) to analyze the Wiscasset data center proposal",
+     "amount": "$1,000",
+     "period": "Oct 20, 2025",
+     "payer": "Town of Westport Island (source does not state funding source)",
+     "source_url": "https://lcnme.com/currentnews/westport-island-retains-environmental-consultant/",
+     "quote": "Select Board approved spending $1,000 (fetch summary; vote 2-0)"
+    }
+   ],
+   "private_money": [],
+   "announced_value": [
+    {
+     "item": "Announced investment",
+     "amount": "$5 billion",
+     "source_url": "https://themainemonitor.org/data-center-derailed-affordable-housing/"
+    }
+   ],
+   "who_paid_summary": "The one hard public figure is the $240,000 ARPA housing award the town forfeited; this is a lost grant, not cash spent. No town legal, consultant or referendum cost, and no developer option or due-diligence payment, was published in anything read. Town counsel reviewed the moratorium text (no fee stated). NDA (signed Aug 19, 2025, one-year term) article states no financial terms. Neighboring Westport Island spent $1,000 on a consultant.",
+   "not_published": [
+    {
+     "what": "Town counsel and consultant invoices for the NDA, project inquiry, and moratorium drafting",
+     "where_to_ask": "Wiscasset Town Manager's Office / Finance Director, Maine FOAA request"
+    },
+    {
+     "what": "Any payment, option or due-diligence money from the developer inquirer; NDA terms",
+     "where_to_ask": "Town Manager (NDA signed Aug 19, 2025) and Select Board; Boothbay Register reported an unredacted NDA"
+    },
+    {
+     "what": "Cost of the Nov 3 referendum (ballot printing, warden/clerk time)",
+     "where_to_ask": "Wiscasset Town Clerk / Finance Director"
+    },
+    {
+     "what": "Value of town staff time and MECERP technical-assistance work (site assessments, surveys, planning)",
+     "where_to_ask": "Economic Development Director; Maine Dept. of Economic and Community Development (MECERP)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "How a data center derailed $240K for affordable housing",
+     "outlet": "The Maine Monitor",
+     "date": "2026-05",
+     "url": "https://themainemonitor.org/data-center-derailed-affordable-housing/"
+    },
+    {
+     "title": "Board gets thanks for eying data center temp ban",
+     "outlet": "Wiscasset Newspaper",
+     "date": "2026-08",
+     "url": "https://www.wiscassetnewspaper.com/article/board-gets-thanks-eying-data-center-temp-ban/273550"
+    },
+    {
+     "title": "Maine town elections data center bans",
+     "outlet": "Bangor Daily News",
+     "date": "2026-10-28",
+     "url": "https://www.bangordailynews.com/2026/10/28/politics/maine-town-elections-data-center-bans/"
+    },
+    {
+     "title": "Voters approve data center restrictions",
+     "outlet": "Venable",
+     "date": "2026-11-04",
+     "url": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+    },
+    {
+     "title": "Westport Island retains environmental consultant",
+     "outlet": "Lincoln County News",
+     "date": "2025-10-26",
+     "url": "https://lcnme.com/currentnews/westport-island-retains-environmental-consultant/"
+    },
+    {
+     "title": "Some details about Wiscasset's NDA with data center inquirer",
+     "outlet": "Wiscasset Newspaper",
+     "date": "2025-10-21",
+     "url": "https://www.wiscassetnewspaper.com/article/latest-data-center-inquiry-wiscasset/263737"
+    }
+   ],
+   "kind": "Data center"
+  },
+  {
+   "id": "nh-nottingham",
+   "place": "Nottingham, NH",
+   "project": "Route 4 warehouse conversion data center proposed by Thomas Moulton",
+   "outcome": "Withdrawn May 27, 2026 hours before planning board meeting; 12-month moratorium approved 1,335 to 143 (NHPR, article dated 2026-09-09)",
+   "timeline": [
+    {
+     "date": "2026-05-27",
+     "event": "Developer withdraws by lawyer's letter about 1:30 p.m.; petition had over 25,000 signatures"
+    },
+    {
+     "date": "2026-06-04",
+     "event": "Residents pack elementary school gym; moratorium under town counsel review"
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Planning board votes unanimously for 12-month moratorium; special town meeting date to be set by select board"
+    },
+    {
+     "date": "2026-09-08",
+     "event": "Special town vote: 1,335 for, 143 against"
+    }
+   ],
+   "months_elapsed": 4,
+   "months_note": "Late May to Sept 8, 2026 is about 3.5 months; first public controversy was only a few weeks before withdrawal.",
+   "public_money": [],
+   "private_money": [],
+   "announced_value": [],
+   "who_paid_summary": "No published figure for the special town vote, town counsel, or any consultant. Planning board is all-volunteer. Developer spending and investment amount were not stated; the NHBR piece gave no investment figure.",
+   "not_published": [
+    {
+     "what": "Cost of the Sept 8 special town vote (ballot printing, officials, police detail, any overflow venue rental)",
+     "where_to_ask": "Nottingham Town Clerk and Select Board / Town Administrator"
+    },
+    {
+     "what": "Town counsel invoices for moratorium drafting and developer correspondence",
+     "where_to_ask": "Town Administrator / Select Board, NH RSA 91-A right-to-know request"
+    },
+    {
+     "what": "Planning board consultant costs",
+     "where_to_ask": "Nottingham Planning Board office / Town Administrator"
+    },
+    {
+     "what": "Petition effort cost (Change.org, over 25,000 signatures)",
+     "where_to_ask": "Petition organizers (private; not an organized group in sources read)"
+    },
+    {
+     "what": "Developer's spending on site, legal and studies",
+     "where_to_ask": "Moulton / his counsel (private); any filing with the planning board"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nottingham voters overwhelmingly approve moratorium on data centers",
+     "outlet": "NHPR",
+     "date": "2026-09-09",
+     "url": "https://www.nhpr.org/politics/2026-09-09/nottingham-voters-approve-moratorium-data-centers-nh-newhampshire"
+    },
+    {
+     "title": "Nottingham data center proposal withdrawn after backlash",
+     "outlet": "NHBR / NHPR",
+     "date": "2026-06-05",
+     "url": "https://www.nhbr.com/nottingham-data-center-proposal-withdrawn-after-backlash/"
+    },
+    {
+     "title": "Nottingham moratorium heads to town meeting",
+     "outlet": "NHPR",
+     "date": "2026-07-03",
+     "url": "https://www.nhpr.org/environment/2026-07-03/nottingham-data-center-moratorium-town-meeting-nh"
+    },
+    {
+     "title": "Nottingham data center land use town meeting",
+     "outlet": "NHPR",
+     "date": "2026-06-04",
+     "url": "https://www.nhpr.org/nh-news/2026-06-04/nottingham-data-center-land-use-ai-town-meeting-planning-board-zoning-laws"
+    }
+   ],
+   "kind": "Data center"
+  },
+  {
+   "id": "me-lewiston-millcompute",
+   "place": "Lewiston, ME",
+   "project": "MillCompute LLC AI data center, Bates Mill No. 3 (85,000 sq ft)",
+   "outcome": "City Council unanimously rejected Dec 16, 2025",
+   "timeline": [
+    {
+     "date": "2025-spring",
+     "event": "Developer first approaches city"
+    },
+    {
+     "date": "2025-06-05",
+     "event": "City Administrator signs non-binding letter of intent"
+    },
+    {
+     "date": "2025-09",
+     "event": "Concrete proposal submitted"
+    },
+    {
+     "date": "2025-12-10",
+     "event": "Plan becomes public about six days before vote (Maine Monitor)"
+    },
+    {
+     "date": "2025-12-16",
+     "event": "Council rejects unanimously"
+    }
+   ],
+   "months_elapsed": 9,
+   "months_note": "Spring 2025 first approach to Dec 2025 vote; public phase about 6 days.",
+   "public_money": [],
+   "private_money": [],
+   "announced_value": [
+    {
+     "item": "Announced investment",
+     "amount": "$300 million",
+     "source_url": "https://themainemonitor.org/secretive-plan-lewiston-data-center/"
+    },
+    {
+     "item": "Requested incentive",
+     "amount": "20-year TIF: 90% of taxes returned for years 1-10, 85% for years 11-20",
+     "source_url": "https://www.bangordailynews.com/2025/12/17/central-maine/central-maine-environment/lewiston-city-council-rejects-ai-data-center"
+    },
+    {
+     "item": "Jobs",
+     "amount": "about 30 estimated by city, versus more than 1,000 at former TD Bank call center",
+     "source_url": "https://themainemonitor.org/secretive-plan-lewiston-data-center/"
+    }
+   ],
+   "who_paid_summary": "No city spending and no developer spending figure was published in the pages read. The developer said the idle building burdened him with taxes, maintenance and loan costs; lenders now own the building.",
+   "not_published": [
+    {
+     "what": "City staff time and legal review on the LOI, TIF term sheet and council materials",
+     "where_to_ask": "Lewiston City Administrator's Office / City Clerk / Finance, Maine FOAA request; Dec 16, 2025 council packet"
+    },
+    {
+     "what": "Developer's spending on studies, design and legal",
+     "where_to_ask": "MillCompute LLC (private); any submissions in the city's file"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Secretive plan, Lewiston data center",
+     "outlet": "The Maine Monitor",
+     "date": "2026",
+     "url": "https://themainemonitor.org/secretive-plan-lewiston-data-center/"
+    },
+    {
+     "title": "Lewiston City Council rejects AI data center",
+     "outlet": "Bangor Daily News",
+     "date": "2025-12-17",
+     "url": "https://www.bangordailynews.com/2025/12/17/central-maine/central-maine-environment/lewiston-city-council-rejects-ai-data-center"
+    }
+   ],
+   "kind": "Data center"
+  },
+  {
+   "id": "vt-deerfield-wind",
+   "place": "Searsburg and Readsboro, Bennington County, VT",
+   "project": "Deerfield Wind, 30 MW, 15 turbines, Green Mountain National Forest (Iberdrola Renewables / Avangrid Renewables)",
+   "outcome": "Built; commercial operation announced 2017-12-29.",
+   "timeline": [
+    {
+     "date": "c.2004",
+     "event": "Forest Service special use permit question first addressed (forestpolicypub page says only 'circa 2004'; not a firm first-public date)"
+    },
+    {
+     "date": "2007",
+     "event": "Searsburg voters rejected the project; approved it at Town Meeting 2008 after Deerfield offered $240,000/yr (Seven Days, 2012)"
+    },
+    {
+     "date": "2008-06",
+     "event": "Readsboro negotiating payment agreement; Readsboro portion valued at $18.3 million; minimum payment about $154,000/yr (iBerkshires, 2008-06-06)"
+    },
+    {
+     "date": "2009",
+     "event": "Public Service Board certificate of public good and Forest Service approval (VTDigger says PUC certificate and Forest Service special use permit both 2009; VPR says PSB approval 2009)"
+    },
+    {
+     "date": "2012",
+     "event": "Vermonters for a Clean Environment appealed Forest Service decision to U.S. District Court (case 1:12-cv-73)"
+    },
+    {
+     "date": "2014-12",
+     "event": "U.S. District Court (D. Vt.) ruled for Forest Service, 73 F. Supp. 3d 417 (decision dated 2014-12-26 per leagle URL)"
+    },
+    {
+     "date": "2016-08",
+     "event": "PSB approved Iberdrola-ANR bear habitat stipulation; VPR said project delayed about seven years after 2009 approval"
+    },
+    {
+     "date": "2016-09-19",
+     "event": "Groundbreaking"
+    },
+    {
+     "date": "2017-12-29",
+     "event": "Commercial operation announced"
+    }
+   ],
+   "months_elapsed": "At least 156 months from 2004 (approximate, start date not firmly sourced); about 100 months from 2009 approval to 2017-12 operation; VTDigger: 'permitting and construction took more than a decade'",
+   "public_money": [
+    {
+     "item": "Wilmington (neighboring town) spending on experts studying bear habitat and real estate effects",
+     "amount": "$40,000",
+     "period": "c.2008-2012 (not dated precisely)",
+     "payer": "Town of Wilmington",
+     "source_url": "https://www.sevendaysvt.com/news/blow-hard-2183819/",
+     "quote": "Wilmington spent $40,000 on experts studying the project's effects on bear habitat and real estate values (as summarized from article; verify exact wording at source)"
+    }
+   ],
+   "private_money": [
+    {
+     "item": "Total project cost (developer-side investment)",
+     "amount": "$80 million",
+     "payer": "Avangrid/Iberdrola Renewables",
+     "source_url": "https://www.constructionequipmentguide.com/80m-vermont-wind-project-under-way/31433",
+     "quote": "The new $80 million Deerfield Wind Farm project will be built on U.S. Forest Service land."
+    },
+    {
+     "item": "Bear habitat mitigation payment under stipulation with Agency of Natural Resources (part bear studies, part ~680-acre land acquisition)",
+     "amount": "$1 million",
+     "payer": "Iberdrola Renewables",
+     "source_url": "https://www.vermontpublic.org/vpr-news/2016-08-11/after-agreement-over-bear-habitat-deerfield-wind-project-will-move-forward",
+     "quote": "Iberdrola will pay $1 million under the agreement."
+    },
+    {
+     "item": "Local construction spending to date (spent in the area; not a legal or fight cost)",
+     "amount": "about $7.5 million",
+     "payer": "Avangrid",
+     "source_url": "https://vtdigger.org/2017/12/30/long-awaited-deerfield-wind-turbines-go-online/",
+     "quote": "About $7.5 million has been spent locally to date."
+    },
+    {
+     "item": "Opposition (Vermonters for a Clean Environment) fundraising or legal spending on Deerfield",
+     "amount": "not found",
+     "payer": "VCE",
+     "source_url": "",
+     "quote": ""
+    },
+    {
+     "item": "Developer legal and permitting costs",
+     "amount": "not found",
+     "payer": "Iberdrola/Avangrid",
+     "source_url": "",
+     "quote": ""
+    }
+   ],
+   "announced_value": [
+    {
+     "item": "Payments to Readsboro and Searsburg over project life (these are now being paid; originally promised)",
+     "amount": "$6.8 million over the life of the project",
+     "source_url": "https://www.avangrid.com/w/avangrid-renewables-commissions-deerfield-wind-the-company-s-first-project-in-vermont"
+    },
+    {
+     "item": "Estimated state tax payments for education",
+     "amount": "$6 million",
+     "source_url": "https://www.avangrid.com/w/avangrid-renewables-commissions-deerfield-wind-the-company-s-first-project-in-vermont"
+    },
+    {
+     "item": "Local economic benefits (2016 estimate)",
+     "amount": "at least $400,000 per year local plus estimated $300,000 per year state",
+     "source_url": "https://www.constructionequipmentguide.com/80m-vermont-wind-project-under-way/31433"
+    },
+    {
+     "item": "Readsboro minimum annual payment (2008 draft agreement, called obsolete by town officials)",
+     "amount": "at least $154,000 per year, possibly up to $50,000 more",
+     "source_url": "https://www.iberkshires.com/story/27356/Readsboro-Eyes-Windfall-From-Turbine-Project.html"
+    },
+    {
+     "item": "Construction jobs at peak",
+     "amount": "nearly 200",
+     "source_url": "https://www.avangrid.com/w/avangrid-renewables-commissions-deerfield-wind-the-company-s-first-project-in-vermont"
+    },
+    {
+     "item": "Deerfield Wind offer to Searsburg for hosting (2008)",
+     "amount": "$240,000 per year",
+     "source_url": "https://www.sevendaysvt.com/news/blow-hard-2183819/"
+    }
+   ],
+   "who_paid_summary": "Built. Developer financed an announced $80 million project plus a $1 million bear-habitat mitigation payment to a stipulation with the Agency of Natural Resources. Neighboring Wilmington spent $40,000 of public money on expert studies (bear habitat, real estate values). No published figure for developer legal/permitting cost or opposition legal spending. Power buyer: Green Mountain Power, 25-year agreement. Memory check: 30 MW and 15 turbines confirmed (8 Readsboro, 7 Searsburg); permits 2009, not 2004 (2004 only a vague reference); VCE sued the Forest Service in 2012, lost Dec 2014; operation Dec 2017 confirmed; VTDigger places the turbines along Route 8, not Route 9; Searsburg voters rejected it in 2007 and approved it in 2008.",
+   "not_published": [
+    {
+     "what": "Developer legal and permitting spend over 2004-2017",
+     "where_to_ask": "Avangrid; PUC (formerly PSB) docket for Deerfield Wind certificate of public good"
+    },
+    {
+     "what": "Federal government litigation costs (DOJ and Forest Service) and any Equal Access to Justice Act fee claim",
+     "where_to_ask": "U.S. District Court D. Vt. docket 1:12-cv-73 (PACER); Forest Service FOIA"
+    },
+    {
+     "what": "VCE legal fees and fundraising",
+     "where_to_ask": "VCE (vce.org); IRS Form 990 if filed"
+    },
+    {
+     "what": "Actual annual payments to Readsboro and Searsburg since 2018",
+     "where_to_ask": "Town annual reports for Readsboro and Searsburg; Vermont Dept of Taxes"
+    },
+    {
+     "what": "Save Our Ridgelines spending",
+     "where_to_ask": "Seven Days says the group ran out of money; no figure published"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Long-awaited Deerfield Wind turbines go online",
+     "outlet": "VTDigger",
+     "date": "2017-12-30",
+     "url": "https://vtdigger.org/2017/12/30/long-awaited-deerfield-wind-turbines-go-online/"
+    },
+    {
+     "title": "Avangrid Renewables commissions Deerfield Wind",
+     "outlet": "Avangrid press release",
+     "date": "2017-12-29",
+     "url": "https://www.avangrid.com/w/avangrid-renewables-commissions-deerfield-wind-the-company-s-first-project-in-vermont"
+    },
+    {
+     "title": "After agreement over bear habitat, Deerfield Wind project will move forward",
+     "outlet": "Vermont Public",
+     "date": "2016-08-11",
+     "url": "https://www.vermontpublic.org/vpr-news/2016-08-11/after-agreement-over-bear-habitat-deerfield-wind-project-will-move-forward"
+    },
+    {
+     "title": "$80M Vermont wind project under way",
+     "outlet": "Construction Equipment Guide",
+     "date": "2016-11-14",
+     "url": "https://www.constructionequipmentguide.com/80m-vermont-wind-project-under-way/31433"
+    },
+    {
+     "title": "Readsboro Eyes Windfall From Turbine Project",
+     "outlet": "iBerkshires",
+     "date": "2008-06-06",
+     "url": "https://www.iberkshires.com/story/27356/Readsboro-Eyes-Windfall-From-Turbine-Project.html"
+    },
+    {
+     "title": "Deerfield wind project opponents have their day in court",
+     "outlet": "Vermont Public",
+     "date": "2014-07-24",
+     "url": "https://www.vermontpublic.org/vpr-news/2014-07-24/deerfield-wind-project-opponents-have-their-day-in-court"
+    },
+    {
+     "title": "New national forest multiple use clears permitting hurdle",
+     "outlet": "Forest Policy Pub",
+     "date": "2016-08-09",
+     "url": "https://forestpolicypub.com/2016/08/09/new-national-forest-multiple-use-clears-permitting-hurdle"
+    },
+    {
+     "title": "Blow hard",
+     "outlet": "Seven Days",
+     "date": "2012",
+     "url": "https://www.sevendaysvt.com/news/blow-hard-2183819/"
+    }
+   ],
+   "kind": "Wind"
+  },
+  {
+   "id": "vt-stiles-brook-wind",
+   "place": "Windham and Grafton, Windham County, VT",
+   "project": "Stiles Brook Wind, 24 turbines (reduced from 28), Iberdrola Renewables, land owned by Meadowsend Timberlands",
+   "outcome": "Voted down 2016-11-08: Grafton 235-158, Windham 181-101; developer said it would cease development unless communities reconsidered",
+   "timeline": [
+    {
+     "date": "2012-06",
+     "event": "WAMC reported Iberdrola eyeing Windham County site"
+    },
+    {
+     "date": "2013-02",
+     "event": "Grafton selectboard sought $15,000 in budget 'for legal liability' (Commons, issue 190, 2013-02-13)"
+    },
+    {
+     "date": "c.2013",
+     "event": "Iberdrola collecting wind data for about 2.5 years as of Sept 2015 (inferred start early 2013); three met towers"
+    },
+    {
+     "date": "2015-09",
+     "event": "Project publicly described: 20 to 30 turbines, ~5,000 acre Stiles Brook Forest; manager estimated 8 to 10 years for typical project"
+    },
+    {
+     "date": "2015-10",
+     "event": "Developer meetings in Grafton (Oct 26) and Windham (Oct 27)"
+    },
+    {
+     "date": "2016-04",
+     "event": "Grafton board debated hiring a lawyer; Iberdrola offered escrow account to help town cover attorney fees"
+    },
+    {
+     "date": "2016-10",
+     "event": "Offer raised: turbines cut from 28 to 24; community package from $1M to $1.5M/yr; $565,000/yr direct payments to voters"
+    },
+    {
+     "date": "2016-11-08",
+     "event": "Town votes reject project"
+    },
+    {
+     "date": "2016-05",
+     "event": "Grafton hired/consulted attorney Richard Saudek; escrow of $10,000 (Iberdrola) vs $100,000 (Saudek) discussed"
+    }
+   ],
+   "months_elapsed": "About 46 months from early 2013 data collection to Nov 2016 vote (inferred); about 53 months from June 2012 WAMC report to Nov 2016",
+   "public_money": [
+    {
+     "item": "Grafton budget request for legal liability tied to wind (Feb 2013; not clearly Stiles Brook specific, and whether adopted is unknown)",
+     "amount": "$15,000",
+     "period": "FY2013-14 budget request",
+     "payer": "Town of Grafton",
+     "source_url": "https://commonsnews.org/issue/190/Grafton-seeks-budget-for-legal-fees",
+     "quote": "$15,000, requested in the next year's budget for legal liability: 'funds for any legal liability coming down the road.'"
+    },
+    {
+     "item": "Actual town legal, consultant and vote costs for Windham and Grafton",
+     "amount": "not published",
+     "period": "",
+     "payer": "Towns",
+     "source_url": "",
+     "quote": ""
+    }
+   ],
+   "private_money": [
+    {
+     "item": "Iberdrola research investment in the local project (figure was cited in a question by a Grafton selectboard member, not stated by the company)",
+     "amount": "$2 million",
+     "payer": "Iberdrola Renewables (claimed)",
+     "source_url": "https://www.chestertelegraph.org/2016/05/18/attorney-lays-out-blueprint-for-grafton-in-wind-project-talks/",
+     "quote": "Al Sands asked what Iberdrola will do with the '$2 million in research' it has invested in the local project."
+    },
+    {
+     "item": "Escrow placed with an escrow agent by Iberdrola, spendable only on consultants (Windham/residents' experts and attorney Richard Saudek; fees not disclosed)",
+     "amount": "$35,000",
+     "payer": "Iberdrola Renewables",
+     "source_url": "https://www.chestertelegraph.org/2016/10/06/iberdrola-sweetened-the-pot-but-windham-residents-stirred-it/",
+     "quote": "Iberdrola placed $35,000 with an escrow agent for the sole job of dispensing funds."
+    },
+    {
+     "item": "Escrow for Grafton: Iberdrola proposed $10,000; attorney Saudek recommended $100,000 (proposals, not confirmed spend)",
+     "amount": "$10,000 offered vs $100,000 suggested",
+     "payer": "Iberdrola Renewables (proposed)",
+     "source_url": "https://www.chestertelegraph.org/2016/05/18/attorney-lays-out-blueprint-for-grafton-in-wind-project-talks/",
+     "quote": "$100,000 managed by an independent attorney... in contrast to the $10,000 that Iberdrola suggested"
+    },
+    {
+     "item": "Opposition groups (Grafton Woodlands Group, Friends of Windham) fundraising",
+     "amount": "not found",
+     "payer": "",
+     "source_url": "",
+     "quote": ""
+    }
+   ],
+   "announced_value": [
+    {
+     "item": "Community benefit package offered to towns (annual): $1M Windham, $500,000 Grafton",
+     "amount": "$1.5 million per year",
+     "source_url": "https://vtdigger.org/2016/10/07/iberdrolas-financial-offer-legal-state-says/"
+    },
+    {
+     "item": "Direct 'partnership payments' to registered voters",
+     "amount": "$565,000 per year total; at least $1,162/yr per Windham voter and $428/yr per Grafton voter (VPR said about $1,100 Windham; sources differ)",
+     "source_url": "https://vtdigger.org/2016/10/07/iberdrolas-financial-offer-legal-state-says/"
+    },
+    {
+     "item": "Earlier (April 2016) tax-payment offer, called a negotiating starting point",
+     "amount": "about $285,000/yr Grafton (8 turbines); $715,000 Windham (20 turbines)",
+     "source_url": "https://www.vermontpublic.org/vpr-news/2016-04-19/grafton-tussles-over-hiring-lawyer-for-wind-development"
+    }
+   ],
+   "who_paid_summary": "Project never built. Developer-side figures found: a claimed $2 million in research (asked about by a Grafton board member) and $35,000 placed in escrow for consultants. Town legal and vote costs not published; Windham and Grafton budget lines exist but amounts not found. Offered payments ($1.5M/yr to towns, $565,000/yr to voters) were promises only. Memory check: 28 turbines cut to 24; both towns voted 2016-11-08; first public around 2012.",
+   "not_published": [
+    {
+     "what": "Town legal fees, consultant costs, special meeting and vote costs",
+     "where_to_ask": "Windham and Grafton town annual reports FY2015-16 and FY2016-17; Selectboard minutes; Town Clerks"
+    },
+    {
+     "what": "Whether Grafton accepted the Iberdrola attorney-fee escrow and how much",
+     "where_to_ask": "Grafton Selectboard minutes, May-June 2016"
+    },
+    {
+     "what": "Developer spend",
+     "where_to_ask": "Avangrid (not public); any PUC pre-application filings"
+    },
+    {
+     "what": "Opposition group fundraising",
+     "where_to_ask": "Grafton Woodlands Group, Friends of Windham; Vermont Secretary of State campaign finance if registered as political committees"
+    },
+    {
+     "what": "State regulator costs",
+     "where_to_ask": "Vermont PUC docket and Dept of Public Service (project never filed for CPG; not confirmed)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Voters renounce Stiles Brook Wind plan",
+     "outlet": "VTDigger",
+     "date": "2016-11-08",
+     "url": "https://vtdigger.org/2016/11/08/voters-renounce-stiles-brook-wind-plan/"
+    },
+    {
+     "title": "Iberdrola's financial offer legal, state says",
+     "outlet": "VTDigger",
+     "date": "2016-10-07",
+     "url": "https://vtdigger.org/2016/10/07/iberdrolas-financial-offer-legal-state-says/"
+    },
+    {
+     "title": "Developer offers payments as voters in Windham and Grafton decide wind project",
+     "outlet": "Vermont Public",
+     "date": "2016-10",
+     "url": "https://www.vermontpublic.org/post/developer-offers-payments-voters-windham-and-grafton-decide-wind-project"
+    },
+    {
+     "title": "Grafton tussles over hiring lawyer for wind development",
+     "outlet": "Vermont Public",
+     "date": "2016-04-19",
+     "url": "https://www.vermontpublic.org/vpr-news/2016-04-19/grafton-tussles-over-hiring-lawyer-for-wind-development"
+    },
+    {
+     "title": "Spanish energy company eyes Windham, Grafton for commercial wind",
+     "outlet": "Vermont Public",
+     "date": "2015-09-25",
+     "url": "https://www.vermontpublic.org/vpr-news/2015-09-25/spanish-energy-company-eyes-windham-grafton-for-commercial-wind"
+    },
+    {
+     "title": "Grafton seeks budget for legal fees",
+     "outlet": "The Commons",
+     "date": "2013-02-13",
+     "url": "https://commonsnews.org/issue/190/Grafton-seeks-budget-for-legal-fees"
+    },
+    {
+     "title": "Iberdrola sweetened the pot, but Windham residents stirred it",
+     "outlet": "Chester Telegraph",
+     "date": "2016-10-06",
+     "url": "https://www.chestertelegraph.org/2016/10/06/iberdrola-sweetened-the-pot-but-windham-residents-stirred-it/"
+    },
+    {
+     "title": "Attorney lays out blueprint for Grafton in wind project talks",
+     "outlet": "Chester Telegraph",
+     "date": "2016-05-18",
+     "url": "https://www.chestertelegraph.org/2016/05/18/attorney-lays-out-blueprint-for-grafton-in-wind-project-talks/"
+    }
+   ],
+   "kind": "Wind"
+  },
+  {
+   "id": "vt-bennington-allco",
+   "place": "Bennington, VT",
+   "project": "Apple Hill Solar and Chelsea Solar (Allco Renewable Energy / Thomas Melone)",
+   "outcome": "Settlement ratified by Select Board 5-1 on 2025-06-03; town agreed to support projects, appeals/lawsuits dismissed; PUC certificates still to be sought by summary judgment",
+   "timeline": [
+    {
+     "date": "2018-09",
+     "event": "PUC final order denied CPG; Select Board approved earlier settlement with Allco (VTDigger 2018-09-17)"
+    },
+    {
+     "date": "2019-09",
+     "event": "Vermont Supreme Court sent a decision back to regulators"
+    },
+    {
+     "date": "2025-05-30",
+     "event": "Settlement agreement dated; ratified by Select Board 2025-06-03"
+    },
+    {
+     "date": "2025-06",
+     "event": "VTDigger describes 12 years of legal disputes; four administrative appeals on Apple Hill/Chelsea pending in VT Supreme Court; Melones to drop six lawsuits"
+    }
+   ],
+   "months_elapsed": 144,
+   "public_money": [
+    {
+     "item": "Town legal spending on Allco litigation",
+     "amount": "NOT PUBLISHED",
+     "period": "2013-2025",
+     "payer": "Town of Bennington",
+     "source_url": "https://vtdigger.org/2025/06/19/bennington-settles-with-solar-developer-sparking-community-uproar/",
+     "quote": "town attorney cited seven state and three federal court actions (VTDigger paraphrase)"
+    }
+   ],
+   "private_money": [],
+   "announced_value": [
+    {
+     "item": "Bennington High redevelopment (tied to settlement)",
+     "amount": "$54 million",
+     "source_url": "https://vtdigger.org/2025/06/19/bennington-settles-with-solar-developer-sparking-community-uproar/"
+    },
+    {
+     "item": "Lead bank investor payment paused after lawsuit (Bennington High)",
+     "amount": "$15 million",
+     "source_url": "https://vtdigger.org/2025/06/19/bennington-settles-with-solar-developer-sparking-community-uproar/"
+    },
+    {
+     "item": "ARPA funds town could lose if Bennington High collapsed",
+     "amount": "$1.5 million",
+     "source_url": "same"
+    }
+   ],
+   "who_paid_summary": "No dollar figure for legal spending by the Town, Allco or neighbors was found. The town attorney cited 7 state and 3 federal court actions (VTDigger 2025-06-19); the settlement text names a Second Circuit appeal (No. 25-22) and says Allco pays 'any court fees that are due' with no amount. Dispute ran about 12 years per VTDigger.",
+   "not_published": [
+    {
+     "what": "Town legal invoices for Allco litigation (7 state and 3 federal actions per town attorney)",
+     "where_to_ask": "Bennington Town Manager/Treasurer; public records request"
+    },
+    {
+     "what": "Allco's spending",
+     "where_to_ask": "Not public; PUC docket may include fee requests"
+    },
+    {
+     "what": "Number of years/contracts: standard-offer contracts date to 2013 and 2014 per settlement text",
+     "where_to_ask": "PUC dockets for Apple Hill and Chelsea"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bennington settles with solar developer",
+     "outlet": "VTDigger",
+     "date": "2025-06-19",
+     "url": "https://vtdigger.org/2025/06/19/bennington-settles-with-solar-developer-sparking-community-uproar/"
+    },
+    {
+     "title": "Fully signed settlement",
+     "outlet": "Town of Bennington",
+     "date": "2025-05-30",
+     "url": "https://cms5.revize.com/revize/bennington/Document%20Center/Government/Documents%20and%20Reports/FULLY%20SIGNED%20SETTLEMENT.pdf"
+    }
+   ],
+   "kind": "Solar"
+  },
+  {
+   "id": "vt-shaftsbury-solar",
+   "place": "Shaftsbury, VT",
+   "project": "Shaftsbury Solar, 20 MW (VT Real Estate Holdings 1 / Freepoint)",
+   "outcome": "PUC approved CPG Sept 2025; appealed to VT Supreme Court Jan 2026",
+   "timeline": [
+    {
+     "date": "2022-12",
+     "event": "SunEast Development and Freepoint Solar announce project (VTDigger 2023-03-10 says 'previous December')"
+    },
+    {
+     "date": "2023-01-11",
+     "event": "Stop Shaftsbury Solar GoFundMe listed"
+    },
+    {
+     "date": "2023-03",
+     "event": "Town Meeting voted for town to become formal intervenor and voice-voted against project; neither binding"
+    },
+    {
+     "date": "2025-09",
+     "event": "PUC approves CPG (VTDigger 2025-09-21)"
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Residents appeal to VT Supreme Court (Brattleboro Reformer via aggregator)"
+    }
+   ],
+   "months_elapsed": 37,
+   "public_money": [
+    {
+     "item": "Town legal/expert spending on intervention",
+     "amount": "NOT PUBLISHED",
+     "period": "2023-2026",
+     "payer": "Town of Shaftsbury",
+     "source_url": "",
+     "quote": "Town website decommissioned; minutes and report pages returned no figures"
+    }
+   ],
+   "private_money": [
+    {
+     "item": "Stop Shaftsbury Solar GoFundMe raised (goal $100K, for legal fees etc.)",
+     "amount": "$9,435 from 28 donations",
+     "payer": "Donors",
+     "source_url": "https://www.gofundme.com/f/stop-shaftsbury-solar",
+     "quote": "$9,435"
+    }
+   ],
+   "announced_value": [
+    {
+     "item": "State Solar Capacity Tax annually",
+     "amount": "$80,000",
+     "source_url": "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Agriculture/Environmental%20Issues/W~Greg%20Burtt~Shaftsbury%20Solar%20Project%20Public%20Utilities%20Commission%20Decision~2-12-2026.pdf"
+    },
+    {
+     "item": "Municipal property taxes first year",
+     "amount": "approx $135,000",
+     "source_url": "same"
+    },
+    {
+     "item": "Host town annual payment",
+     "amount": "$15,000",
+     "source_url": "same"
+    },
+    {
+     "item": "One-time community center payment",
+     "amount": "$50,000",
+     "source_url": "same"
+    },
+    {
+     "item": "Federal subsidies at risk per developer lawyers",
+     "amount": "$20 million",
+     "source_url": "https://vtdigger.org/2025/09/21/vermont-public-utility-commission-green-lights-shaftsbury-solar-project/"
+    },
+    {
+     "item": "Estimated town taxes (Seven Days)",
+     "amount": "$100,000",
+     "source_url": "https://www.sevendaysvt.com/news/vermont-needs-more-green-power-but-locals-resist-large-projects-where-should-our-energy-come-from-37995033/"
+    }
+   ],
+   "who_paid_summary": "Only hard private figure: $9,435 raised on GoFundMe toward a $100K goal for legal fees. Town spending not found. Developer lawyers said $20 million in federal subsidies depended on a swift decision (a claim, not a cost).",
+   "not_published": [
+    {
+     "what": "Town legal and expert spending; warrant articles funding intervention",
+     "where_to_ask": "Shaftsbury Town Clerk/Treasurer, annual reports FY2023-FY2025"
+    },
+    {
+     "what": "Developer spend, intervenor group spending",
+     "where_to_ask": "PUC Case 23-1447 docket"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PUC green lights Shaftsbury solar",
+     "outlet": "VTDigger",
+     "date": "2025-09-21",
+     "url": "https://vtdigger.org/2025/09/21/vermont-public-utility-commission-green-lights-shaftsbury-solar-project/"
+    },
+    {
+     "title": "GoFundMe Stop Shaftsbury Solar",
+     "outlet": "GoFundMe",
+     "date": "2023-01-11",
+     "url": "https://www.gofundme.com/f/stop-shaftsbury-solar"
+    },
+    {
+     "title": "PUC order (posted to legislature)",
+     "outlet": "VT Legislature",
+     "date": "2026-02-12",
+     "url": "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Agriculture/Environmental%20Issues/W~Greg%20Burtt~Shaftsbury%20Solar%20Project%20Public%20Utilities%20Commission%20Decision~2-12-2026.pdf"
+    },
+    {
+     "title": "Shaftsbury officials hope energy plan will give more sway",
+     "outlet": "VTDigger",
+     "date": "2023-03-10",
+     "url": "https://vtdigger.org/2023/03/10/shaftsbury-officials-hope-a-new-energy-plan-will-give-them-more-sway-amid-debate-over-solar-siting"
+    },
+    {
+     "title": "Vermont needs more green power but locals resist",
+     "outlet": "Seven Days",
+     "date": "",
+     "url": "https://www.sevendaysvt.com/news/vermont-needs-more-green-power-but-locals-resist-large-projects-where-should-our-energy-come-from-37995033/"
+    }
+   ],
+   "kind": "Solar"
+  },
+  {
+   "id": "vt-rutland-town-cold-river",
+   "place": "Rutland Town, VT",
+   "project": "Cold River Road 2.3 MW (Rutland Renewable Energy / groSolar)",
+   "outcome": "PSB granted CPG 2015-03-11 over town objection; reconsideration denied 2015-05-06; Supreme Court decision In re Rutland Renewable Energy, 2016 VT 50",
+   "timeline": [
+    {
+     "date": "2013-10-22",
+     "event": "Town adopts Solar Facility Siting Standards"
+    },
+    {
+     "date": "2013-12-20",
+     "event": "CPG petition filed"
+    },
+    {
+     "date": "2015-03-11",
+     "event": "CPG granted"
+    },
+    {
+     "date": "2015-10-28",
+     "event": "Supreme Court argument"
+    }
+   ],
+   "months_elapsed": 28,
+   "public_money": [
+    {
+     "item": "Town legal costs of PSB case and appeal",
+     "amount": "NOT PUBLISHED",
+     "period": "2013-2016",
+     "payer": "Town of Rutland",
+     "source_url": "https://www.rutlandtown.com/wp-content/uploads/2016/02/supremecourt.pdf",
+     "quote": "no dollar figures"
+    }
+   ],
+   "private_money": [],
+   "announced_value": [],
+   "who_paid_summary": "No town legal cost figure found in town brief, minutes, press-conference text or VPR. Town attorney Kevin Brown argued the appeal. Town spent 'over a year and a half' drafting its siting standards (adopted 2013-10-22).",
+   "not_published": [
+    {
+     "what": "Town legal fees",
+     "where_to_ask": "Rutland Town annual reports FY2014-FY2016; Selectboard minutes"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Town appellate brief",
+     "outlet": "Town of Rutland",
+     "date": "2015-07",
+     "url": "https://www.rutlandtown.com/wp-content/uploads/2016/02/supremecourt.pdf"
+    },
+    {
+     "title": "VT Supreme Court hears Rutland Town's appeal",
+     "outlet": "Vermont Public",
+     "date": "2015-10-28",
+     "url": "https://www.vermontpublic.org/post/vt-supreme-court-hears-rutland-towns-appeal-solar-project"
+    },
+    {
+     "title": "PSB order Docket 8818",
+     "outlet": "VT Legislature",
+     "date": "2015-03-11",
+     "url": "https://legislature.vermont.gov/Documents/2016/WorkGroups/Senate Natural Resources/Bills/S.230/Witness Documents & Testimony/S.230~Sharon Murray~Rutland Renewable Energy, LLC, Cold River Project, Docket 8818 - Followup Document~2-3-2016.pdf"
+    }
+   ],
+   "kind": "Solar"
+  },
+  {
+   "id": "vt-new-haven-solar",
+   "place": "New Haven, VT (Addison County)",
+   "project": "Town intervention in solar arrays and the Anbaric transmission line before the PSB/PUC",
+   "outcome": "Ongoing pattern; town received solar-related settlements in some years",
+   "timeline": [
+    {
+     "date": "2014-12",
+     "event": "Town moves to amend town plan to regulate solar (Addison Independent)"
+    },
+    {
+     "date": "2015",
+     "event": "Voters asked to appropriate up to $25,000 to oppose non-conforming solar arrays (2014 town report, Article 12); Selectboard voted to intervene in all PSB solar applications"
+    },
+    {
+     "date": "2017-09",
+     "event": "Public Service Department rejects New Haven energy plan (Vermont Public headline)"
+    },
+    {
+     "date": "2021-07-28",
+     "event": "Voters approve Enhanced Energy Plan (2024 report)"
+    }
+   ],
+   "months_elapsed": null,
+   "public_money": [
+    {
+     "item": "Legal Fees, Town Offices line (general legal, not solar-only)",
+     "amount": "$17,848.25 actual",
+     "period": "2014",
+     "payer": "Town of New Haven",
+     "source_url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2014_final_Town_report_2.pdf",
+     "quote": "Legal Fees $ 25,000.00 $ 17,848.25 $ 25,000.00"
+    },
+    {
+     "item": "Warrant article to oppose solar arrays not conforming to Town Plan (proposed, not spent)",
+     "amount": "up to $25,000",
+     "period": "FY2015 proposal",
+     "payer": "Town of New Haven",
+     "source_url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2014_final_Town_report_2.pdf",
+     "quote": "appropriate up to $25,000.00 to oppose solar arrays that do not conform to the Town Plan"
+    },
+    {
+     "item": "Solar Monitoring (Solar Opposition and Anbaric), budget $35,000",
+     "amount": "$7,456.08 actual (Solar $4,012.50 + Anbaric $3,443.58)",
+     "period": "FY2018",
+     "payer": "Town of New Haven",
+     "source_url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2018_final_report.pdf",
+     "quote": "Solar Opposition and Anbaric $7,456.08"
+    },
+    {
+     "item": "Legal Fees line",
+     "amount": "$9,302.00 actual (budget $15,000)",
+     "period": "FY2018",
+     "payer": "Town of New Haven",
+     "source_url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2018_final_report.pdf",
+     "quote": "Legal Fees $15,000.00 $9,302.00"
+    },
+    {
+     "item": "Energy Siting (old Solar Monitoring) / Solar Opposition",
+     "amount": "$12,712.50 actual on line; summary shows $12,637.50",
+     "period": "2019",
+     "payer": "Town of New Haven",
+     "source_url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2019_town_report.pdf",
+     "quote": "Energy Siting (old Solar Monitoring) $15,000.00 $12,712.50"
+    },
+    {
+     "item": "Legal Fees line",
+     "amount": "$21,745.65 actual (proposed $15,000)",
+     "period": "2019",
+     "payer": "Town of New Haven",
+     "source_url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2019_town_report.pdf",
+     "quote": "Legal Fees $15,000.00 $21,745.65"
+    },
+    {
+     "item": "Legal Fees line",
+     "amount": "$12,138.50 actual (budget $20,000)",
+     "period": "2023",
+     "payer": "Town of New Haven",
+     "source_url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/Combine.pdf",
+     "quote": "Legal Fees $20,000.00 $12,138.50 $20,000.00"
+    },
+    {
+     "item": "Energy Siting (old Solar Monitoring)",
+     "amount": "$0 actual (budget $2,000)",
+     "period": "2023",
+     "payer": "Town of New Haven",
+     "source_url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/Combine.pdf",
+     "quote": "Energy Siting (old Solar Monitoring) $2,000.00 $ - $2,000.00"
+    }
+   ],
+   "private_money": [],
+   "announced_value": [],
+   "who_paid_summary": "Published town-report lines show solar-specific monitoring/opposition spending of $7,456.08 (FY2018) and about $12,700 (2019); the town's general legal line was $9,302 to $21,746 in the years reviewed. Offsetting receipts: solar settlements of $26,500 (FY2018) and $25,000 (2019), plus an unexplained $40,000 'Litigation Settlement' in 2023. Anbaric paid town attorney fees per a 2019 meeting statement. Net cost is small and in some years negative.",
+   "not_published": [
+    {
+     "what": "Town report lines for 2015, 2016, 2017, 2020-2022 and the 2024-2025 General Fund detail (not retrieved: 2015 PDF failed to load, 2024 text lacked budget pages)",
+     "where_to_ask": "New Haven Town Clerk; annual reports"
+    },
+    {
+     "what": "Who paid the 2018/2019 solar settlements and the $40,000 in 2023, and what they settled",
+     "where_to_ask": "Selectboard minutes; Town Clerk"
+    },
+    {
+     "what": "Per-case legal invoices",
+     "where_to_ask": "Selectboard/Treasurer public records request"
+    }
+   ],
+   "sources": [
+    {
+     "title": "New Haven Annual Report 2014",
+     "outlet": "Town of New Haven",
+     "date": "2014",
+     "url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2014_final_Town_report_2.pdf"
+    },
+    {
+     "title": "Annual Report 2018",
+     "outlet": "Town of New Haven",
+     "date": "2018",
+     "url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2018_final_report.pdf"
+    },
+    {
+     "title": "Annual Report 2019",
+     "outlet": "Town of New Haven",
+     "date": "2019",
+     "url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/2019_town_report.pdf"
+    },
+    {
+     "title": "Annual Report 2023",
+     "outlet": "Town of New Haven",
+     "date": "2023",
+     "url": "https://www.newhavenvt.com/vertical/sites/%7B95C9AC24-F92E-457E-9A2F-56C2E251493B%7D/uploads/Combine.pdf"
+    }
+   ],
+   "kind": "Solar"
+  }
+ ]
+}

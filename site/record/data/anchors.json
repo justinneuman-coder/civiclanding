@@ -1,0 +1,2527 @@
+{
+ "generated": "2026-11-19",
+ "events": [
+  {
+   "state": "NY",
+   "ny_town_if_village": "Ledyard",
+   "population_source": "census",
+   "parent_company": null,
+   "warn_notice": true,
+   "site": "Wells College campus, Aurora",
+   "site_status": "for sale",
+   "site_status_detail": "Hiawatha Institute $12.5M deal fell through (June 2026); on about Oct 29, 2026 the college signed a $10M contract with developer Paul Warshauer, closing set for Feb 15, 2027, pending litigation by Hiawatha.",
+   "town_impact_stated": "",
+   "jobs_note": "141 of 165 employees per WARN notice; headline said 100+. Announcement date approximate (April 2024); closure began May 31, 2024.",
+   "stated_reason": "Trustees cited inadequate financial resources.",
+   "id": "ny-aurora-wells-college-2024",
+   "municipality": "Aurora",
+   "municipality_type": "village",
+   "county": "Cayuga",
+   "population_2020": 607,
+   "employer": "Wells College",
+   "sector": "college or school",
+   "event_type": "closure",
+   "announced_date": "2024-04-01",
+   "effective_date": "2024-12-31",
+   "jobs_lost": 141,
+   "sources": [
+    {
+     "title": "Wells College closure means 100 will lose jobs",
+     "outlet": "Finger Lakes 1",
+     "date": "2024-05-13",
+     "url": "https://www.fingerlakes1.com/2024/05/13/wells-college-closure-means-100-will-lose-jobs/"
+    },
+    {
+     "title": "Wikipedia, Aurora, Cayuga County, New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Aurora,_Cayuga_County,_New_York"
+    },
+    {
+     "title": "Wells College finds new buyer for historic campus",
+     "outlet": "WAMC",
+     "date": "2026-11-02",
+     "url": "https://www.wamc.org/2026-11-02/wells-college-finds-new-buyer-for-historic-campus"
+    }
+   ],
+   "lat": 42.7468,
+   "lon": -76.6994,
+   "verified": "yes",
+   "verification_note": "Confirmed: 141 of 165 employees per state WARN, layoffs May 31 to end of 2024, trustees cited inadequate finances. Village of Aurora is in the town of Ledyard; Wikipedia infobox figure of 13,026 is an error, 607 used.",
+   "ratio": 23.23,
+   "town_slug": "ny-aurora",
+   "rank": 1
+  },
+  {
+   "id": "me-burnham-pride-manufacturing-lincoln-logs-2026",
+   "state": "ME",
+   "municipality": "Burnham",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Waldo",
+   "population_2020": 1096,
+   "population_source": "census",
+   "employer": "Pride Manufacturing (gathr Outdoors; maker of Lincoln Logs, golf tees, cigar tips)",
+   "parent_company": "gathr Outdoors",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2026-01-13",
+   "effective_date": "2026-04-14",
+   "jobs_lost": 115,
+   "jobs_note": "115 per Mainebiz and the WARN mirror (effective date shown there is 2026-01-13, the notice date). Closure expected 'in April'; exact day not given, 2026-04-30 is a placeholder for the month.",
+   "stated_reason": "Per news reports cited by Mainebiz, loss of a cigar-tip contract; plant also contract-made Lincoln Logs for Basic Fun.",
+   "warn_notice": true,
+   "site": "10 N. Main St., Burnham, east of I-95",
+   "site_status": "unknown",
+   "site_status_detail": "No report on the building's fate found; Lincoln Logs to be made elsewhere (Press Herald, 2026-01-16).",
+   "town_impact_stated": "None in the source.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Maine-based wood products firm to close this spring",
+     "outlet": "Bangor Daily News",
+     "date": "2026-01-15",
+     "url": "https://www.bangordailynews.com/2026/01/15/midcoast/midcoast-business/burnham-maine-pride-manufacturing-closing-lincoln-logs"
+    },
+    {
+     "title": "Maine maker of Lincoln Logs is closing its doors",
+     "outlet": "Press Herald",
+     "date": "2026-01-16",
+     "url": "https://www.pressherald.com/2026/01/16/maine-maker-of-lincoln-logs-is-closing-its-doors/"
+    },
+    {
+     "title": "Burnham, Maine",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Burnham,_Maine"
+    },
+    {
+     "title": "Waldo County maker of Lincoln Logs will close plant, cut 115 jobs",
+     "outlet": "Mainebiz",
+     "date": "2026-01",
+     "url": "https://mainebiz.biz/article/manufacturing/"
+    },
+    {
+     "title": "Maine WARN notices (mirror)",
+     "outlet": "layoff-alert.pages.dev",
+     "date": "2026",
+     "url": "https://layoff-alert.pages.dev/state/ME"
+    }
+   ],
+   "lat": 44.72167,
+   "lon": -69.36806,
+   "verified": "partly",
+   "verification_note": "Population corrected from about 1,000 to 1,096. Closure confirmed as announced Jan 2026 for 115 jobs (BDN, Press Herald), with BDN giving April 14 as the shutdown date (not April 30) and Press Herald describing equipment being moved out. No source found, after many searches, that reports the plant actually closed; it is announced and scheduled, not confirmed as done. Stated reason varies: cigar-tip contract (Maine Wire), customer demand shift (company lawyer), tariffs (Basic Fun).",
+   "ratio": 10.49,
+   "town_slug": "me-burnham",
+   "rank": 2
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "Fort Ann",
+   "population_source": "census",
+   "parent_company": "NYS DOCCS",
+   "warn_notice": false,
+   "site_status": "vacant",
+   "site_status_detail": "State-owned; DOCCS began decommissioning after the Nov 6, 2024 closure and no reuse plan had been released; land in a forest preserve county may need a constitutional amendment to be sold or leased.",
+   "town_impact_stated": "Whitehall chamber president: little industry to absorb workers; local business owners say up to 20% of sales came from prison staff.",
+   "stated_reason": "Dramatic decline in prison population.",
+   "id": "ny-comstock-great-meadow-2024",
+   "municipality": "Fort Ann",
+   "municipality_type": "town",
+   "county": "Washington",
+   "population_2020": 5812,
+   "employer": "Great Meadow Correctional Facility",
+   "sector": "public institution",
+   "event_type": "closure",
+   "announced_date": "2024-07-18",
+   "effective_date": "2024-11-06",
+   "jobs_lost": 559,
+   "jobs_note": "Positions at site eliminated; DOCCS said all staff would be offered jobs at other state prisons, so net unemployment lower. Population given is approximate Town of Fort Ann (hamlet is unincorporated; verify).",
+   "site": "Great Meadow Correctional Facility, Comstock (hamlet in Town of Fort Ann)",
+   "sources": [
+    {
+     "title": "Washington County residents: closure of Great Meadow will be devastating",
+     "outlet": "WAMC",
+     "date": "2024-07-23",
+     "url": "https://www.wamc.org/news/2024-07-23/washington-county-residents-closure-of-great-meadow-correctional-facility-going-to-be-devastating"
+    },
+    {
+     "title": "Bordering the Adirondack Park, Comstock acreage could be added to the forest preserve",
+     "outlet": "Adirondack Explorer",
+     "date": "2024",
+     "url": "https://www.adirondackexplorer.org/?p=308109"
+    },
+    {
+     "title": "Fort Ann",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Fort_Ann,_New_York"
+    }
+   ],
+   "lat": 43.4644,
+   "lon": -73.5386,
+   "verified": "yes",
+   "verification_note": "WAMC: about 559 employees, closure Nov 6, 2024, all offered jobs at other facilities, so net job losses are transfers. Town of Fort Ann pop 5,812, which includes incarcerated people. Coordinates are town centroid, not the prison.",
+   "ratio": 9.62,
+   "town_slug": "ny-fort-ann",
+   "rank": 3
+  },
+  {
+   "id": "nh-colebrook-american-performance-polymers-2022",
+   "state": "NH",
+   "municipality": "Colebrook",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Coos",
+   "population_2020": 2084,
+   "population_source": "census",
+   "employer": "American Performance Polymers LLC",
+   "parent_company": null,
+   "sector": "manufacturing",
+   "event_type": "permanent layoff",
+   "announced_date": "2022-06-28",
+   "effective_date": "2022-08-31",
+   "jobs_lost": 170,
+   "jobs_note": "NHPR: most of 180 employees laid off, about 170, furloughed in June and terminated in late August 2022; a skeleton crew continued making gloves. WARN aggregator lists effective date 2022-06-28 with no count.",
+   "stated_reason": "Cheaper imported nitrile gloves from Asia; CEO Rich Renehan said no sales resulted despite $35M in Defense Production Act funding to expand.",
+   "warn_notice": true,
+   "site": "Glove plant, Colebrook",
+   "site_status": "still partly operating",
+   "site_status_detail": "Skeleton crew continued filling existing contracts as of Sept 2022; current status not checked.",
+   "town_impact_stated": "Article gives little town detail; describes state rapid response, a job fair with 20 employers, retraining funds.",
+   "sources": [
+    {
+     "title": "$35 million in federal aid helps Colebrook glove maker expand but not avoid 170 layoffs",
+     "outlet": "NHPR",
+     "date": "2022-09-06",
+     "url": "https://www.nhpr.org/nh-news/2022-09-06/35-million-in-federal-aid-helps-colebrook-glove-maker-expand-but-not-avoid-170-layoffs"
+    },
+    {
+     "title": "New Hampshire WARN Notices (aggregator)",
+     "outlet": "layoff-alert.pages.dev",
+     "date": "2025",
+     "url": "https://layoff-alert.pages.dev/state/NH"
+    },
+    {
+     "title": "Wikipedia, Colebrook, New Hampshire",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Colebrook,_New_Hampshire"
+    }
+   ],
+   "lat": 44.8944,
+   "lon": -71.4139,
+   "verified": "partly",
+   "verification_note": "A search showed the headline of 170 layoffs, also carried by NHBR. Site status not updated; no 2025 or 2026 news found. Colebrook 2020 pop 2,084 (Wikipedia; recalled value 2,087).",
+   "ratio": 8.16,
+   "town_slug": "nh-colebrook",
+   "rank": 4
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "Wayland",
+   "population_source": "census",
+   "parent_company": "HNI Corporation",
+   "warn_notice": true,
+   "site": "Gunlocke plant, Wayland (dates to 1902)",
+   "site_status": "still partly operating",
+   "site_status_detail": "Production shifting to other plants during 2026; closure 2027.",
+   "town_impact_stated": "FingerLakes1: factory that 'anchored Wayland's economy for more than a century.'",
+   "jobs_note": "WARN listing via LaborCurrent shows 123 (Wayland, 2026-03-05); news says about 135. Closure in 2027; effective date approximate.",
+   "stated_reason": "Consolidation of production; HNI expects savings up to $8M a year.",
+   "id": "ny-wayland-hni-gunlocke-2026",
+   "municipality": "Wayland",
+   "municipality_type": "village",
+   "county": "Steuben",
+   "population_2020": 1680,
+   "employer": "Gunlocke (HNI Workplace Furnishings)",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2026-01-08",
+   "effective_date": "2027-12-31",
+   "jobs_lost": 135,
+   "sources": [
+    {
+     "title": "Gunlocke plant in Wayland closing, 135 jobs lost",
+     "outlet": "FingerLakes1",
+     "date": "2026-01-10",
+     "url": "https://www.fingerlakes1.com/2026/01/10/gunlocke-plant-in-wayland-closing-135-jobs-lost/"
+    },
+    {
+     "title": "WARN listing Steuben County",
+     "outlet": "LaborCurrent",
+     "date": "2026",
+     "url": "https://laborcurrent.com/layoffs/new-york/county/steuben"
+    },
+    {
+     "title": "Wikipedia, Wayland (village), New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Wayland_(village),_New_York"
+    }
+   ],
+   "lat": 42.5681,
+   "lon": -77.5919,
+   "verified": "yes",
+   "verification_note": "FingerLakes1 confirms about 135 jobs, production moving to other plants in 2026, plant closing 2027, up to $8M annual savings. Village of Wayland (pop 1,680) is in the Town of Wayland (3,733); WARN 123 not checked.",
+   "ratio": 8.04,
+   "town_slug": "ny-wayland",
+   "rank": 5
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "Moreau",
+   "population_source": "census",
+   "parent_company": "Essity Professional Hygiene North America",
+   "warn_notice": true,
+   "site_status": "unknown",
+   "site_status_detail": "",
+   "town_impact_stated": "",
+   "stated_reason": "Consolidating North American operations to drive Tork growth.",
+   "id": "ny-south-glens-falls-essity-2023",
+   "municipality": "South Glens Falls",
+   "municipality_type": "village",
+   "county": "Saratoga",
+   "population_2020": 3744,
+   "employer": "Essity tissue mill (South Glens Falls)",
+   "sector": "paper mill",
+   "event_type": "closure",
+   "announced_date": "2023-07-20",
+   "effective_date": "2023-10-20",
+   "jobs_lost": 300,
+   "jobs_note": "About 300 employees across three NY sites (mill, Saratoga Springs warehouse, Greenwich converting); per-site split not stated. Spectrum: 208 at Saratoga County facilities. Mill layoffs began about Oct 20, 2023.",
+   "site": "South Glens Falls mill",
+   "sources": [
+    {
+     "title": "Essity closes South Glens Falls mill, will end local operations",
+     "outlet": "Glens Falls Chronicle",
+     "date": "2023-07",
+     "url": "https://www.glensfallschronicle.com/?p=62135"
+    },
+    {
+     "title": "Essity New York production operation closures",
+     "outlet": "Spectrum News",
+     "date": "2023-07-20",
+     "url": "https://spectrumlocalnews.com/nys/capital-region/business/2023/07/20/essity-new-york-production-operation-closures"
+    },
+    {
+     "title": "South Glens Falls",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/South_Glens_Falls,_New_York"
+    },
+    {
+     "title": "Essity closes mill (Recycling Today)",
+     "outlet": "Recycling Today",
+     "date": "2023-07",
+     "url": "https://www.recyclingtoday.com/news/essity-closes-paper-mill-south-glens-falls-new-york"
+    }
+   ],
+   "lat": 43.2992,
+   "lon": -73.6354,
+   "verified": "partly",
+   "verification_note": "Closure confirmed (immediate closure announced July 20, 2023; layoffs from about Oct 20) but the 300 jobs cover three NY sites and no mill-only figure was found; village pop corrected to 3,744. If the mill share is under about 19 jobs it would fall below threshold, which seems unlikely. Site fate not found.",
+   "ratio": 8.01,
+   "town_slug": "ny-south-glens-falls",
+   "rank": 6
+  },
+  {
+   "id": "vt-enosburg-falls-franklin-foods-2026",
+   "state": "VT",
+   "municipality": "Enosburg Falls",
+   "municipality_type": "village",
+   "ny_town_if_village": null,
+   "county": "Franklin",
+   "population_2020": 1356,
+   "population_source": "census",
+   "employer": "Franklin Foods (cream cheese plant)",
+   "parent_company": "Hochland SE (German owner since 2017; name not, WCAX says 'a German company')",
+   "sector": "food processing",
+   "event_type": "closure",
+   "announced_date": "2026-06-09",
+   "effective_date": "2026-07-31",
+   "jobs_lost": 99,
+   "jobs_note": "WARN listing 99 (notice 2026-05-28); WCAX and Seven Days say about 100. Most jobs cut in July 2026 (effective date approximate).",
+   "stated_reason": "Not stated; German owner ending Vermont operations.",
+   "warn_notice": true,
+   "site": "Enosburg Falls cream cheese plant",
+   "site_status": "reused",
+   "site_status_detail": "Franklin County Cheese Co. Reported moving into and reopening the plant in fall 2026 as a smaller operation.",
+   "town_impact_stated": "Local business leaders: 'a big economic blow to the town.'",
+   "sources": [
+    {
+     "title": "Franklin Foods to close Enosburg Falls plant, cut 100 jobs",
+     "outlet": "WCAX",
+     "date": "2026-06-09",
+     "url": "https://www.wcax.com/2026/06/09/franklin-foods-close-enosburg-falls-plant-cut-100-jobs/"
+    },
+    {
+     "title": "The closures of four dairy plants lead to worry in Vermont",
+     "outlet": "Seven Days",
+     "date": "2026-08",
+     "url": "https://www.sevendaysvt.com/food-drink/agriculture/the-closures-of-four-dairy-plants-lead-to-worry-in-vermont/"
+    },
+    {
+     "title": "Enosburg Falls, Vermont",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Enosburg_Falls,_Vermont"
+    }
+   ],
+   "lat": 44.90833,
+   "lon": -72.8025,
+   "verified": "partly",
+   "verification_note": "Plant is in Enosburg Falls village; population changed to the village 2020 figure 1,356 (town of Enosburgh is 2,810).",
+   "ratio": 7.3,
+   "town_slug": "vt-enosburg-falls",
+   "rank": 7
+  },
+  {
+   "id": "vt-plainfield-goddard-college-2024",
+   "state": "VT",
+   "municipality": "Plainfield",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Washington",
+   "population_2020": 1236,
+   "population_source": "census",
+   "employer": "Goddard College",
+   "parent_company": null,
+   "sector": "college or school",
+   "event_type": "closure",
+   "announced_date": "2024-04-09",
+   "effective_date": "2024-08-15",
+   "jobs_lost": 90,
+   "jobs_note": "Roughly 90 per President Dan Hocoy. Effective date approximate: closes after final summer semester, mid-August.",
+   "stated_reason": "'Significant and persistent decline in enrollment' and 'financial insolvency'; enrollment fell from 1,900 in the early 1970s to 220.",
+   "warn_notice": false,
+   "site": "117-acre campus, Plainfield",
+   "site_status": "reused",
+   "site_status_detail": "Execusuite LLC bought the campus after the 2024 closure; nonprofit Creative Campus at Goddard runs an arts hub with rentals, events and a restaurant; housing planned (VTDigger, 2025-10-06).",
+   "town_impact_stated": "Closure eliminates about 90 jobs in the town; Gov. Phil Scott called it 'concerning' for the school and the broader community.",
+   "sources": [
+    {
+     "title": "Nonprofit seeks to rejuvenate Goddard campus as arts hub",
+     "outlet": "VTDigger",
+     "date": "2025-10-06",
+     "url": "https://vtdigger.org/2025/10/06/nonprofit-seeks-to-rejuvenate-goddard-campus-as-arts-hub/"
+    },
+    {
+     "title": "Plainfield, Vermont",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Plainfield,_Vermont"
+    },
+    {
+     "title": "Facing financial insolvency, Goddard College to close after 86 years",
+     "outlet": "VTDigger",
+     "date": "2024-04-09",
+     "url": "https://vtdigger.org/2024/04/09/facing-financial-insolvency-goddard-college-to-close-after-86-years/"
+    }
+   ],
+   "lat": 44.24722,
+   "lon": -72.39361,
+   "verified": "partly",
+   "verification_note": "Population corrected from 1,257 to 1,236. Closure in 2024 and later sale confirmed by VTDigger (2025-10-06).",
+   "ratio": 7.28,
+   "town_slug": "vt-plainfield",
+   "rank": 8
+  },
+  {
+   "id": "ny-liberty-frito-lay-2025",
+   "state": "NY",
+   "municipality": "Liberty",
+   "municipality_type": "village",
+   "ny_town_if_village": "Liberty",
+   "county": "Sullivan",
+   "population_2020": 4700,
+   "population_source": "census",
+   "employer": "Frito-Lay (PopCorners plant)",
+   "parent_company": "PepsiCo",
+   "sector": "food processing",
+   "event_type": "closure",
+   "announced_date": "2025-02-21",
+   "effective_date": "2025-05-21",
+   "jobs_lost": 287,
+   "jobs_note": "WARN notice per Mid-Hudson business journal: all 287 workers terminated by June 6, 2025, layoffs begin May 21; Spectrum metadata says 288.",
+   "stated_reason": "Slower PopCorners growth and industry-wide slowdown made long-term viability hard, per PepsiCo.",
+   "warn_notice": true,
+   "site": "89 Mill Street, Liberty",
+   "site_status": "unknown",
+   "site_status_detail": "Building's future not stated in coverage as of March 2025; county and village said they would work with PepsiCo.",
+   "town_impact_stated": "Plant employed Sullivan County residents for over two decades; supervisor Frank DeMayo working with county on re-employment.",
+   "sources": [
+    {
+     "title": "Liberty Frito-Lay PepsiCo plant closure",
+     "outlet": "Spectrum News",
+     "date": "2025-02-21",
+     "url": "https://spectrumlocalnews.com/nys/hudson-valley/news/2025/02/21/liberty-frito-lay-pepsico-plant-closure"
+    },
+    {
+     "title": "PepsiCo shutters Sullivan County PopCorners plant",
+     "outlet": "Hudson Valley business journal (rcbizjournal)",
+     "date": "2025-03-09",
+     "url": "https://rcbizjournal.com/2025/03/09/upstate-update-kingstons-senate-house-secures-preservation-grants-pepsico-shutters-sullivan-county-popcorners-plant-housing-options-considered-for-kingston-business-park/"
+    },
+    {
+     "title": "Liberty village",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Liberty_(village),_New_York"
+    }
+   ],
+   "lat": 41.7978,
+   "lon": -74.7428,
+   "verified": "yes",
+   "verification_note": "Plant is at 89 Mill St in the Village of Liberty (pop 4,700), so village used, not town. WARN count 287; layoffs began May 21, 2025, ending June 6.",
+   "ratio": 6.11,
+   "town_slug": "ny-liberty",
+   "rank": 9
+  },
+  {
+   "id": "ma-ayer-nashoba-valley-medical-2024",
+   "state": "MA",
+   "municipality": "Ayer",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Middlesex",
+   "population_2020": 8479,
+   "population_source": "census",
+   "employer": "Nashoba Valley Medical Center",
+   "parent_company": "Steward Health Care",
+   "sector": "hospital or health",
+   "event_type": "closure",
+   "announced_date": "2024-08-01",
+   "effective_date": "2024-08-31",
+   "jobs_lost": 490,
+   "jobs_note": "WARN notice per Healthcare Dive; Carney Hospital (Boston) closed same day and is excluded as a large city.",
+   "stated_reason": "Losing money, low patient volumes, no qualified bids in bankruptcy sale process, per Steward.",
+   "warn_notice": true,
+   "site": "200 Groton Road, Ayer",
+   "site_status": "vacant",
+   "site_status_detail": "Per Boston Globe 2026-08-10, main hospital building was vacant as of July 2026 and owned by Apollo; parts of campus sold and used as a nursing home and doctors' offices; no operator identified.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Steward to lay off 1,243 Massachusetts employees amid hospital closures",
+     "outlet": "Healthcare Dive",
+     "date": "2024-08",
+     "url": "https://www.healthcaredive.com/news/steward-layoffs-bankruptcy-massachusetts-hospitals-close-carney-hospital-nashoba/723302/"
+    },
+    {
+     "title": "What happens when a community loses its hospital?",
+     "outlet": "Boston Globe",
+     "date": "2026-08-10",
+     "url": "https://www.bostonglobe.com/2026/08/10/opinion/nashoba-valley-medical-center-closure/"
+    },
+    {
+     "title": "Wikipedia: Ayer",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Ayer,_Massachusetts"
+    }
+   ],
+   "lat": 42.5612,
+   "lon": -71.5903,
+   "verified": "yes",
+   "verification_note": "Confirmed 490 layoffs at Nashoba and Aug 31 2024 closure (Healthcare Dive, Boston Globe 2026-08-10). Population corrected from 8,621 to 8,479; Wikipedia gave no coordinates so lat/lon is approximate. Permanence not stated in the Healthcare Dive piece but Globe confirms closed and building empty.",
+   "ratio": 5.78,
+   "town_slug": "ma-ayer",
+   "rank": 10
+  },
+  {
+   "id": "me-jay-pixelle-androscoggin-mill-2023",
+   "state": "ME",
+   "municipality": "Jay",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Franklin",
+   "population_2020": 4620,
+   "population_source": "census",
+   "employer": "Pixelle Specialty Solutions, Androscoggin Mill",
+   "parent_company": "Pixelle Specialty Solutions LLC",
+   "sector": "paper mill",
+   "event_type": "closure",
+   "announced_date": "2022-09-20",
+   "effective_date": "2023-03-09",
+   "jobs_lost": 230,
+   "jobs_note": "About 230 per both articles; WARN mirror lists 230 effective 2022-09-30. Closure originally planned for Q1 2023/late April, moved up to March 6-9, 2023.",
+   "stated_reason": "CEO Timothy Hess: 'Economic forces beyond our control have combined to make profitable operations at the mill unsustainable'; later 'no longer economically feasible' after the 2020 digester explosion destroyed two pulp digesters.",
+   "warn_notice": true,
+   "site": "Androscoggin Mill, Jay",
+   "site_status": "sold",
+   "site_status_detail": "Pixelle sold the 1,000-acre site to JGT2 Redevelopment LLC (New Mill Capital, Infinity Asset Solutions, Camjay); equipment auction scheduled May 7-10 (year not stated, likely 2024); site to be offered to tenants (Mainebiz).",
+   "town_impact_stated": "Published articles give regional impact only (mill supplied about 23% of Maine's pulp market before the digester loss; logging and trucking firms affected); no Jay tax figures.",
+   "people": [
+    "Timothy Hess, Pixelle president and CEO",
+    "Gov. Janet Mills",
+    "Laura Fortman, state labor commissioner"
+   ],
+   "sources": [
+    {
+     "title": "Former paper mill in Jay sold, now heads to auction and potential property development",
+     "outlet": "Mainebiz",
+     "date": "2024",
+     "url": "https://mainebiz.biz/article/former-paper-mill-in-jay-sold-now-heads-to-auction-and-potential-property-development/"
+    },
+    {
+     "title": "Jay, Maine",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Jay,_Maine"
+    },
+    {
+     "title": "Pixelle paper mill in Jay to close, affecting 230 workers",
+     "outlet": "Mainebiz",
+     "date": "2022-09",
+     "url": "https://mainebiz.biz/article/pixelle-paper-mill-in-jay-to-close-affecting-230-workers/"
+    },
+    {
+     "title": "Jay mill to close in March",
+     "outlet": "Bangor Daily News",
+     "date": "2023-02-23",
+     "url": "https://www.bangordailynews.com/2023/02/23/news/jay-mill-close-march/"
+    },
+    {
+     "title": "Maine WARN notices (mirror)",
+     "outlet": "layoff-alert.pages.dev",
+     "date": "2026",
+     "url": "https://layoff-alert.pages.dev/state/ME"
+    }
+   ],
+   "lat": 44.52333,
+   "lon": -70.21611,
+   "verified": "partly",
+   "verification_note": "Population corrected from 4,607 to 4,620. Mill sold and equipment auctioned (Mainebiz); that article gives no year, and a PaperAge item dated 2024-01-11 suggests the sale was January 2024.",
+   "ratio": 4.98,
+   "town_slug": "me-jay",
+   "rank": 11
+  },
+  {
+   "id": "vt-putney-soundview-paper-2024",
+   "state": "VT",
+   "municipality": "Putney",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Windham",
+   "population_2020": 2617,
+   "population_source": "census",
+   "employer": "Putney Paper (Soundview Vermont Holdings LLC)",
+   "parent_company": "Soundview Vermont Holdings LLC (New Jersey-based); VTDigger names no higher parent",
+   "sector": "paper mill",
+   "event_type": "closure",
+   "announced_date": "2024-01-16",
+   "effective_date": "2024-01-16",
+   "jobs_lost": 127,
+   "jobs_note": "127 per VT DOL and VTDigger. Split: about 50 mill / 80 converting per 2017 testimony; PaperAge (Jan 2024) says 46 remained at converting until Mar 31, implying about 81 at mill (inferred, not stated). Papermaking ended immediately; converting wound down by end of Q1 2024.",
+   "stated_reason": "Company cited rising energy costs, 'too insurmountable to sustain operations' (CEO Rob Baron).",
+   "warn_notice": true,
+   "site": "Mill Street (Eagle Mill, built 1869), Putney; converting facility on Kathan Meadow Road",
+   "site_status": "unknown",
+   "site_status_detail": "No sale or reuse reported as of Jan 2024; Soundview said it would keep paying property taxes and that a sale 'wouldn't work' (VTDigger, 2024-01-22). Later status not found.",
+   "town_impact_stated": "Mill assessed at $1.12 million on the 2023 Grand List, plus other parcels adding $128,000 to the tax base (VTDigger).",
+   "sources": [
+    {
+     "title": "Putney Paper closing mill",
+     "outlet": "PaperAge",
+     "date": "2024-01-16",
+     "url": "https://www.paperage.com/2024news/01-16-2024putney-paper-closing-mill.html"
+    },
+    {
+     "title": "Brian Gauthier testimony to House Natural Resources, H.211",
+     "outlet": "Vermont Legislature",
+     "date": "2017-04-12",
+     "url": "https://legislature.vermont.gov/Documents/2018/WorkGroups/House Natural/Bills/H.211/H.211~Brian Gauthier~Copy of Testimony~4-12-2017.pdf"
+    },
+    {
+     "title": "Once touted as the world's best-known small town, Putney faces a question of identity",
+     "outlet": "VTDigger",
+     "date": "2024-01-22",
+     "url": "https://vtdigger.org/2024/01/22/once-touted-as-the-worlds-best-known-small-town-putney-faces-a-question-of-identity/"
+    },
+    {
+     "title": "Putney, Vermont",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Putney,_Vermont"
+    },
+    {
+     "title": "Putney paper mill shuts down, eliminating jobs for 127 workers",
+     "outlet": "VTDigger",
+     "date": "2024-01-17",
+     "url": "https://vtdigger.org/2024/01/17/putney-paper-mill-shuts-down-eliminating-jobs-for-127-workers/"
+    },
+    {
+     "title": "VT DOL release on Putney Paper Mill (WARN 127, notice Jan 16, 2024)",
+     "outlet": "Vermont Department of Labor",
+     "date": "2024-01-17",
+     "url": "https://labor.vermont.gov/node/4601"
+    }
+   ],
+   "lat": 42.9742,
+   "lon": -72.5236,
+   "verified": "yes",
+   "verification_note": "Confirmed in VTDigger and PaperAge: papermaking stopped Jan 16 2024, 127 jobs, converting wind-down to end of Q1 2024. Converting plant on Kathan Meadow Road is placed in Putney by 2017 legislative testimony ('one mile apart' from the Main Street mill) but no published source gives a street address or states the town outright, so Dummerston is not ruled out; coordinates are Putney town. Job split: 2017 testimony 50 mill / 80 converting; PaperAge says 46 remained at converting to Mar 31 (implying ~81 at mill, not stated).",
+   "ratio": 4.85,
+   "town_slug": "vt-putney",
+   "rank": 12
+  },
+  {
+   "id": "ny-ilion-remarms-2023",
+   "state": "NY",
+   "municipality": "Ilion",
+   "municipality_type": "village",
+   "ny_town_if_village": "German Flatts",
+   "county": "Herkimer",
+   "population_2020": 7646,
+   "population_source": "census",
+   "employer": "RemArms LLC (Remington Arms)",
+   "parent_company": "RemArms",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2023-11-30",
+   "effective_date": "2024-03-04",
+   "jobs_lost": 309,
+   "jobs_note": "Closure and separations Mar 4-18, 2024 per notice; moved to Georgia.",
+   "stated_reason": "Consolidating firearms manufacturing in a state friendlier to the industry; cost of maintaining very old buildings (CEO Ken D'Arcy).",
+   "warn_notice": true,
+   "site": "14 Hoefler Avenue, Ilion",
+   "site_status": "sold",
+   "site_status_detail": "Turin Management bought the 32-acre site for $2.1 million in June 2025; a 200 MW data center is proposed (not approved) as of May 2026, with a Brownfield Cleanup Program application pending.",
+   "town_impact_stated": "",
+   "sources": [
+    {
+     "title": "Remington Arms to shutter Ilion plant, cutting more than 300 jobs",
+     "outlet": "CNY Business Journal",
+     "date": "2023-12",
+     "url": "https://cnybj.com/remington-arms-to-shutter-ilion-plant-cutting-more-than-300-jobs/amp"
+    },
+    {
+     "title": "Ilion's massive Remington Arms building has sold",
+     "outlet": "WIBX",
+     "date": "2024-12-19",
+     "url": "https://wibx950.com/ilions-massive-remington-arms-building-has-sold/"
+    },
+    {
+     "title": "Data Centers Planned for Remington's Legendary Factory Site",
+     "outlet": "American Rifleman",
+     "date": "2026-05-24",
+     "url": "https://www.americanrifleman.org/content/data-centers-planned-for-remington-s-legendary-factory-site/"
+    },
+    {
+     "title": "Ilion village",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Ilion,_New_York"
+    }
+   ],
+   "lat": 43.017,
+   "lon": -75.05,
+   "verified": "yes",
+   "verification_note": "Closure on March 4, 2024 confirmed (WIBX). Site sale to Turin confirmed.",
+   "ratio": 4.04,
+   "town_slug": "ny-ilion",
+   "rank": 13
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "East Bloomfield",
+   "population_source": "census",
+   "parent_company": "Oben Group",
+   "warn_notice": true,
+   "site": "Terphane plant, 2754 West Park Drive, Bloomfield",
+   "site_status": "unknown",
+   "site_status_detail": "",
+   "town_impact_stated": "",
+   "jobs_note": "49 of 57 employees; WARN notice dated Mar 29, 2025, layoffs June 30 to Oct 31, 2025. Earlier jobs_note year was inferred; now sourced.",
+   "stated_reason": "Relocating business operations.",
+   "id": "ny-bloomfield-terphane-2025",
+   "municipality": "Bloomfield",
+   "municipality_type": "village",
+   "county": "Ontario",
+   "population_2020": 1277,
+   "employer": "Terphane LLC",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2025-03-29",
+   "effective_date": "2025-06-30",
+   "jobs_lost": 49,
+   "sources": [
+    {
+     "title": "Report: Ontario County manufacturer to close",
+     "outlet": "Finger Lakes Daily News",
+     "date": "undated",
+     "url": "https://www.fingerlakesdailynews.com/local/ontario-seneca-wayne/report-ontario-county-manufacturer-to-close/"
+    },
+    {
+     "title": "Wikipedia, Bloomfield, New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Bloomfield,_New_York"
+    },
+    {
+     "title": "Terphane Bloomfield NY layoffs (WARN record)",
+     "outlet": "layofftracker.us",
+     "date": "2025-06",
+     "url": "https://www.layofftracker.us/layoff-tracker/terphane-bloomfield-ny-jun-2025-layoffs/bbi1v4"
+    }
+   ],
+   "lat": 42.899,
+   "lon": -77.43,
+   "verified": "yes",
+   "verification_note": "Confirmed 49 layoffs, permanent closure, relocating business; dates from layofftracker.us WARN record (secondary). Village of Bloomfield is in the Town of East Bloomfield, pop 1,277. Effective date set to start of layoffs; final wave Oct 31, 2025.",
+   "ratio": 3.84,
+   "town_slug": "ny-bloomfield",
+   "rank": 14
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "Ellicott",
+   "population_source": "census",
+   "parent_company": null,
+   "warn_notice": false,
+   "site": "Serta Simmons manufacturing facility, Falconer",
+   "site_status": "unknown",
+   "site_status_detail": "As of Sept 2025 the county IDA said it would work with Serta to market the facility; no sale found.",
+   "town_impact_stated": "",
+   "jobs_note": "'Upwards of 80' per Sen. Borrello; effective date not stated.",
+   "stated_reason": "National reorganization per senator; no company statement in source.",
+   "id": "ny-falconer-serta-simmons-2025",
+   "municipality": "Falconer",
+   "municipality_type": "village",
+   "county": "Chautauqua",
+   "population_2020": 2269,
+   "employer": "Serta Simmons Bedding",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2025-09-05",
+   "effective_date": null,
+   "jobs_lost": 80,
+   "sources": [
+    {
+     "title": "Statement by Senator Borrello on Serta Simmons closing its Falconer facility",
+     "outlet": "NY State Senate",
+     "date": "2025-09-05",
+     "url": "https://www.nysenate.gov/newsroom/press-releases/2025/george-m-borrello/statement-senator-george-borrello-serta-simmons"
+    },
+    {
+     "title": "Wikipedia, Falconer, New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Falconer,_New_York"
+    },
+    {
+     "title": "Post-Journal: we are so disheartened",
+     "outlet": "Post-Journal",
+     "date": "2025-09",
+     "url": "https://www.post-journal.com/news/top-stories/2025/09/we-are-so-disheartened"
+    }
+   ],
+   "lat": 42.1189,
+   "lon": -79.2002,
+   "verified": "partly",
+   "verification_note": "Closure confirmed in two sources but job count is only a senator estimate (\"upwards of 80\"); no state WARN notice and no effective date. Falconer village (Town of Ellicott) 2020 pop 2,269 per Wikipedia census table.",
+   "ratio": 3.53,
+   "town_slug": "ny-falconer",
+   "rank": 15
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "Ellicott",
+   "population_source": "census",
+   "parent_company": "Saint-Gobain",
+   "warn_notice": true,
+   "site": "SEFPRO/Monofrax plant, Falconer",
+   "site_status": "still partly operating",
+   "site_status_detail": "Plant continues its remaining product lines; AZS line production ends August 2026 (per July 2026 report).",
+   "town_impact_stated": "",
+   "jobs_note": "Ends AZS product line; facility keeps other lines. Permanence of layoffs not stated explicitly.",
+   "stated_reason": "Optimizing Monofrax refractories business by ending AZS production.",
+   "id": "ny-falconer-saint-gobain-monofrax-2026",
+   "municipality": "Falconer",
+   "municipality_type": "village",
+   "county": "Chautauqua",
+   "population_2020": 2269,
+   "employer": "Saint-Gobain Ceramics & Plastics (SEFPRO/Monofrax)",
+   "sector": "manufacturing",
+   "event_type": "partial closure",
+   "announced_date": "2026-07-07",
+   "effective_date": "2026-09-01",
+   "jobs_lost": 79,
+   "sources": [
+    {
+     "title": "Chautauqua County manufacturer to lay off 79 workers this fall",
+     "outlet": "Spectrum News 13",
+     "date": "2026-07-07",
+     "url": "https://spectrumlocalnews.com/nys/buffalo/news/2026/07/07/chautauqua-county-manufacturer-to-lay-off-79-workers-this-fall"
+    },
+    {
+     "title": "Wikipedia, Falconer, New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Falconer,_New_York"
+    }
+   ],
+   "lat": 42.1189,
+   "lon": -79.2002,
+   "verified": "partly",
+   "verification_note": "Confirmed 79 workers, layoffs effective Sept 1, 2026, AZS line ending; the article does not say permanent and the plant stays open.",
+   "ratio": 3.48,
+   "town_slug": "ny-falconer",
+   "rank": 16
+  },
+  {
+   "id": "ct-cheshire-macys-fulfillment-2026",
+   "state": "CT",
+   "municipality": "Cheshire",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "New Haven",
+   "population_2020": 28733,
+   "population_source": "census",
+   "employer": "Macy's fulfillment centers (475 Knotter Dr and 181 W. Johnson Ave)",
+   "parent_company": "Macy's Inc.",
+   "sector": "distribution or logistics",
+   "event_type": "closure",
+   "announced_date": "2026-01-15",
+   "effective_date": "2026-03-14",
+   "jobs_lost": 993,
+   "jobs_note": "Permanent eliminations at two Cheshire sites; the same announcement covered 57 more at South Windsor (about 1,050 combined).",
+   "stated_reason": "Macy's gave no specific reason; article ties it to store closures 'to improve profitability'.",
+   "warn_notice": true,
+   "site": "475 Knotter Drive and 181 W. Johnson Avenue, Cheshire",
+   "site_status": "unknown",
+   "site_status_detail": "Current status not confirmed.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Macy's to cut over 1,000 jobs in Connecticut fulfillment center closures",
+     "outlet": "SGB Online",
+     "date": "2026-01",
+     "url": "https://sgbonline.com/macys-to-cut-over-1000-jobs-in-connecticut-fulfillment-center-closures/"
+    },
+    {
+     "title": "Wikipedia: Cheshire",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Cheshire,_Connecticut"
+    }
+   ],
+   "lat": 41.51222,
+   "lon": -72.90361,
+   "verified": "yes",
+   "verification_note": "SGB (2026-01-15) confirms 993 permanent job eliminations at two Cheshire sites, Mar 14 to Aug 29 2026, plus 57 at South Windsor. Population corrected to 28,733.",
+   "ratio": 3.46,
+   "town_slug": "ct-cheshire",
+   "rank": 17
+  },
+  {
+   "id": "vt-georgia-perrigo-2026",
+   "state": "VT",
+   "municipality": "Georgia",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Franklin",
+   "population_2020": 4845,
+   "population_source": "census",
+   "employer": "Perrigo infant formula plant",
+   "parent_company": "Perrigo Company plc (Dublin)",
+   "sector": "food processing",
+   "event_type": "closure",
+   "announced_date": "2025-03-01",
+   "effective_date": "2026-06-30",
+   "jobs_lost": 161,
+   "jobs_note": "161 laid off in phase one (about 40% of workforce, announced May 5 2026; WARN listing shows 162 dated 2026-04-28); VTDigger says closure expected to affect roughly 420 in total. Seven Days says closure by end of 2027.",
+   "stated_reason": "Perrigo called the site 'not cost-effective,' citing aging infrastructure and evolving regulatory requirements.",
+   "warn_notice": true,
+   "site": "Georgia, VT infant formula plant (operated by Perrigo since 2010)",
+   "site_status": "still partly operating",
+   "site_status_detail": "Not re-verified.",
+   "town_impact_stated": "Rep. Carolyn Branagan: 'We're losing an excellent company (that) employs 400 people in my hometown.' Town described as about 5,000 people.",
+   "sources": [
+    {
+     "title": "Perrigo to lay off 161 as company heads toward Vermont site closure",
+     "outlet": "VTDigger",
+     "date": "2026-05-06",
+     "url": "https://vtdigger.org/2026/05/06/perrigo-to-lay-off-161-as-company-heads-toward-vermont-site-closure/"
+    },
+    {
+     "title": "The closures of four dairy plants lead to worry in Vermont",
+     "outlet": "Seven Days",
+     "date": "2026-08",
+     "url": "https://www.sevendaysvt.com/food-drink/agriculture/the-closures-of-four-dairy-plants-lead-to-worry-in-vermont/"
+    },
+    {
+     "title": "Georgia, Vermont",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Georgia,_Vermont"
+    }
+   ],
+   "lat": 44.7197,
+   "lon": -73.1294,
+   "verified": "partly",
+   "verification_note": "Population corrected from 4,622 to 4,845 (Wikipedia).",
+   "ratio": 3.32,
+   "town_slug": "vt-georgia",
+   "rank": 18
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "Westfield",
+   "population_source": "census",
+   "parent_company": null,
+   "warn_notice": true,
+   "site": "Absolut Care of Westfield, 26 Cass St",
+   "site_status": "vacant",
+   "site_status_detail": "Closed Oct 20, 2025 per state WARN; no reuse found.",
+   "town_impact_stated": "Wendel: county must determine capacity of other nursing homes to absorb residents.",
+   "jobs_note": "Announcement date approximate (late August 2025). Source does not state village vs town; village placement assumed, verify.",
+   "stated_reason": "County Executive Wendel: economics, low Medicaid reimbursement; possible landlord-tenant issue.",
+   "id": "ny-westfield-absolut-care-2025",
+   "municipality": "Westfield",
+   "municipality_type": "village",
+   "county": "Chautauqua",
+   "population_2020": 2993,
+   "employer": "Absolut Care of Westfield",
+   "sector": "hospital or health",
+   "event_type": "closure",
+   "announced_date": "2025-08-25",
+   "effective_date": "2025-10-20",
+   "jobs_lost": 93,
+   "sources": [
+    {
+     "title": "Absolut of Westfield closing affects 93 jobs",
+     "outlet": "WRFA-LP",
+     "date": "2025-09-11",
+     "url": "https://www.wrfalp.com/absolute-of-westfield-closing-affects-93-jobs/"
+    },
+    {
+     "title": "Wikipedia, Westfield (village), New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Westfield_(village),_New_York"
+    },
+    {
+     "title": "93 people to be laid off from Absolut Care in Westfield",
+     "outlet": "Post-Journal",
+     "date": "2025-09-13",
+     "url": "https://www.post-journal.com/news/community/2025/09/93-people-to-be-laid-off-from-absolut-care-in-westfield"
+    }
+   ],
+   "lat": 42.3219,
+   "lon": -79.5756,
+   "verified": "yes",
+   "verification_note": "Confirmed 93 jobs on state WARN, closing Oct 20, 2025 (Living Legends had estimated about 75). Wikipedia gives 2,993 in text and 2,910 in infobox; 2,993 used. Cass St address assumed inside the village; sources say only Westfield.",
+   "ratio": 3.11,
+   "town_slug": "ny-westfield",
+   "rank": 19
+  },
+  {
+   "id": "ma-paxton-anna-maria-college-2026",
+   "state": "MA",
+   "municipality": "Paxton",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Worcester",
+   "population_2020": 5004,
+   "population_source": "census",
+   "employer": "Anna Maria College",
+   "parent_company": null,
+   "sector": "college or school",
+   "event_type": "closure",
+   "announced_date": "2026-04-23",
+   "effective_date": "2026-06-30",
+   "jobs_lost": 150,
+   "jobs_note": "Layoffs June 22 to June 30 2026 per WARN, via Patch.",
+   "stated_reason": "Years of financial pressure, falling enrollment, $18.4M debt, per the college.",
+   "warn_notice": true,
+   "site": "50 Sunset Lane, Paxton",
+   "site_status": "for sale",
+   "site_status_detail": "Campus at 50 Sunset Lane listed for sale by Kelleher & Sadowsky Associates (Worcester Business Journal, 2026); no buyer named.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Anna Maria College closure",
+     "outlet": "Higher Ed Dive",
+     "date": "2026-04-24",
+     "url": "https://www.highereddive.com/news/anna-maria-college-massachusetts-closure/818492"
+    },
+    {
+     "title": "2 MA colleges announce nearly 350 layoffs amid closure decisions",
+     "outlet": "Patch",
+     "date": "2026-04",
+     "url": "https://patch.com/massachusetts/worcester/2-ma-colleges-announce-nearly-350-layoffs-amid-closure-decisions"
+    },
+    {
+     "title": "Anna Maria College campus to be sold",
+     "outlet": "Worcester Business Journal",
+     "date": "2026",
+     "url": "https://wbjournal.com/article/anna-maria-college-campus-to-be-sold/"
+    },
+    {
+     "title": "Wikipedia: Paxton",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Paxton,_Massachusetts"
+    }
+   ],
+   "lat": 42.31111,
+   "lon": -71.92861,
+   "verified": "yes",
+   "verification_note": "Patch confirms 150 layoffs June 22-30 per WARN; WBJ confirms campus closed in May 2026 and listed for sale. Population corrected from 5,018 to 5,004.",
+   "ratio": 3.0,
+   "town_slug": "ma-paxton",
+   "rank": 20
+  },
+  {
+   "id": "ct-deep-river-smith-wesson-2023",
+   "state": "CT",
+   "municipality": "Deep River",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Middlesex",
+   "population_2020": 4415,
+   "population_source": "census",
+   "employer": "Smith & Wesson Deep River facility",
+   "parent_company": "Smith & Wesson Brands",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2023-05-26",
+   "effective_date": "2024-12-31",
+   "jobs_lost": 129,
+   "jobs_note": "Phased layoffs from Aug 4, 2023; 71 leave in Dec 2024. Aggregator WARN listing shows 117.",
+   "stated_reason": "Not stated; part of the 2021 consolidation that moved HQ and jobs to Tennessee.",
+   "warn_notice": true,
+   "site": "12 Bridge St, Deep River",
+   "site_status": "unknown",
+   "site_status_detail": "Property sale status not found.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Smith & Wesson to close CT facility, lay off 129 workers",
+     "outlet": "Hartford Business Journal",
+     "date": "2023",
+     "url": "https://hartfordbusiness.com/article/smith-wesson-to-close-ct-facility-lay-off-129-workers/"
+    },
+    {
+     "title": "Wikipedia: Deep River",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Deep River,_Connecticut"
+    }
+   ],
+   "lat": 41.3675,
+   "lon": -72.46389,
+   "verified": "yes",
+   "verification_note": "Hartford Business Journal confirms 129 layoffs from Aug 4 2023 (71 in Dec 2024), facility closing Dec 31 2024 and shut for good. Population confirmed 4,415.",
+   "ratio": 2.92,
+   "town_slug": "ct-deep-river",
+   "rank": 21
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": null,
+   "population_source": "census",
+   "parent_company": "NYS DOCCS",
+   "warn_notice": false,
+   "site_status": "vacant",
+   "site_status_detail": "Closed 2022; a Watertown developer floated an affordable-housing plan in Sept 2023 with few details.",
+   "town_impact_stated": "Mayor Jeffrey Skelly called it 'devastating.'",
+   "stated_reason": "Prison population decline; savings.",
+   "id": "ny-ogdensburg-correctional-2021",
+   "municipality": "Ogdensburg",
+   "municipality_type": "city",
+   "county": "St. Lawrence",
+   "population_2020": 10064,
+   "employer": "Ogdensburg Correctional Facility",
+   "sector": "public institution",
+   "event_type": "closure",
+   "announced_date": "2021-11-08",
+   "effective_date": "2022-03-10",
+   "jobs_lost": 268,
+   "jobs_note": "WRVO says nearly 260. DOCCS said no layoffs anticipated, transfers offered.",
+   "sources": [
+    {
+     "title": "Ogdensburg Correctional Facility slated for closure",
+     "outlet": "North Country Now",
+     "date": "2021-11-08",
+     "url": "https://www.northcountrynow.com/news/ogdensburg-correctional-facility-slated-closure-0309324"
+    },
+    {
+     "title": "Advocates applaud NY prison closures but North Country leaders fear economic impact",
+     "outlet": "WRVO",
+     "date": "2021-11-12",
+     "url": "https://www.wrvo.org/regional-news/2021-11-12/advocates-applaud-ny-prison-closures-but-north-country-leaders-fear-economic-impact"
+    },
+    {
+     "title": "Developer shares plan to repurpose Ogdensburg prison and SLPC properties",
+     "outlet": "North Country Now",
+     "date": "2023-09-12",
+     "url": "https://www.northcountrynow.com/business/developer-shares-plan-repurpose-ogdensburg-prison-and-slpc-properties-details-limited"
+    },
+    {
+     "title": "Ogdensburg",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Ogdensburg,_New_York"
+    }
+   ],
+   "lat": 44.7,
+   "lon": -75.483,
+   "verified": "partly",
+   "verification_note": "Population corrected from 10,436 to 10,064. Closure and WRVO count of nearly 260 confirmed; 268 not confirmed, so use about 260. Current site status not verified.",
+   "ratio": 2.66,
+   "town_slug": "ny-ogdensburg",
+   "rank": 22
+  },
+  {
+   "id": "ny-plattsburgh-novabus-2023",
+   "state": "NY",
+   "municipality": "Plattsburgh",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Clinton",
+   "population_2020": 11886,
+   "population_source": "census",
+   "employer": "Nova Bus (US) Inc.",
+   "parent_company": "Volvo Group",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2023-06-21",
+   "effective_date": "2025-03-28",
+   "jobs_lost": 306,
+   "jobs_note": "WARN notice 2024-0019 lists 8 of 306 site employees in first wave, closure Oct 25 2024 to Mar 28 2025; news cited ~350 workers and an economist's estimate of ~1,000 total regional jobs. Later reused by Micro Bird (per Schumer release).",
+   "stated_reason": "Economic; consolidating on Quebec operations, continued US losses.",
+   "warn_notice": true,
+   "site": "260 Banker Rd, Plattsburgh",
+   "site_status": "reused",
+   "site_status_detail": "Micro Bird opened a bus plant at the former Nova Bus site on Banker Road; ribbon-cutting Sept 9, 2025, with 350 jobs planned over five years.",
+   "town_impact_stated": "Economist Colin Read: roughly a thousand-person job hit overall.",
+   "sources": [
+    {
+     "title": "WARN notice Nova Bus",
+     "outlet": "NYS DOL",
+     "date": "2024-07-22",
+     "url": "https://dol.ny.gov/warn-novabus-us-inc-region-north-country-date-posted-7222024-notice-date-7192024"
+    },
+    {
+     "title": "Employees and regional officials look to future after Nova Bus announces closure",
+     "outlet": "WAMC",
+     "date": "2023-06-22",
+     "url": "https://www.wamc.org/news/2023-06-22/employees-and-regional-officials-look-to-future-after-nova-bus-announces-closure-of-plattsburgh-manufacturing-plant"
+    },
+    {
+     "title": "Governor Hochul celebrates completion of Micro Bird's new facility",
+     "outlet": "NY Governor's Office",
+     "date": "2025-09-09",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-celebrates-completion-micro-birds-new-38-million-us-manufacturing-facility"
+    },
+    {
+     "title": "Plattsburgh town",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Plattsburgh_(town),_New_York"
+    }
+   ],
+   "lat": 44.688,
+   "lon": -73.496,
+   "verified": "yes",
+   "verification_note": "Closure confirmed in prior WARN/WAMC sources; reuse by Micro Bird confirmed in governor's Sept 9, 2025 release. Town of Plattsburgh pop 11,886. Jobs 306 is WARN site total; wider estimates are not firm.",
+   "ratio": 2.57,
+   "town_slug": "ny-plattsburgh",
+   "rank": 23
+  },
+  {
+   "id": "me-waterville-inland-hospital-2025",
+   "state": "ME",
+   "municipality": "Waterville",
+   "municipality_type": "city",
+   "ny_town_if_village": null,
+   "county": "Kennebec",
+   "population_2020": 15828,
+   "population_source": "census",
+   "employer": "Inland Hospital (Northern Light Health)",
+   "parent_company": "Northern Light Health",
+   "sector": "hospital or health",
+   "event_type": "closure",
+   "announced_date": "2025-03-13",
+   "effective_date": "2025-06-11",
+   "jobs_lost": 390,
+   "jobs_note": "309 full-time equivalents, about 390 total workers including part-time and per diem; about 150 had found jobs within Northern Light or were applying. WARN mirror lists 50 effective 2025-03-25 (a first tranche). Closing date is the scheduled date in the April 2025 article; last clinical day May 27.",
+   "stated_reason": "Northern Light: high operating costs, low reimbursement, recruiting difficulty; hospital lost over $56M in about 10 years and needed about $30M in upgrades.",
+   "warn_notice": true,
+   "site": "Inland Hospital campus, Kennedy Memorial Drive, Waterville (about 30 acres, owned by Inland)",
+   "site_status": "sold",
+   "site_status_detail": "Sold April 16 2026 to a company affiliated with King Weinstein (K-R-E Brokerage); 30-acre site had been listed at $2.7M; no plans stated (WABI).",
+   "town_impact_stated": "Waterville left without inpatient beds. Northern Light's Marie Vienneau said Inland served only about 13% of the city's population; MaineGeneral said Thayer Center ED can absorb about 10,000 annual visits.",
+   "people": [
+    "Marie Vienneau, senior VP and regional president, Northern Light Health",
+    "Randy Clark, Inland president"
+   ],
+   "sources": [
+    {
+     "title": "Northern Light Inland Hospital property sold",
+     "outlet": "WABI",
+     "date": "2026-04-16",
+     "url": "https://www.wabi.tv/2026/04/16/northern-light-inland-hospital-property-sold/"
+    },
+    {
+     "title": "Waterville, Maine",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Waterville,_Maine"
+    },
+    {
+     "title": "Waterville council, former mayor grill hospital officials about impending closure",
+     "outlet": "Central Maine (Morning Sentinel)",
+     "date": "2025-04-16",
+     "url": "https://www.centralmaine.com/2025/04/16/waterville-council-former-mayor-grill-hospital-officials-about-impending-closure"
+    },
+    {
+     "title": "Maine WARN notices (mirror)",
+     "outlet": "layoff-alert.pages.dev",
+     "date": "2026",
+     "url": "https://layoff-alert.pages.dev/state/ME"
+    }
+   ],
+   "lat": 44.5575,
+   "lon": -69.64306,
+   "verified": "partly",
+   "verification_note": "Population corrected from 16,688 to 15,828. Sale of the campus confirmed (WABI).",
+   "ratio": 2.46,
+   "town_slug": "me-waterville",
+   "rank": 24
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": null,
+   "population_source": "census",
+   "parent_company": "NYS DOCCS",
+   "warn_notice": false,
+   "site_status": "unknown",
+   "site_status_detail": "",
+   "town_impact_stated": "",
+   "stated_reason": "DOCCS review of 42 facilities.",
+   "id": "ny-malone-bare-hill-2025",
+   "municipality": "Malone",
+   "municipality_type": "town",
+   "county": "Franklin",
+   "population_2020": 12433,
+   "employer": "Bare Hill Correctional Facility",
+   "sector": "public institution",
+   "event_type": "closure",
+   "announced_date": "2025-11-18",
+   "effective_date": "2026-03-01",
+   "jobs_lost": 293,
+   "jobs_note": "WRVO: 293 staff, all offered jobs at other prisons; closure in March 2026, no day given (effective_date is a placeholder for the month). Whether it actually closed was not confirmed.",
+   "sources": [
+    {
+     "title": "Bare Hill prison in Malone to close as the North Country's prison landscape shrinks",
+     "outlet": "WRVO",
+     "date": "2025-11-18",
+     "url": "https://www.wrvo.org/2025-11-18/bare-hill-prison-in-malone-to-close-as-the-north-countrys-prison-landscape-shrinks"
+    },
+    {
+     "title": "Malone (town)",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Malone_(town),_New_York"
+    }
+   ],
+   "lat": 44.8489,
+   "lon": -74.2914,
+   "verified": "partly",
+   "verification_note": "Announcement and 293 staff confirmed (WRVO Nov 18, 2025); article says only 'in Malone'. Town of Malone pop 12,433 per Wikipedia text (infobox shows 5,400, inconsistent) and includes incarcerated people. Actual closure not confirmed.",
+   "ratio": 2.36,
+   "town_slug": "ny-malone",
+   "rank": 25
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": null,
+   "population_source": "census",
+   "parent_company": "NYS DOCCS",
+   "warn_notice": false,
+   "site_status": "vacant",
+   "site_status_detail": "Closed 2022; state began decommissioning in summer 2026 (power and water off, windows boarded); reuse needs a constitutional amendment, earliest vote 2029.",
+   "town_impact_stated": "Supervisor Tom Scozzafava: 'absolutely going to be an economic devastation for this community.'",
+   "stated_reason": "Prison population decline; state savings.",
+   "id": "ny-moriah-shock-2021",
+   "municipality": "Moriah",
+   "municipality_type": "town",
+   "county": "Essex",
+   "population_2020": 4716,
+   "employer": "Moriah Shock Incarceration Correctional Facility",
+   "sector": "public institution",
+   "event_type": "closure",
+   "announced_date": "2021-11-08",
+   "effective_date": "2022-03-10",
+   "jobs_lost": 107,
+   "jobs_note": "Staff counts 'in the area'; no layoffs anticipated, transfers offered. Effective date approximate (90 days).",
+   "sources": [
+    {
+     "title": "Advocates applaud NY prison closures but North Country leaders fear economic impact",
+     "outlet": "WRVO",
+     "date": "2021-11-12",
+     "url": "https://www.wrvo.org/regional-news/2021-11-12/advocates-applaud-ny-prison-closures-but-north-country-leaders-fear-economic-impact"
+    },
+    {
+     "title": "Northern NY prison shut down, boarded up as decommissioning begins",
+     "outlet": "WCAX",
+     "date": "2026-08-04",
+     "url": "https://www.wcax.com/2026/08/04/northern-ny-prison-shut-down-boarded-up-decommissioning-begins/"
+    },
+    {
+     "title": "Moriah",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Moriah,_New_York"
+    }
+   ],
+   "lat": 44.0572,
+   "lon": -73.4906,
+   "verified": "yes",
+   "verification_note": "WRVO: 107 staff in the area, closure within 90 days of Nov 2021 announcement, transfers offered. Town of Moriah pop 4,716. Decommissioning confirmed by WCAX Aug 4, 2026.",
+   "ratio": 2.27,
+   "town_slug": "ny-moriah",
+   "rank": 26
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": null,
+   "population_source": "census",
+   "parent_company": "Sumitomo Rubber Industries",
+   "warn_notice": true,
+   "site": "Tire plant, Town of Tonawanda",
+   "site_status": "sold",
+   "site_status_detail": "Hwa Fong Rubber (Taiwan) closed a $28M purchase of the 2M sq ft complex at 10 Sheridan Dr the week of April 3, 2026; plans an industrial park, about 200 jobs, about 20% of the site.",
+   "town_impact_stated": "Assemblyman Conrad: abrupt closure is devastating to the regional workforce and tax base. Supervisor Emminger called it a sudden plant closure.",
+   "jobs_note": "Phase-out over 12 to 24 months; effective date approximate. Source cites over 1,000 union and nearly 500 white-collar.",
+   "stated_reason": "Extended examination of facility viability: rising material and logistics costs, aging infrastructure, inconsistent financial performance, changing market conditions.",
+   "id": "ny-tonawanda-sumitomo-rubber-2024",
+   "municipality": "Town of Tonawanda",
+   "municipality_type": "town",
+   "county": "Erie",
+   "population_2020": 72636,
+   "employer": "Sumitomo Rubber USA",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2024-11-07",
+   "effective_date": "2025-12-31",
+   "jobs_lost": 1550,
+   "sources": [
+    {
+     "title": "Sumitomo Rubber to close Tonawanda plant, lay off more than 1,500 employees",
+     "outlet": "Spectrum News Buffalo",
+     "date": "2024-11-07",
+     "url": "https://spectrumlocalnews.com/nys/buffalo/news/2024/11/07/sumitomo-rubber-to-close-tonawanda-plant--lay-off-more-than-1-500-employees"
+    },
+    {
+     "title": "NY DOL WARN notices (legacy listing, Sumitomo notice dated 11/7/2024)",
+     "outlet": "NY DOL",
+     "date": "2025-03-21",
+     "url": "https://dol.ny.gov/legacy-warn-notices"
+    },
+    {
+     "title": "Wikipedia, Tonawanda (town), New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Tonawanda_(town),_New_York"
+    },
+    {
+     "title": "Local leaders applaud sale of former Sumitomo Rubber plant in Tonawanda",
+     "outlet": "WBFO/BTPM",
+     "date": "2026-04-03",
+     "url": "https://www.btpm.org/local/2026-04-03/local-leaders-applaud-sale-of-former-sumitomo-rubber-plant-in-tonawanda"
+    }
+   ],
+   "lat": 42.9814,
+   "lon": -78.8553,
+   "verified": "yes",
+   "verification_note": "Closure confirmed; BTPM (Apr 2026) says more than 1,500 jobs lost and the plant closed. Effective date approximate; Supervisor Emminger said the sale will not replace the jobs.",
+   "ratio": 2.13,
+   "town_slug": "ny-town-of-tonawanda",
+   "rank": 27
+  },
+  {
+   "id": "ma-deerfield-yankee-candle-2024",
+   "state": "MA",
+   "municipality": "Deerfield",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Franklin",
+   "population_2020": 5090,
+   "population_source": "census",
+   "employer": "Yankee Candle offices and distribution center (South Deerfield)",
+   "parent_company": "Newell Brands",
+   "sector": "distribution or logistics",
+   "event_type": "partial closure",
+   "announced_date": "2024-07-14",
+   "effective_date": "2024-09-09",
+   "jobs_lost": 100,
+   "jobs_note": "About 100; building stays open as auxiliary warehouse.",
+   "stated_reason": "Consolidation under Newell Brands.",
+   "warn_notice": true,
+   "site": "27 Yankee Candle Way, South Deerfield",
+   "site_status": "still partly operating",
+   "site_status_detail": "Per Boston.com July 2024, building remains open as an auxiliary warehouse; other Yankee Candle operations in Western Mass unchanged.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Yankee Candle to shut down western Mass. facility",
+     "outlet": "Boston.com",
+     "date": "2024-07-14",
+     "url": "https://www.boston.com/news/business/2024/07/14/massachusetts-company-yankee-candle-to-shut-down-western-mass-facility-lay-off-around-100-employees/"
+    },
+    {
+     "title": "Wikipedia: Deerfield",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Deerfield,_Massachusetts"
+    }
+   ],
+   "lat": 42.545,
+   "lon": -72.60444,
+   "verified": "yes",
+   "verification_note": "Boston.com (2024-07-14) confirms about 100 layoffs and Sept 9 closing of distribution center and offices at 27 Yankee Candle Way; facility stays open as auxiliary warehouse and article is unclear on scope. Population is Deerfield town (South Deerfield is an unincorporated village).",
+   "ratio": 1.96,
+   "town_slug": "ma-deerfield",
+   "rank": 28
+  },
+  {
+   "id": "ct-killingly-walgreens-dc-2024",
+   "state": "CT",
+   "municipality": "Killingly",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Windham",
+   "population_2020": 17752,
+   "population_source": "census",
+   "employer": "Walgreens distribution center (Dayville)",
+   "parent_company": "Walgreens Boots Alliance",
+   "sector": "distribution or logistics",
+   "event_type": "closure",
+   "announced_date": "2024-03",
+   "effective_date": "2024-05-17",
+   "jobs_lost": 322,
+   "jobs_note": "Closure 'on or about May 17, 2024'; employees stay on payroll for the 60-day notice period. Announcement month inferred from the closure date minus 60 days.",
+   "stated_reason": "'Streamlining capacities wherever possible to best support our stores' (Walgreens).",
+   "warn_notice": true,
+   "site": "500 Forbes Road, Dayville section of Killingly",
+   "site_status": "unknown",
+   "site_status_detail": "Current status not confirmed.",
+   "town_impact_stated": "Company said changes 'would be permanent, and they would involve the entire facility.'",
+   "sources": [
+    {
+     "title": "Walgreens plans to close Killingly distribution center, cut 322 jobs",
+     "outlet": "Hartford Business Journal",
+     "date": "2024",
+     "url": "https://hartfordbusiness.com/article/walgreens-plans-to-close-killingly-distribution-center-cut-322-jobs/"
+    },
+    {
+     "title": "Wikipedia: Killingly",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Killingly,_Connecticut"
+    }
+   ],
+   "lat": 41.83139,
+   "lon": -71.85028,
+   "verified": "yes",
+   "verification_note": "HBJ confirms 322 jobs, entire facility at 500 Forbes Road, closure on or about May 17 2024, expected permanent. Announcement month inferred; article gives no date. Population is Killingly town (Dayville is an unincorporated village).",
+   "ratio": 1.81,
+   "town_slug": "ct-killingly",
+   "rank": 29
+  },
+  {
+   "id": "ma-great-barrington-simons-rock-2025",
+   "state": "MA",
+   "municipality": "Great Barrington",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Berkshire",
+   "population_2020": 7172,
+   "population_source": "census",
+   "employer": "Bard College at Simon's Rock",
+   "parent_company": "Bard College",
+   "sector": "college or school",
+   "event_type": "closure",
+   "announced_date": "2024-11-20",
+   "effective_date": "2025-12-31",
+   "jobs_lost": 116,
+   "jobs_note": "Per filing with state labor office; staggered June 30 to Dec 31 2025. Campus relocated to Barrytown, NY.",
+   "stated_reason": "Declining enrollment (per linked coverage).",
+   "warn_notice": true,
+   "site": "84 Alford Road, Great Barrington",
+   "site_status": "for sale",
+   "site_status_detail": "WAMC 2025-08-09 reports no buyer or sale; a nonprofit sought to repurpose the 275-acre campus.",
+   "town_impact_stated": "Great Barrington voters to consider zoning changes for the property (no official quote).",
+   "sources": [
+    {
+     "title": "Bard College at Simon's Rock closure costs 116 their jobs",
+     "outlet": "Yahoo News (Berkshire Edge)",
+     "date": "2025",
+     "url": "https://www.yahoo.com/news/bard-college-simon-rock-closure-232111821.html"
+    },
+    {
+     "title": "Two western Mass. nonprofits seek to preserve former Bard College at Simon's Rock campus",
+     "outlet": "WAMC",
+     "date": "2025-08-09",
+     "url": "https://www.wamc.org/news/2025-08-09/two-western-mass-nonprofits-seek-to-preserve-former-bard-college-at-simons-rock-campus"
+    },
+    {
+     "title": "Wikipedia: Great Barrington",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Great_Barrington,_Massachusetts"
+    }
+   ],
+   "lat": 42.19583,
+   "lon": -73.3625,
+   "verified": "partly",
+   "verification_note": "Relocation to the Bard campus in Annandale, NY confirmed by WAMC (2025-08-09).",
+   "ratio": 1.62,
+   "town_slug": "ma-great-barrington",
+   "rank": 30
+  },
+  {
+   "id": "ct-middlefield-cooper-atkins-2023",
+   "state": "CT",
+   "municipality": "Middlefield",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Middlesex",
+   "population_2020": 4217,
+   "population_source": "census",
+   "employer": "Cooper-Atkins (Emerson Digital Cold Chain)",
+   "parent_company": "Emerson Electric",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2022-11-22",
+   "effective_date": "2023-03",
+   "jobs_lost": 68,
+   "jobs_note": "Three layoff waves Feb-March 2023; a few employees retained remotely. Notice date from aggregator WARN record; article gives no exact date.",
+   "stated_reason": "Cost-cutting to stay competitive, per Emerson.",
+   "warn_notice": true,
+   "site": "33 Reeds Gap Road, Middlefield",
+   "site_status": "unknown",
+   "site_status_detail": "Site status not found.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Cooper-Atkins Middlefield manufacturing facility to close, 68 layoffs planned",
+     "outlet": "Hartford Business Journal",
+     "date": "2022-11",
+     "url": "https://hartfordbusiness.com/article/cooper-atkins-middlefield-manufacturing-facility-to-close-68-layoffs-planned/"
+    },
+    {
+     "title": "Wikipedia: Middlefield",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Middlefield,_Connecticut"
+    }
+   ],
+   "lat": 41.5175,
+   "lon": -72.71222,
+   "verified": "yes",
+   "verification_note": "HBJ confirms 68 layoffs in three waves Feb-March 2023 and facility shutdown, with a few staff kept remote; announcement date still from aggregator. Population corrected to 4,217.",
+   "ratio": 1.61,
+   "town_slug": "ct-middlefield",
+   "rank": 31
+  },
+  {
+   "id": "ny-ellenville-shoprite-2024",
+   "state": "NY",
+   "municipality": "Ellenville",
+   "municipality_type": "village",
+   "ny_town_if_village": "Wawarsing",
+   "county": "Ulster",
+   "population_2020": 4167,
+   "population_source": "census",
+   "employer": "ShopRite of Ellenville",
+   "parent_company": "Shop-Rite Supermarkets, Inc.",
+   "sector": "retail",
+   "event_type": "closure",
+   "announced_date": "2024-05-28",
+   "effective_date": "2024-08-31",
+   "jobs_lost": 61,
+   "jobs_note": "All employees at the site.",
+   "stated_reason": "Expiration of lease (WARN notice).",
+   "warn_notice": true,
+   "site": "1 ShopRite Boulevard, Ellenville",
+   "site_status": "reused",
+   "site_status_detail": "Tops Friendly Markets was to open in the former ShopRite space on US 209 after a $2 million renovation, targeted for June 2025 (April 2025 report).",
+   "town_impact_stated": "",
+   "sources": [
+    {
+     "title": "WARN notice Shop-Rite Ellenville",
+     "outlet": "NYS DOL",
+     "date": "2024-06-03",
+     "url": "https://dol.ny.gov/warn-shop-rite-supermarkets-inc-commonly-known-shop-rite-ellenville-hudson-valley-region-632024"
+    },
+    {
+     "title": "Ellenville's ShopRite to close by end of 2024",
+     "outlet": "News 12",
+     "date": "2023-11-02",
+     "url": "https://westchester.news12.com/ellenvilles-shoprite-to-close-by-end-of-2024"
+    },
+    {
+     "title": "New full-service supermarket coming to Wawarsing in June",
+     "outlet": "Hudson Valley One",
+     "date": "2025-04-03",
+     "url": "https://hudsonvalleyone.com/2025/04/03/new-full-service-supermarket-coming-to-wawarsing-in-june"
+    },
+    {
+     "title": "Ellenville village",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Ellenville,_New_York"
+    }
+   ],
+   "lat": 41.7169,
+   "lon": -74.3933,
+   "verified": "partly",
+   "verification_note": "Village of Ellenville pop 4,167 (Wawarsing). Closure and reuse by Tops reported, but the source places the site on Route 209 in Wawarsing rather than inside the village, so village-versus-town placement is not settled; Tops opening itself not confirmed.",
+   "ratio": 1.46,
+   "town_slug": "ny-ellenville",
+   "rank": 32
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": null,
+   "population_source": "census",
+   "parent_company": "Quad/Graphics Inc.",
+   "warn_notice": true,
+   "site_status": "sold",
+   "site_status_detail": "Regeneron confirmed purchase of the 62-acre parcel on Sept 27, 2024 for an undisclosed price; reported use as a warehouse.",
+   "town_impact_stated": "Chamber: Quad one of four manufacturers (with Lehigh, Essity, AngioDynamics) relocating local operations out of state.",
+   "stated_reason": "Consolidating at plants in Wisconsin, Georgia and Massachusetts.",
+   "id": "ny-saratoga-springs-quad-2024",
+   "municipality": "Saratoga Springs",
+   "municipality_type": "city",
+   "county": "Saratoga",
+   "population_2020": 28491,
+   "employer": "Quad Graphics, Saratoga Springs plant",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2024-01-19",
+   "effective_date": "2024-05-04",
+   "jobs_lost": 406,
+   "jobs_note": "Layoffs Mar 2 to May 4, 2024; some employees offered relocation.",
+   "site": "56 Duplainville Road, Saratoga Springs",
+   "sources": [
+    {
+     "title": "Officials prepare for the imminent closure of the Saratoga Springs Quad Graphics facility",
+     "outlet": "WAMC",
+     "date": "2024-01-30",
+     "url": "https://www.wamc.org/news/2024-01-30/officials-prepare-for-the-imminent-closure-of-the-saratoga-springs-quad-graphics-facility"
+    },
+    {
+     "title": "WARN Quad Graphics",
+     "outlet": "NYS DOL",
+     "date": "2024-01-19",
+     "url": "https://dol.ny.gov/warn-quad-graphics-inc-capital-region-notice-date-1192024-date-posted-1192024"
+    },
+    {
+     "title": "Regeneron buys ex-Quad Graphics facility",
+     "outlet": "Ground News (citing NEWS10, Saratogian)",
+     "date": "2024-09-27",
+     "url": "https://ground.news/article/regeneron-purchases-former-quad-graphics-site-in-saratoga-springs"
+    },
+    {
+     "title": "Saratoga Springs",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Saratoga_Springs,_New_York"
+    }
+   ],
+   "lat": 43.0831,
+   "lon": -73.7844,
+   "verified": "yes",
+   "verification_note": "NYS DOL WARN: 406 employees, separations Mar 2 to May 4, 2024, 56 Duplainville Rd. Site sold to Regeneron.",
+   "ratio": 1.43,
+   "town_slug": "ny-saratoga-springs",
+   "rank": 33
+  },
+  {
+   "id": "ct-windsor-locks-ssb-mattress-2023",
+   "state": "CT",
+   "municipality": "Windsor Locks",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Hartford",
+   "population_2020": 12613,
+   "population_source": "census",
+   "employer": "SSB Manufacturing (Serta Simmons Bedding mattress plant)",
+   "parent_company": "Serta Simmons Bedding",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2023-06",
+   "effective_date": "2023-06-30",
+   "jobs_lost": 157,
+   "jobs_note": "Article says all employees gone by June 30; facility closes permanently by Aug 4. Year inferred from WARN date June 2023 and the Jan 23 bankruptcy filing.",
+   "stated_reason": "Reorganizing manufacturing footprint after Chapter 11 filing.",
+   "warn_notice": true,
+   "site": "100 D. Neil Hagen Drive, Windsor Locks",
+   "site_status": "unknown",
+   "site_status_detail": "Site status not found.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Windsor Locks manufacturer closing, laying off 157 workers",
+     "outlet": "Hartford Business Journal",
+     "date": "2023",
+     "url": "https://hartfordbusiness.com/article/windsor-locks-manufacturer-closing-laying-off-157-workers/"
+    },
+    {
+     "title": "Wikipedia: Windsor Locks",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Windsor_Locks,_Connecticut"
+    }
+   ],
+   "lat": 41.9,
+   "lon": -72.65,
+   "verified": "partly",
+   "verification_note": "HBJ confirms 157 permanent layoffs, jobs end by June 30 and closure by Aug 4 under WARN; article never names the year. Wikipedia gave no coordinates so lat/lon approximate.",
+   "ratio": 1.24,
+   "town_slug": "ct-windsor-locks",
+   "rank": 34
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "Albion",
+   "population_source": "census",
+   "parent_company": null,
+   "warn_notice": false,
+   "site": "111 West Ave, Albion; 240,000 sq ft, formerly Lipton's and Ontario Foods",
+   "site_status": "vacant",
+   "site_status_detail": "Closed abruptly Aug 4, 2025; no buyer or reuse reported in the source.",
+   "town_impact_stated": "Orleans Hub: no WARN notice filed; 2022 acquisition promised more jobs and investment.",
+   "jobs_note": "29 laid off Dec 2024 (workforce from about 75) plus about 40 remaining at closure; the 40 alone is 0.7% of village.",
+   "stated_reason": "None stated; Thrive did not respond. Grant job commitments reportedly unmet.",
+   "id": "ny-albion-thrive-freeze-dry-2025",
+   "municipality": "Albion",
+   "municipality_type": "village",
+   "county": "Orleans",
+   "population_2020": 5637,
+   "employer": "Thrive Foods (Freeze-Dry Foods)",
+   "sector": "food processing",
+   "event_type": "closure",
+   "announced_date": "2025-08-04",
+   "effective_date": "2025-08-04",
+   "jobs_lost": 69,
+   "sources": [
+    {
+     "title": "Thrive Foods makes apparent abrupt closing of Freeze-Dry site in Albion",
+     "outlet": "Orleans Hub",
+     "date": "2025-08-04",
+     "url": "https://orleanshub.com/?p=229008"
+    },
+    {
+     "title": "Wikipedia, Albion (village), New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Albion_(village),_New_York"
+    }
+   ],
+   "lat": 43.2461,
+   "lon": -78.1936,
+   "verified": "partly",
+   "verification_note": "Orleans Hub confirms closure on Aug 4, 2025 with 40 staff left after 29 cut in Dec 2024 (69 total); no WARN filed, no company statement, permanence inferred. Source does not say the site is inside the village; Albion village straddles the towns of Albion and Gaines.",
+   "ratio": 1.22,
+   "town_slug": "ny-albion",
+   "rank": 35
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": "Concord",
+   "population_source": "census",
+   "parent_company": null,
+   "warn_notice": false,
+   "site": "Springville nursing home",
+   "site_status": "unknown",
+   "site_status_detail": "",
+   "town_impact_stated": "",
+   "jobs_note": "Nearly 40 unionized (1199SEIU) workers; 2024 headcount was 91 per financial records. No WARN yet and no closing date announced.",
+   "stated_reason": "No employer rationale in source; records show $800K loss in 2024 and deficit above $1.4M. DOH approved the closure plan.",
+   "id": "ny-springville-jennie-richmond-nursing-home-2026",
+   "municipality": "Springville",
+   "municipality_type": "village",
+   "county": "Erie",
+   "population_2020": 4225,
+   "employer": "Jennie B. Richmond Nursing Home",
+   "sector": "hospital or health",
+   "event_type": "closure",
+   "announced_date": "2026-05-31",
+   "effective_date": null,
+   "jobs_lost": 40,
+   "sources": [
+    {
+     "title": "Springville nursing home set to close, workers and residents face uncertainty",
+     "outlet": "WKBW",
+     "date": "2026-06-02",
+     "url": "https://www.wkbw.com/news/local-news/southtowns/springville-nursing-home-set-to-close-workers-and-residents-face-uncertainty"
+    },
+    {
+     "title": "Wikipedia, Springville, New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Springville,_New_York"
+    },
+    {
+     "title": "Jennie B. Richmond nursing home to close",
+     "outlet": "Spectrum News Buffalo",
+     "date": "2026-05-31",
+     "url": "https://spectrumlocalnews.com/nys/buffalo/news/2026/05/31/jennie-b--richmond-nursing-home-to-close"
+    }
+   ],
+   "lat": 42.5094,
+   "lon": -78.6697,
+   "verified": "partly",
+   "verification_note": "Closure plan (DOH approved) confirmed by WKBW and Spectrum (May 31, 2026): about 40 union workers, 80 beds, no final day announced, no WARN. Village of Springville is in the Town of Concord, pop 4,225.",
+   "ratio": 0.95,
+   "town_slug": "ny-springville",
+   "rank": 36
+  },
+  {
+   "id": "me-milo-lumbra-hardwoods-2026",
+   "state": "ME",
+   "municipality": "Milo",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Piscataquis",
+   "population_2020": 2251,
+   "population_source": "census",
+   "employer": "Lumbra Hardwoods Inc.",
+   "parent_company": null,
+   "sector": "lumber and wood",
+   "event_type": "closure",
+   "announced_date": "2026-04-03",
+   "effective_date": "2026-04-30",
+   "jobs_lost": 20,
+   "jobs_note": "20 employees remaining; earlier layoffs since 2020 not counted. Sawmill in operation about 74 years.",
+   "stated_reason": "Electricity, insurance and equipment costs outpacing revenue; letter signed by Stephen Lumbra cited energy costs, insurance and poor markets.",
+   "warn_notice": false,
+   "site": "Sawmill, Milo",
+   "site_status": "for sale",
+   "site_status_detail": "To be listed for sale after remaining wood processed.",
+   "town_impact_stated": "Town Manager Robert Canney: second Milo business to close in about two years over utility prices; small businesses struggling.",
+   "people": [
+    "Stephen Lumbra, co-owner",
+    "Robert Canney, Milo town manager"
+   ],
+   "sources": [
+    {
+     "title": "Lumbra Milo sawmill closing",
+     "outlet": "Bangor Daily News",
+     "date": "2026-04-14",
+     "url": "https://www.bangordailynews.com/2026/04/14/piscataquis/piscataquis-business/lumbra-milo-sawmill-closing/"
+    },
+    {
+     "title": "Milo mill turns to sawdust",
+     "outlet": "The Maine Wire",
+     "date": "2026-04",
+     "url": "https://www.themainewire.com/2026/04/milo-mill-turns-to-sawdust-as-lumbra-hardwood-falls-victim-to-maine-economy/"
+    },
+    {
+     "title": "Milo, Maine",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Milo,_Maine"
+    }
+   ],
+   "lat": 45.25028,
+   "lon": -68.98306,
+   "verified": "partly",
+   "verification_note": "Population corrected from 2,200 to 2,251. 20 jobs is 0.89 percent.",
+   "ratio": 0.89,
+   "town_slug": "me-milo",
+   "rank": 37
+  },
+  {
+   "id": "vt-north-springfield-jeld-wen-2022",
+   "state": "VT",
+   "municipality": "Springfield",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Windsor",
+   "population_2020": 9062,
+   "population_source": "census",
+   "employer": "JELD-WEN North Springfield plant",
+   "parent_company": "JELD-WEN Holding, Inc.",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2022-06-22",
+   "effective_date": "2022-06-22",
+   "jobs_lost": 80,
+   "jobs_note": "80 laid off June 22, 2022 with 10 more planned (about 90 total per VTDigger headline). Work moved to Ludlow, a different municipality.",
+   "stated_reason": "Consolidating Vermont operations at the Ludlow facility, positioning for future growth.",
+   "warn_notice": true,
+   "site": "Precision Park, Precision Drive, North Springfield",
+   "site_status": "unknown",
+   "site_status_detail": "Not checked.",
+   "town_impact_stated": "Springfield's manufacturing base ('Precision Valley') has declined since the 1970s-80s; 'now hiring' signs line Precision Drive.",
+   "sources": [
+    {
+     "title": "Springfield no stranger to factory shutdowns, hopeful laid-off workers can find work in hot market",
+     "outlet": "VTDigger",
+     "date": "2022-06-24",
+     "url": "https://vtdigger.org/2022/06/24/springfield-no-stranger-to-factory-shutdowns-hopeful-laid-off-workers-can-find-work-in-hot-market/"
+    },
+    {
+     "title": "Springfield, Vermont",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Springfield,_Vermont"
+    }
+   ],
+   "lat": 43.27222,
+   "lon": -72.4975,
+   "verified": "partly",
+   "verification_note": "Population 9,062 confirmed (town of Springfield). Work moved to Ludlow, so a relocation not a net regional loss. Site status not found. Coordinates are Springfield town center, not North Springfield.",
+   "ratio": 0.88,
+   "town_slug": "vt-springfield",
+   "rank": 38
+  },
+  {
+   "id": "ny-liberty-adult-care-center-2026",
+   "state": "NY",
+   "municipality": "Town of Liberty",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Sullivan",
+   "population_2020": 10159,
+   "population_source": "census",
+   "employer": "Sullivan County Adult Care Center",
+   "parent_company": "Sullivan County",
+   "sector": "hospital or health",
+   "event_type": "closure",
+   "announced_date": "2026-08-19",
+   "effective_date": null,
+   "jobs_lost": 86,
+   "jobs_note": "All county employees; closure date not stated; announcement date inferred from 'last Wednesday' in Aug 26, 2026 article. Dateline Liberty; village vs town not stated.",
+   "stated_reason": "County cited financial and administrative challenges.",
+   "warn_notice": false,
+   "site": "Liberty",
+   "site_status": "unknown",
+   "site_status_detail": "",
+   "town_impact_stated": "",
+   "sources": [
+    {
+     "title": "Sullivan County to hold job fair for adult care center workers",
+     "outlet": "Radio Catskill",
+     "date": "2026-08-26",
+     "url": "https://radiocatskill.org/sullivan-county-to-hold-job-fair-for-adult-care-center-workers/"
+    },
+    {
+     "title": "Liberty town",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Liberty,_New_York"
+    }
+   ],
+   "lat": 41.8014,
+   "lon": -74.7467,
+   "verified": "partly",
+   "verification_note": "Radio Catskill (Aug 26, 2026): 86 county employees, job fair Sept 1, closure announced the prior week; no closure date or village/town given. Wikipedia places the county infirmary east of Liberty, so town pop 10,159 used.",
+   "ratio": 0.85,
+   "town_slug": "ny-town-of-liberty",
+   "rank": 39
+  },
+  {
+   "id": "vt-barre-hp-hood-2026",
+   "state": "VT",
+   "municipality": "Barre",
+   "municipality_type": "city",
+   "ny_town_if_village": null,
+   "county": "Washington",
+   "population_2020": 8491,
+   "population_source": "census",
+   "employer": "HP Hood (Booth Bros. milk bottling)",
+   "parent_company": "HP Hood LLC",
+   "sector": "food processing",
+   "event_type": "closure",
+   "announced_date": "2025-09-24",
+   "effective_date": "2026-04-30",
+   "jobs_lost": 70,
+   "jobs_note": "70 per Seven Days and WARN listing (dated 2025-09-24); Valley News (Sept 26, 2025) says about 50 employees. Seven Days says it closed 'in April' (2026 inferred).",
+   "stated_reason": "Hood cited 'rising infrastructure costs' plus each plant's location and capacity after a Northeast milk operations review; production moves to other Hood plants.",
+   "warn_notice": true,
+   "site": "Barre HP Hood plant",
+   "site_status": "unknown",
+   "site_status_detail": "Not stated.",
+   "town_impact_stated": "Farmers who delivered to Barre now pay to ship milk to Concord, NH (Seven Days).",
+   "sources": [
+    {
+     "title": "The closures of four dairy plants lead to worry in Vermont",
+     "outlet": "Seven Days",
+     "date": "2026-08",
+     "url": "https://www.sevendaysvt.com/food-drink/agriculture/the-closures-of-four-dairy-plants-lead-to-worry-in-vermont/"
+    },
+    {
+     "title": "Barre VT dairy plant shut",
+     "outlet": "Valley News",
+     "date": "2025-09-26",
+     "url": "https://vnews.com/2025/09/26/barre-vt-dairy-plant-shut/"
+    },
+    {
+     "title": "Barre (city), Vermont",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Barre_(city),_Vermont"
+    }
+   ],
+   "lat": 44.19806,
+   "lon": -72.50167,
+   "verified": "partly",
+   "verification_note": "Population 8,491 confirmed.",
+   "ratio": 0.82,
+   "town_slug": "vt-barre",
+   "rank": 40
+  },
+  {
+   "state": "NY",
+   "ny_town_if_village": null,
+   "population_source": "census",
+   "parent_company": null,
+   "warn_notice": false,
+   "site": "Mason Drive, Jamestown (operating since 1959)",
+   "site_status": "vacant",
+   "site_status_detail": "As of May 1, 2026 the county and CCIDA said they would seek to revive the business or find a new tenant for the Mason Drive plant; no tenant found yet.",
+   "town_impact_stated": "County and CCIDA looking for a new tenant and vowed to try to resurrect the business.",
+   "jobs_note": "Article estimate of about 230 employed; final layoff count unconfirmed.",
+   "stated_reason": "Company entering receivership and dissolving, liquidating all facilities; officials cited internal business-wide decisions.",
+   "id": "ny-jamestown-esolutions-bush-2026",
+   "municipality": "Jamestown",
+   "municipality_type": "city",
+   "county": "Chautauqua",
+   "population_2020": 28712,
+   "employer": "eSolutions Furniture (formerly Bush Industries)",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2026-05-01",
+   "effective_date": null,
+   "jobs_lost": 230,
+   "sources": [
+    {
+     "title": "Chautauqua officials confirm closing of Bush Industries furniture plant",
+     "outlet": "WBFO/BTPM",
+     "date": "2026-05-01",
+     "url": "https://www.btpm.org/local/2026-05-01/chautauqua-officials-confirm-closing-of-bush-industries-furniture-plant"
+    },
+    {
+     "title": "Wikipedia, Jamestown, New York",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Jamestown,_New_York"
+    }
+   ],
+   "lat": 42.0956,
+   "lon": -79.2386,
+   "verified": "partly",
+   "verification_note": "Closure and receivership confirmed by county officials (May 1, 2026); 230 is an estimate of employees, no closing date or WARN count given. Jamestown city 2020 pop 28,712.",
+   "ratio": 0.8,
+   "town_slug": "ny-jamestown",
+   "rank": 41
+  },
+  {
+   "id": "ma-agawam-dianas-bakery-2025",
+   "state": "MA",
+   "municipality": "Agawam",
+   "municipality_type": "city",
+   "ny_town_if_village": null,
+   "county": "Hampden",
+   "population_2020": 28692,
+   "population_source": "census",
+   "employer": "Diana's Bakery",
+   "parent_company": "Coppermine Capital",
+   "sector": "food processing",
+   "event_type": "closure",
+   "announced_date": "2025-01-30",
+   "effective_date": "2025-03-31",
+   "jobs_lost": 229,
+   "jobs_note": "Two plants in Agawam.",
+   "stated_reason": "Work moving to plants outside MA, per parent CEO.",
+   "warn_notice": true,
+   "site": "Agawam (two plants)",
+   "site_status": "unknown",
+   "site_status_detail": "Site status not found.",
+   "town_impact_stated": "Mayor Christopher Johnson: layoffs are disappointing.",
+   "sources": [
+    {
+     "title": "Diana's Bakery in Agawam announced closure, hundreds to lose jobs",
+     "outlet": "Yahoo News",
+     "date": "2025",
+     "url": "https://www.yahoo.com/news/diana-bakery-agawam-announced-closure-112858449.html"
+    },
+    {
+     "title": "Wikipedia: Agawam",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Agawam,_Massachusetts"
+    }
+   ],
+   "lat": 42.06944,
+   "lon": -72.61528,
+   "verified": "partly",
+   "verification_note": "Yahoo article confirms 229 layoffs, last day March 31, two plants, work moving out of Massachusetts; year not stated in text. Parent corrected to Coppermine Capital (acquired bakery 2017). Permanence not explicitly stated.",
+   "ratio": 0.8,
+   "town_slug": "ma-agawam",
+   "rank": 42
+  },
+  {
+   "id": "ri-pawtucket-hasbro-hq-2026",
+   "state": "RI",
+   "municipality": "Pawtucket",
+   "municipality_type": "city",
+   "ny_town_if_village": null,
+   "county": "Providence",
+   "population_2020": 75604,
+   "population_source": "census",
+   "employer": "Hasbro, Inc. (Pawtucket headquarters)",
+   "parent_company": null,
+   "sector": "call center or office",
+   "event_type": "closure",
+   "announced_date": "2025-09-01",
+   "effective_date": "2026-12-24",
+   "jobs_lost": 587,
+   "jobs_note": "WARN filing counts 587 Pawtucket positions affected by the headquarters move to Boston; Hasbro says all were offered jobs in Boston and did not say how many accepted, so actual job losses may be lower. Employees were told Sept 1, 2025; WARN filed Oct 2026.",
+   "stated_reason": "Relocation of headquarters from Pawtucket to Boston, per the company.",
+   "warn_notice": true,
+   "site": "Hasbro headquarters campus, Pawtucket (street address not given in source)",
+   "site_status": "still partly operating",
+   "site_status_detail": "Effective Dec 24, 2026. Incoming mayor Adam Greenman says he has met Hasbro on the property's future and wants to 'make sure that those buildings don't stay empty'; he does not think they can be converted to housing.",
+   "town_impact_stated": "Outgoing Mayor Don Grebien called the company's silence 'deeply disappointing'; Greenman calls the departure a major blow to the city.",
+   "sources": [
+    {
+     "title": "Hasbro files WARN notice that 587 positions in Pawtucket are affected by move to Boston",
+     "outlet": "WPRI/Turn to 10",
+     "date": "2026-10-13",
+     "url": "https://turnto10.com/news/local/hasbro-announces-587-layoffs-in-pawtucket-as-company-prepares-move-to-boston-oct-13-2026"
+    },
+    {
+     "title": "Pawtucket",
+     "outlet": "Wikipedia",
+     "date": "2020",
+     "url": "https://en.wikipedia.org/wiki/Pawtucket,_Rhode_Island"
+    }
+   ],
+   "lat": 41.8786,
+   "lon": -71.3826,
+   "verified": "partly",
+   "verification_note": "WPRI Oct 13, 2026: WARN lists 587 Pawtucket positions, effective Dec 24, 2026; all were offered Boston jobs and acceptance is unreported, so job losses are unknown and effective date is still in the future. Coordinates are city centroid.",
+   "ratio": 0.78,
+   "town_slug": "ri-pawtucket",
+   "rank": 43
+  },
+  {
+   "id": "vt-vergennes-valley-vista-2025",
+   "state": "VT",
+   "municipality": "Vergennes",
+   "municipality_type": "city",
+   "ny_town_if_village": null,
+   "county": "Addison",
+   "population_2020": 2553,
+   "population_source": "census",
+   "employer": "Valley Vista (Vergennes addiction treatment facility)",
+   "parent_company": "Valley Vista",
+   "sector": "hospital or health",
+   "event_type": "closure",
+   "announced_date": "2025-03-17",
+   "effective_date": "2025-03-31",
+   "jobs_lost": 20,
+   "jobs_note": "20 per Addison Independent. Program expected to end at end of March 2025; services consolidated in Bradford. Announcement date approximate (COO spoke 'Monday' before the March 20 article).",
+   "stated_reason": "Financial sustainability concerns; consolidating in Bradford expected to save $60,000+ per month.",
+   "warn_notice": false,
+   "site": "Valley Vista facility, Vergennes",
+   "site_status": "unknown",
+   "site_status_detail": "Administrators considering other uses.",
+   "town_impact_stated": "Article reports job losses and end of services; no other local effects described.",
+   "sources": [
+    {
+     "title": "Citing financial stability issues, Valley Vista to leave Vergennes",
+     "outlet": "Addison Independent",
+     "date": "2025-03-20",
+     "url": "https://www.addisonindependent.com/2025/03/20/citing-financial-stability-issues-valley-vista-to-leave-vergennes/"
+    },
+    {
+     "title": "Vergennes, Vermont",
+     "outlet": "Wikipedia",
+     "date": "2026-11",
+     "url": "https://en.wikipedia.org/wiki/Vergennes,_Vermont"
+    }
+   ],
+   "lat": 44.16639,
+   "lon": -73.25139,
+   "verified": "partly",
+   "verification_note": "Population 2,553 confirmed. 20 jobs is 0.78 percent of population, just above threshold.",
+   "ratio": 0.78,
+   "town_slug": "vt-vergennes",
+   "rank": 44
+  },
+  {
+   "id": "ma-clinton-jabil-2026",
+   "state": "MA",
+   "municipality": "Clinton",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Worcester",
+   "population_2020": 15428,
+   "population_source": "census",
+   "employer": "Jabil Clinton plant (101 Union St)",
+   "parent_company": "Jabil Inc.",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2026-06-02",
+   "effective_date": "2026-12-01",
+   "jobs_lost": 103,
+   "jobs_note": "Packaging Digest: 103 laid off in two rounds Aug-Dec 2026. Worcester Business Journal says Jabil did not confirm numbers and state data shows local headcount of 500-999; sister units NyproMold and NP Medical keep operating on campus.",
+   "stated_reason": "Manufacturing footprint review; medical device production consolidating, per Jabil.",
+   "warn_notice": true,
+   "site": "101 Union St, Clinton",
+   "site_status": "still partly operating",
+   "site_status_detail": "Plant to close Dec 1 2026 while Jabil subsidiaries NyproMold and NP Medical continue at the other Clinton facility.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Jabil to Close Plant, Lay Off 103",
+     "outlet": "Packaging Digest",
+     "date": "2026-07-23",
+     "url": "https://www.packagingdigest.com/pharma-medical/jabil-to-close-plant-lay-off-103-in-consolidation-move"
+    },
+    {
+     "title": "Jabil to shutter Clinton facility",
+     "outlet": "Worcester Business Journal",
+     "date": "2026",
+     "url": "https://wbjournal.com/article/jabil-to-shutter-clinton-facility-after-60-companywide-workforce-reduction/"
+    },
+    {
+     "title": "Wikipedia: Clinton",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Clinton,_Massachusetts"
+    }
+   ],
+   "lat": 42.4,
+   "lon": -71.68,
+   "verified": "yes",
+   "verification_note": "Packaging Digest confirms 103 layoffs in two rounds Aug-Dec 2026 per June 2 WARN, shutdown Dec 1 2026, production moving out of Massachusetts; second Clinton site with NyproMold and NP Medical unaffected. Population corrected to 15,428; Wikipedia gave no coordinates so lat/lon is approximate. WBJ disputes headcount.",
+   "ratio": 0.67,
+   "town_slug": "ma-clinton",
+   "rank": 45
+  },
+  {
+   "id": "nh-merrimack-saint-gobain-2023",
+   "state": "NH",
+   "municipality": "Merrimack",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Hillsborough",
+   "population_2020": 26632,
+   "population_source": "census",
+   "employer": "Saint-Gobain Performance Plastics",
+   "parent_company": "Saint-Gobain",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2023-08-23",
+   "effective_date": "2023-10-31",
+   "jobs_lost": 164,
+   "jobs_note": "WARN: first layoffs effective Oct 31, 2023; closure to continue into 2024 as contracts finished. Some workers offered relocation or other roles.",
+   "stated_reason": "Restructuring of U.S. Composite Solutions business; 'strategic evaluation of what is best for achieving Saint-Gobain's core business goals.' Plant at center of PFAS contamination controversy.",
+   "warn_notice": true,
+   "site": "Merrimack plant (Daniel Webster Highway area), Merrimack",
+   "site_status": "demolished",
+   "site_status_detail": "Saint-Gobain finished demolishing the plant by July 2025; only a concrete pad remains and PFAS remediation plans were still unsettled.",
+   "town_impact_stated": "Town Manager Paul Micali said he did not expect the closure; town said it has reserves and projects to offset lost tax revenue.",
+   "sources": [
+    {
+     "title": "Saint-Gobain announces closure of Merrimack facility at the center of PFAS controversy",
+     "outlet": "NHPR",
+     "date": "2023-08-23",
+     "url": "https://www.nhpr.org/nh-news/2023-08-23/saint-gobain-announces-closure-of-merrimack-facility-at-the-center-of-pfas-controversy"
+    },
+    {
+     "title": "New Hampshire WARN Notices (aggregator)",
+     "outlet": "layoff-alert.pages.dev",
+     "date": "2025",
+     "url": "https://layoff-alert.pages.dev/state/NH"
+    },
+    {
+     "title": "Wikipedia, Merrimack, New Hampshire",
+     "outlet": "Wikipedia (2020 Census)",
+     "date": "2026-11-19",
+     "url": "https://en.wikipedia.org/wiki/Merrimack,_New_Hampshire"
+    },
+    {
+     "title": "Saint-Gobain has demolished its Merrimack plant, remediation plans remain unclear",
+     "outlet": "NEPM/NHPR",
+     "date": "2025-07-14",
+     "url": "https://www.nepm.org/2025-07-14/saint-gobain-has-demolished-its-merrimack-plant-but-remediation-plans-remain-unclear"
+    }
+   ],
+   "lat": 42.8664,
+   "lon": -71.4936,
+   "verified": "partly",
+   "verification_note": "Closure widely reported. Demolition and site state confirmed by NHPR/NEPM July 14, 2025.",
+   "ratio": 0.62,
+   "town_slug": "nh-merrimack",
+   "rank": 46
+  },
+  {
+   "id": "ma-northampton-coca-cola-2026",
+   "state": "MA",
+   "municipality": "Northampton",
+   "municipality_type": "city",
+   "ny_town_if_village": null,
+   "county": "Hampshire",
+   "population_2020": 29571,
+   "population_source": "census",
+   "employer": "Coca-Cola bottling plant",
+   "parent_company": "Coca-Cola Northern New England",
+   "sector": "food processing",
+   "event_type": "closure",
+   "announced_date": "2026-06-22",
+   "effective_date": "2026-12-15",
+   "jobs_lost": 175,
+   "jobs_note": "About 30 managers among them. Note: Coca-Cola announced in Aug 2021 a plant closing in 2023 with 319 jobs; that plan was apparently not carried out. This 2026 event is separate.",
+   "stated_reason": "No reason stated; company had considered closing in 2023.",
+   "warn_notice": true,
+   "site": "Industrial Drive, Northampton",
+   "site_status": "unknown",
+   "site_status_detail": "As of 2026-06-22 no buyer named; state Rep. Sabadosa hopes for a high-water-use business and worries it becomes a warehouse.",
+   "town_impact_stated": "Rep. Lindsay Sabadosa: a setback but not a shock; water use helps keep residential rates lower.",
+   "sources": [
+    {
+     "title": "Coca-Cola's Northampton plant closing will trigger 175 layoffs",
+     "outlet": "Commonwealth Beacon",
+     "date": "2026-06",
+     "url": "https://commonwealthbeacon.org/economy/coca-colas-northampton-plant-closing-will-trigger-175-layoffs/"
+    },
+    {
+     "title": "Coca-Cola plans to close Massachusetts plant",
+     "outlet": "NBC Boston",
+     "date": "2026-06",
+     "url": "https://www.nbcboston.com/news/local/coca-cola-plans-to-close-massachusetts-plant-lay-off-175-workers/3969832/?amp=1"
+    },
+    {
+     "title": "Wikipedia: Northampton",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Northampton,_Massachusetts"
+    }
+   ],
+   "lat": 42.333,
+   "lon": -72.65,
+   "verified": "yes",
+   "verification_note": "Commonwealth Beacon (2026-06-22) confirms about 175 layoffs Aug 15 to end of November and closing Dec 15; article does not use the word permanent but describes full closure. Population confirmed.",
+   "ratio": 0.59,
+   "town_slug": "ma-northampton",
+   "rank": 47
+  },
+  {
+   "id": "ct-milford-schick-edgewell-2025",
+   "state": "CT",
+   "municipality": "Milford",
+   "municipality_type": "city",
+   "ny_town_if_village": null,
+   "county": "New Haven",
+   "population_2020": 50558,
+   "population_source": "census",
+   "employer": "Schick razor plant (Edgewell Personal Care)",
+   "parent_company": "Edgewell Personal Care",
+   "sector": "manufacturing",
+   "event_type": "closure",
+   "announced_date": "2025-11-13",
+   "effective_date": "2027-12-31",
+   "jobs_lost": 293,
+   "jobs_note": "First layoffs March 2-16, 2026; plant fully closed by end of 2027. All layoffs permanent. Ratio is about 0.56 percent, close to threshold.",
+   "stated_reason": "Not stated in source.",
+   "warn_notice": true,
+   "site": "10 Leighton Rd, Milford",
+   "site_status": "still partly operating",
+   "site_status_detail": "Phased wind-down through 2027 (NBC Connecticut, 2025-11-13).",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Schick Milford to lay off hundreds of employees",
+     "outlet": "NBC Connecticut",
+     "date": "2025-11-13",
+     "url": "https://www.nbcconnecticut.com/news/local/schick-milford-lay-off-hundreds-employees/3664287/?amp=1"
+    },
+    {
+     "title": "Wikipedia: Milford",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Milford,_Connecticut"
+    }
+   ],
+   "lat": 41.22417,
+   "lon": -73.05972,
+   "verified": "yes",
+   "verification_note": "NBC Connecticut confirms 293 permanent layoffs, first wave Mar 2-16 2026, plant fully closed by end of 2027. Population corrected to 50,558; 293 is 0.58%, near the threshold. Plant itself is closing in phases.",
+   "ratio": 0.58,
+   "town_slug": "ct-milford",
+   "rank": 48
+  },
+  {
+   "id": "ma-amherst-hampshire-college-2026",
+   "state": "MA",
+   "municipality": "Amherst",
+   "municipality_type": "town",
+   "ny_town_if_village": null,
+   "county": "Hampshire",
+   "population_2020": 39263,
+   "population_source": "census",
+   "employer": "Hampshire College",
+   "parent_company": null,
+   "sector": "college or school",
+   "event_type": "closure",
+   "announced_date": "2026-04-14",
+   "effective_date": "2026-12-31",
+   "jobs_lost": 199,
+   "jobs_note": "Phased layoffs June 16 to Dec 31 2026 per state filing reported by Patch. Barely over 0.5% of population.",
+   "stated_reason": "Declining enrollment, long-standing debt, stalled land development, per board chair Jose Fuentes.",
+   "warn_notice": true,
+   "site": "893 West Street, Amherst",
+   "site_status": "for sale",
+   "site_status_detail": "As of 2026-08-27 the college was preparing to sell its buildings and 800-acre campus after a $25.9M philanthropic loan; no sale reported.",
+   "town_impact_stated": null,
+   "sources": [
+    {
+     "title": "Hampshire College closure announcement",
+     "outlet": "Higher Ed Dive",
+     "date": "2026-04-14",
+     "url": "https://www.highereddive.com/news/hampshire-college-closure-announcement/817499/"
+    },
+    {
+     "title": "2 MA colleges announce nearly 350 layoffs amid closure decisions",
+     "outlet": "Patch",
+     "date": "2026-04",
+     "url": "https://patch.com/massachusetts/worcester/2-ma-colleges-announce-nearly-350-layoffs-amid-closure-decisions"
+    },
+    {
+     "title": "With philanthropic loan, Hampshire College no longer in bank debt, will deliberately think about sale",
+     "outlet": "Vermont Public",
+     "date": "2026-09-03",
+     "url": "https://www.vermontpublic.org/2026-09-03/with-philanthropic-loan-hampshire-college-no-longer-in-bank-debt-will-deliberately-think-about-sale"
+    },
+    {
+     "title": "Wikipedia: Amherst",
+     "outlet": "Wikipedia",
+     "date": "2026",
+     "url": "https://en.wikipedia.org/wiki/Amherst,_Massachusetts"
+    }
+   ],
+   "lat": 42.383,
+   "lon": -72.517,
+   "verified": "yes",
+   "verification_note": "Patch confirms 199 layoffs phased June 16 to Dec 31 (WARN); Vermont Public (2026-09-03) confirms closure at end of 2026 after fall term. 199 is 0.51% of population, right at the threshold.",
+   "ratio": 0.51,
+   "town_slug": "ma-amherst",
+   "rank": 49
+  }
+ ]
+}

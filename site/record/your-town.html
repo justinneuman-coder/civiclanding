@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F5F3EE">
+  <meta name="description" content="Tell Civic Landing what your town wants: what it lacks, what sits empty, and what it would never accept. For residents of New England and New York, one town per person, read by a person before anything is published.">
+  <link rel="canonical" href="https://civiclanding.com/record/your-town.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="What does your town want?">
+  <meta property="og:description" content="Tell Civic Landing what your town wants: what it lacks, what sits empty, and what it would never accept. For residents of New England and New York, one town per person, read by a person before anything is published.">
+  <meta property="og:url" content="https://civiclanding.com/record/your-town.html">
+  <meta property="og:image" content="https://civiclanding.com/social-preview.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="record.css">
+  <title>What does your town want? | Civic Landing</title>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Civic Landing home">
+        <img src="../logo-mark.svg" width="67" height="46" alt="" class="brand-symbol">
+        <span class="brand-type"><span class="brand-name">Civic Landing</span><span class="brand-caption">Big infrastructure. Local understanding.</span></span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Primary navigation">
+        <a href="./" class="nav-tracker">Data Center Tracker</a>
+        <a href="../#research" class="nav-research">Research</a>
+        <a href="../#approach">Approach</a>
+        <a href="../#diagnostic">Diagnostic</a>
+        <a href="../#principles">Principles</a>
+        <a href="../#about">Founder</a>
+        <a href="../#writing">Writing</a>
+        <a href="mailto:info@civiclanding.com?subject=Civic%20Landing%20%E2%80%94%20Inquiry" class="nav-contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main" class="record"><div class="wrap">
+  <nav class="record-subnav rs2" aria-label="Record sections"><a href="contents.html" class="">The Record</a><details class="rs-g"><summary>Watch</summary><div class="rs-m"><a href="roundup.html" class="">Weekly Roundup</a><a href="index.html" class="">Project tracker</a><a href="index.html#clock" class="">Moratorium clock</a></div></details><details class="rs-g"><summary>Weigh</summary><div class="rs-m"><a href="data-workshop.html" class="">The Power Line</a><a href="agreements.html" class="">Host agreements</a><a href="costs.html" class="">Cost of the fights</a><a href="watts.html" class="">Where are the watts?</a></div></details><details class="rs-g"><summary>Where</summary><div class="rs-m"><a href="sites.html" class="">Site inventory</a><a href="anchors.html" class="">Anchor losses</a><a href="worked.html" class="">What worked</a><a href="towns/index.html" class="">By town</a><a href="new-haven.html" class="">New Haven file</a></div></details><details class="rs-g on"><summary>Weigh in</summary><div class="rs-m"><a href="your-town.html" class="on">Your town</a><a href="research-your-town.html" class="">Research your town</a><a href="open-questions.html" class="">Open questions</a><a href="press.html" class="">For reporters</a></div></details></nav>
+<p class="eyebrow"><a href="../#research">Civic Landing · Your town</a></p>
+<h1>What does your town <em>want?</em></h1>
+<p class="sub"><b>Wishes welcome. So are warnings.</b> Most public comment happens after a project is proposed, and most of it is a chance to say no. This page asks first. It is an open request for proposals from the people who live in a place: what the town lacks, what sits empty, what would make a project worth it, and what should never be built there. No is a legitimate answer.</p>
+<div class="note"><b>One town per person.</b> Each email address is tied to one ZIP code in New England or New York, and entries speak only for that town. Every entry is read by a person before it appears below. Email, phone, and contact details are never published, shared, or sold.</div>
+
+<form id="yt-form" class="yt-form" novalidate>
+<fieldset><legend>1. Pick a question</legend><label class="yt-q"><input type="radio" name="prompt" value="What do you wish your town had?" checked><span>What do you wish your town had?</span></label>
+<label class="yt-q"><input type="radio" name="prompt" value="What building or place in town is sitting empty, and what could it become?"><span>What building or place in town is sitting empty, and what could it become?</span></label>
+<label class="yt-q"><input type="radio" name="prompt" value="What would make a new project worth it to the people who live here?"><span>What would make a new project worth it to the people who live here?</span></label>
+<label class="yt-q"><input type="radio" name="prompt" value="What would you never accept in your town?"><span>What would you never accept in your town?</span></label>
+<label class="yt-q"><input type="radio" name="prompt" value="What does your town already do well that other towns should know about?"><span>What does your town already do well that other towns should know about?</span></label>
+<label class="yt-q"><input type="radio" name="prompt" value="What do you want to know about your town that nobody seems able to answer?"><span>What do you want to know about your town that nobody seems able to answer?</span></label></fieldset>
+<fieldset><legend>2. Answer it</legend>
+<label class="yt-l" for="yt-answer">In plain words. Specific places, buildings, and names of things help.</label>
+<textarea id="yt-answer" name="answer" rows="6" maxlength="2000" required></textarea>
+<div class="yt-row"><div><label class="yt-l" for="yt-cat">Closest topic</label><select id="yt-cat" name="category"><option>A place to gather</option>
+<option>Work and jobs</option>
+<option>Housing</option>
+<option>An empty building put to use</option>
+<option>Energy and heat</option>
+<option>Internet and technology</option>
+<option>Getting around</option>
+<option>For kids and young people</option>
+<option>For older residents</option>
+<option>Food and farms</option>
+<option>Land, water, and open space</option>
+<option>Something else</option></select></div></div>
+</fieldset>
+<fieldset><legend>3. Where you live</legend>
+<div class="yt-row"><div><label class="yt-l" for="yt-zip">ZIP code</label><input id="yt-zip" name="zip" inputmode="numeric" pattern="\d{5}" maxlength="5" required autocomplete="postal-code"></div>
+<div><label class="yt-l" for="yt-town">Town or city</label><input id="yt-town" name="town" maxlength="80" autocomplete="address-level2"></div></div>
+<label class="yt-l" for="yt-email">Email</label><input id="yt-email" name="email" type="email" required autocomplete="email">
+<p class="yt-help">Keeps entries local: one ZIP per email. Never published.</p>
+<label class="yt-l" for="yt-name">Name (optional)</label><input id="yt-name" name="name" maxlength="80" autocomplete="name">
+<label class="yt-chk"><input type="checkbox" name="show_name"> Show my first name with my entry</label>
+</fieldset>
+<fieldset><legend>4. Follow-up (optional)</legend>
+<label class="yt-chk"><input type="checkbox" name="contact_ok" id="yt-contact"> Civic Landing may contact me about my town</label>
+<div id="yt-contact-more" hidden>
+<p class="yt-help">How would you like to be reached?</p><div class="yt-methods"><label class="yt-chk"><input type="checkbox" name="method" value="Email"> Email</label><label class="yt-chk"><input type="checkbox" name="method" value="Phone call"> Phone call</label><label class="yt-chk"><input type="checkbox" name="method" value="Text message"> Text message</label><label class="yt-chk"><input type="checkbox" name="method" value="Video call"> Video call</label><label class="yt-chk"><input type="checkbox" name="method" value="In person, at a meeting in town"> In person, at a meeting in town</label></div>
+<label class="yt-l" for="yt-phone">Phone (only if you chose a call or text)</label><input id="yt-phone" name="phone" type="tel" maxlength="30" autocomplete="tel">
+<label class="yt-l" for="yt-notes">Best times, or anything else to know</label><input id="yt-notes" name="notes" maxlength="300">
+</div></fieldset>
+<button type="submit" class="button">Send to Civic Landing</button>
+<p id="yt-status" class="yt-status" role="status" aria-live="polite"></p>
+</form>
+
+<h2 id="said">What towns have said</h2>
+<p>Entries appear here after review, newest first, with ZIP code and town. Filter by ZIP or town name.</p>
+<input id="yt-filter" class="yt-filter" placeholder="ZIP or town" aria-label="Filter by ZIP or town">
+<div id="yt-wall" class="yt-wall"><p class="yt-help">No entries have been published yet.</p></div>
+
+<p>Want to go deeper? <a href="research-your-town.html">Research your town</a> with the AI you already use, and send in a sourced report.</p>
+<h2 id="use">How entries are used</h2>
+<p>Published entries become part of The Regional Record and may be quoted, with town and ZIP, in Civic Landing research and in reports shared with towns. Names appear only when the writer chooses. Contact details are used only by Civic Landing, only about the writer's own town, and only by the means the writer selected. To correct or remove an entry, write to <a href="mailto:info@civiclanding.com?subject=Your%20town%20entry">info@civiclanding.com</a>.</p>
+<style>
+.yt-form{margin:28px 0 48px;max-width:760px}.yt-form fieldset{border:0;border-top:1px solid #DBDAD3;padding:22px 0 8px;margin:0}
+.yt-form legend{font-family:Georgia,serif;font-size:1.25rem;color:#1F2B35;padding:0 0 10px}
+.yt-q{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid #DBDAD3;background:#FCFBF8;margin:0 0 8px;cursor:pointer}
+.yt-q:has(input:checked){border-color:#33424E;box-shadow:inset 3px 0 0 #33424E}.yt-q input{margin-top:4px}
+.yt-l{display:block;font-size:.85rem;color:#33424E;margin:14px 0 5px;font-weight:600}
+.yt-form input:not([type=radio]):not([type=checkbox]),.yt-form select,.yt-form textarea,.yt-filter{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #B8B5AA;background:#FCFBF8;color:#1F2B35;border-radius:0}
+.yt-form textarea{min-height:140px;resize:vertical}.yt-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.yt-chk{display:flex;gap:8px;align-items:center;margin:12px 0;font-size:.95rem}.yt-methods{display:flex;flex-wrap:wrap;gap:0 18px}
+.yt-help{font-size:.85rem;color:#656D69;margin:6px 0}.yt-form .button{margin-top:22px;cursor:pointer;border:0;background:#1F2B35;color:#FCFBF8;padding:14px 24px;font-size:1rem;font-weight:600}.yt-form .button:disabled{opacity:.6}
+.yt-status{min-height:1.4em;margin:14px 0;font-weight:600}.yt-status.err{color:#8E3B33}.yt-status.ok{color:#33424E}
+.yt-filter{max-width:320px;margin:6px 0 18px}.yt-wall{display:grid;gap:12px;margin-bottom:40px}
+.yt-card{background:#FCFBF8;border:1px solid #DBDAD3;padding:16px 18px}.yt-card .q{font-size:.8rem;color:#7A8070;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.yt-card .a{font-family:Georgia,serif;font-size:1.08rem;line-height:1.55;margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}.yt-card .m{font-size:.85rem;color:#656D69}
+@media(max-width:600px){.yt-row{grid-template-columns:1fr}}
+</style>
+<script>
+(function(){
+const CFG={url:"",key:""};
+const f=document.getElementById('yt-form'),st=document.getElementById('yt-status'),live=!!(CFG.url&&CFG.key);
+const say=(t,ok)=>{st.textContent=t;st.className='yt-status '+(ok?'ok':'err')};
+document.getElementById('yt-contact').addEventListener('change',e=>{document.getElementById('yt-contact-more').hidden=!e.target.checked});
+const rpc=(fn,body)=>fetch(CFG.url+'/rest/v1/rpc/'+fn,{method:'POST',headers:{'apikey':CFG.key,'Authorization':'Bearer '+CFG.key,'Content-Type':'application/json'},body:JSON.stringify(body)});
+f.addEventListener('submit',async e=>{e.preventDefault();const d=new FormData(f);
+ const zip=(d.get('zip')||'').trim(),email=(d.get('email')||'').trim(),ans=(d.get('answer')||'').trim();
+ if(!/^\d{5}$/.test(zip))return say('Enter a five-digit ZIP code.');
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))return say('Enter an email address.');
+ if(ans.length<10)return say('Write a little more before sending.');
+ const p={p_email:email,p_zip:zip,p_town:d.get('town')||'',p_category:d.get('category'),p_prompt:d.get('prompt'),p_answer:ans,
+  p_name:d.get('name')||'',p_show_name:!!d.get('show_name'),p_contact_ok:!!d.get('contact_ok'),p_contact_methods:d.getAll('method'),p_phone:d.get('phone')||'',p_contact_notes:d.get('notes')||''};
+ if(!live){location.href='mailto:info@civiclanding.com?subject='+encodeURIComponent('Your town: '+zip)+'&body='+encodeURIComponent(p.p_prompt+'\n\n'+ans+'\n\nTown: '+p.p_town+' '+zip);return}
+ const b=f.querySelector('button');b.disabled=true;say('Sending…',true);
+ try{const r=await rpc('submit_wish',p);if(r.ok){say('Received. A person will read it before it appears. Another answer is welcome.',true);f.answer.value=''}
+  else{const j=await r.json().catch(()=>({}));say(j.message||'Something went wrong. Try again, or write to info@civiclanding.com.')}}
+ catch(_){say('No connection. Try again, or write to info@civiclanding.com.')} b.disabled=false});
+const wall=document.getElementById('yt-wall'),flt=document.getElementById('yt-filter');let rows=[];
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const draw=()=>{const q=flt.value.trim().toLowerCase();const r=rows.filter(x=>!q||(x.zip||'').startsWith(q)||(x.town||'').toLowerCase().includes(q));
+ wall.innerHTML=r.length?r.map(x=>`<article class="yt-card"><div class="q">${esc(x.prompt)}</div><p class="a">${esc(x.answer)}</p><div class="m">${esc([x.first_name,x.town,x.zip].filter(Boolean).join(' · '))} · ${esc(x.category)}</div></article>`).join(''):'<p class="yt-help">'+(rows.length?'No entries for that place yet.':'No entries have been published yet.')+'</p>'};
+flt.addEventListener('input',draw);
+if(live)rpc('approved_wishes',{p_limit:300}).then(r=>r.ok?r.json():[]).then(j=>{rows=j||[];draw()}).catch(()=>{});
+})();
+</script>
+
+  </div></main>
+  <footer class="footer"><div class="container footer-inner"><div class="footer-brand"><img src="../logo-mark.svg" alt="" width="45" height="30"><span>Civic Landing</span></div><span>Big infrastructure. Local understanding.</span><span>New England · <span id="year">2026</span></span><a href="#top">Back to top ↑</a></div></footer>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>
