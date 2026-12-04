@@ -61,3 +61,13 @@ a.wk{transition:transform .15s}a.wk:hover,a.wk:focus-visible{transform:translate
 .week .wk h3{font-family:Georgia,serif;font-size:40px;line-height:1.08;font-weight:400;margin:4px 0 12px}
 .week .wk p b{color:#1F2B35}
 @media(max-width:700px){.week .wk h3{font-size:32px}}
+
+/* homepage order: record first */
+.tracker-home:first-child,main>.tracker-home{border-top:0}
+.week-lead{background:#1F2B35;padding:44px 0 26px}
+.wk-wide{grid-column:1/-1}
+.wk-wide .wk-img{height:150px}
+.hero-adv{border-top:1px solid #DBDAD3}
+.hero .hero-h{font-family:var(--serif);font-weight:400;max-width:780px;font-size:clamp(44px,4.6vw,72px);line-height:1.07;letter-spacing:-.05em;margin-bottom:34px}
+.hero .hero-h em{font-weight:400;color:var(--olive);font-style:italic}
+@media(max-width:700px){.hero .hero-h{font-size:clamp(38px,9.5vw,56px);margin-bottom:25px}}
