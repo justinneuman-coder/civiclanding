@@ -2,14 +2,14 @@
  {
   "state": "CT",
   "municipality": "Cromwell",
-  "measure": "Zoning (permits use)",
-  "adopted": "",
+  "measure": "Moratorium",
+  "adopted": "2026-12-03",
   "definition": "",
   "size_trigger": "None stated",
   "exemptions": "None stated",
-  "source_type": "Municipal document",
-  "source_url": "https://www.cromwellct.gov/DocumentCenter/View/136/Zoning-Regulations-Effective-June-2-2025",
-  "notes": "Zoning regulations list \"Data Storage Facilities\" as allowed by right in the Business Park zone, as confirmed by the town to WFSB. A moratorium and a text amendment are pending."
+  "source_type": "News report",
+  "source_url": "https://ctmirror.org/2026/12/04/cromwell-enacts-six-month-moratorium-on-data-centers/",
+  "notes": "Six months, by the Planning and Zoning Commission; takes effect 15 days after publication."
  },
  {
   "state": "CT",
@@ -73,6 +73,18 @@
  },
  {
   "state": "MA",
+  "municipality": "Acton",
+  "measure": "Moratorium",
+  "adopted": "2026-12",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://www.actonexchange.org/town-meeting-article-2-temporary-moratorium-on-data-centers/",
+  "notes": "Through 2028-05-03. Vote 296-46."
+ },
+ {
+  "state": "MA",
   "municipality": "Agawam",
   "measure": "Moratorium",
   "adopted": "",
@@ -82,6 +94,18 @@
   "source_type": "News report",
   "source_url": "https://thereminder.com/local-news/agawam-moves-toward-270-day-moratorium-on-data-centers/",
   "notes": ""
+ },
+ {
+  "state": "MA",
+  "municipality": "Athol",
+  "measure": "Moratorium",
+  "adopted": "2026-11-30",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://atholdailynews.com/2026/12/01/athol-voters-approve-data-center-moratorium/",
+  "notes": "One year, to 2027-12-31. Vote 156-5."
  },
  {
   "state": "MA",
@@ -97,6 +121,18 @@
  },
  {
   "state": "MA",
+  "municipality": "Easthampton",
+  "measure": "Moratorium",
+  "adopted": "2026-10-07",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "Accessory server rooms under 2,500 sq ft",
+  "source_type": "News report",
+  "source_url": "https://gazettenet.com/2026/10/08/easthampton-approves-18-month-moratorium-on-data-centers/",
+  "notes": "Eighteen months."
+ },
+ {
+  "state": "MA",
   "municipality": "Gill",
   "measure": "Moratorium",
   "adopted": "2026-05-04",
@@ -106,6 +142,18 @@
   "source_type": "Municipal document",
   "source_url": "https://gillmass.org/files/BESS_and_Data_Centers_Bylaw_Draft.pdf",
   "notes": "Definition is from the draft bylaw posted by the town."
+ },
+ {
+  "state": "MA",
+  "municipality": "Greenfield",
+  "measure": "Moratorium",
+  "adopted": "2026-09-16",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://recorder.com/2026/09/17/greenfield-data-centers-moratorium-adopted/",
+  "notes": "365 days. Defines a data center as a use with more than 25 percent of floor area devoted to servers."
  },
  {
   "state": "MA",
@@ -169,6 +217,18 @@
  },
  {
   "state": "MA",
+  "municipality": "Northampton",
+  "measure": "Moratorium",
+  "adopted": "2026-11-05",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://gazettenet.com/2026/11/06/northampton-city-council-unanimously-approves-yearlong-moratorium-on-ai-data-centers/",
+  "notes": "Yearlong. An exemption for 250 kW or less failed 7-1."
+ },
+ {
+  "state": "MA",
   "municipality": "Northborough",
   "measure": "Zoning (size cap)",
   "adopted": "2026-04-30",
@@ -229,6 +289,18 @@
  },
  {
   "state": "MA",
+  "municipality": "Templeton",
+  "measure": "Moratorium",
+  "adopted": "2026-05-13",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "Municipal",
+  "source_url": "https://www.templetonma.gov/DocumentCenter/View/3217/October-21-2026--Special-Town-Meeting",
+  "notes": "360 days, lengthened to 480 days on 2026-10-21."
+ },
+ {
+  "state": "MA",
   "municipality": "Westfield",
   "measure": "Moratorium",
   "adopted": "2026-07-06",
@@ -250,6 +322,18 @@
   "source_type": "News report",
   "source_url": "https://www.bangordailynews.com/2026/04/13/bangor/bangor-city-council-bans-data-centers/",
   "notes": ""
+ },
+ {
+  "state": "ME",
+  "municipality": "Brewer",
+  "measure": "Zoning (limits use)",
+  "adopted": "2026-05",
+  "definition": "",
+  "size_trigger": "Up to 20 MW allowed; larger not allowed.",
+  "exemptions": "None stated",
+  "source_type": "Municipal",
+  "source_url": "https://www.bangordailynews.com/2026/12/09/bangor/bangor-government/brewer-maine-data-center-vote-dani-ohalloran/",
+  "notes": "A proposal to raise the limit to 50 MW is on hold until 2027-01-29."
  },
  {
   "state": "ME",
@@ -301,6 +385,18 @@
  },
  {
   "state": "ME",
+  "municipality": "Hollis",
+  "measure": "Moratorium",
+  "adopted": "2026-12",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://wgme.com/news/local/hollis-voters-overwhelmingly-approve-6-month-data-center-moratorium",
+  "notes": "180 days. Vote 98-1."
+ },
+ {
+  "state": "ME",
   "municipality": "North Berwick",
   "measure": "Ban",
   "adopted": "2026-11-03",
@@ -313,6 +409,18 @@
  },
  {
   "state": "ME",
+  "municipality": "Old Town",
+  "measure": "Moratorium",
+  "adopted": "2026-10-05",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "Municipal",
+  "source_url": "https://www.bangordailynews.com/2026/10/05/bangor/bangor-government/old-town-passes-data-center-ban/",
+  "notes": "Six months, industrial zones, retroactive to 2026-09-08."
+ },
+ {
+  "state": "ME",
   "municipality": "Peru",
   "measure": "Moratorium (180 days)",
   "adopted": "",
@@ -321,7 +429,8 @@
   "exemptions": "Routine upgrades to existing telecommunications facilities.",
   "source_type": "News report",
   "source_url": "https://www.bangordailynews.com/2026/10/28/politics/maine-town-elections-data-center-bans/",
-  "notes": ""
+  "notes": "",
+  "not_counted": true
  },
  {
   "state": "ME",

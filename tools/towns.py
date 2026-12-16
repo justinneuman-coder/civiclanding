@@ -1,8 +1,9 @@
 import re,json,html,csv,os,ast,urllib.parse,collections
-ROOT='/mnt/user-data/outputs/Civic_Landing_Cloudflare_Site_v20'; R=ROOT+'/record'
+ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','site'); R=ROOT+'/record'
 E=html.escape
 SN={'CT':'Connecticut','MA':'Massachusetts','ME':'Maine','NH':'New Hampshire','NY':'New York','RI':'Rhode Island','VT':'Vermont'}
-TODAY='December 3, 2026'
+import datetime
+TODAY=datetime.date.today().strftime('%B %-d, %Y')
 r=open(R+'/index.html').read()
 D=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',r,re.S).group(1))
 i=r.find('id="clock"'); clock=json.loads(re.search(r'<script type="application/json">(.*?)</script>',r[i:],re.S).group(1))['rows']
@@ -32,15 +33,25 @@ def clean(t):
 STATEPRE=('State of','Commonwealth','Massachusetts Department','Multiple ')
 def jtowns(j):
     if j.startswith(STATEPRE): return []
+    if ';' in j:
+        return [t for part in j.split(';') for t in jtowns(part.strip()) if re.match(r'^(Town|City|Village|Borough) of ',part.strip())]
     j=re.sub(r'\s*\(.*?\)','',j).strip()
     if j.startswith('Towns of '): return [x.strip() for x in re.split(r',| and ',j[9:]) if x.strip()]
     return [re.sub(r'^(Town|City|Village|Borough) of ','',j).strip()]
 T=collections.defaultdict(lambda: collections.defaultdict(list))
 County={}
+SPLIT={'Hillburn (Rockland), Wallkill/Shoemaker (Orange), Massena (St. Lawrence), Batavia (Genesee), Sterling (Cayuga)':['Hillburn','Wallkill','Massena','Batavia','Sterling'],
+ 'Huntington (Northport / Fort Salonga); also Port Jefferson and Island Park (E.F. Barrett)':['Huntington']}
+SKIP=re.compile(r'member towns|towns served|^\d')
 def add(st,town,kind,obj,county=None):
     town=clean(town)
     if st not in SN or not town: return
+    if town in SPLIT:
+        for t in SPLIT[town]: add(st,t,kind,obj)
+        return
+    if SKIP.search(town): return
     town=re.sub(r'\s*\(.*?\)','',town).strip()
+    town=re.sub(r'^(Town|City|Village|Borough) of ','',town).strip()
     T[(st,town)][kind].append(obj)
     if county and clean(county): County[(st,town)]=re.sub(r' County$','',clean(county))
 for p in D['projects']: add(p['state'],p['municipality'],'projects',p,p.get('county'))

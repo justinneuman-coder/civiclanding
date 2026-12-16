@@ -4,14 +4,14 @@ from PIL import Image
 ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','site'); R=ROOT+'/record'
 PH=sys.argv[1:]  # optional: racks photo, selfie
 E=html.escape
-defs=[x for x in json.load(open(R+'/definitions.json')) if x['municipality'] not in('Cromwell','Peru')]
-N=len(defs); assert N==49
+defs=[x for x in json.load(open(R+'/definitions.json')) if not x.get('not_counted')]
+N=len(defs)
 quoted=[x for x in defs if x['definition'].strip()]
 prim=[x for x in quoted if re.search(r'primar',x['definition'])]
 mw=[x for x in defs if re.search(r'\bMW\b',x['size_trigger'])]
 sq=[x for x in defs if 'sq ft' in x['size_trigger'] and 'drafted' not in x['size_trigger']]
+SZ=len(mw)+len(sq); SZW={8:'Eight',9:'Nine',10:'Ten',11:'Eleven',12:'Twelve'}.get(SZ,str(SZ))
 print(N,len(quoted),len(prim),[x['municipality'] for x in mw],[x['municipality'] for x in sq])
-assert len(mw)==6 and len(sq)==3
 noline=N-len(mw)-len(sq)
 src=open(R+'/open-questions.html').read()
 L=src.split('\n'); ni=[i for i,l in enumerate(L) if 'record-subnav' in l][0]
@@ -102,7 +102,7 @@ body=css+f'''<p class="eyebrow"><a href="../#research">Research · The Regional 
 
 <h2 id="matters">Why the definition decides the fight</h2>
 <p>People who oppose data centers and people who want to build them are often picturing different things. One side sees a campus that draws as much power as a city. The other may be describing a room of servers in a mill. A ban written with no definition stops both. A permit rule written with no size line allows both.</p>
-<p>A town that defines its terms can say yes to one and no to the other. Nine of {N} have drawn a line by size so far.</p>
+<p>A town that defines its terms can say yes to one and no to the other. {SZW} of {N} have drawn a line by size so far.</p>
 
 <h2 id="ask">Questions a town can ask before it writes the word</h2>
 <ol>

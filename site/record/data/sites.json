@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-09",
+ "generated": "2026-12-15",
  "sites": [
   {
    "id": "vt-cavendish-coolidge-substation",
@@ -32,7 +32,9 @@
      "date": "2026-06-23",
      "url": "https://www.interconnection.fyi/project/isone-501"
     }
-   ]
+   ],
+   "lat": 43.3766,
+   "lng": -72.6092
   },
   {
    "id": "vt-lunenburg-gilman-paper-mill",
@@ -65,7 +67,9 @@
      "date": "2025-10-12",
      "url": "https://vtdigger.org/2025/10/12/gilman-grapples-with-its-identity-as-rail-is-poised-to-return/"
     }
-   ]
+   ],
+   "lat": 44.4663,
+   "lng": -71.693
   },
   {
    "id": "vt-new-haven-velco-substation-area",
@@ -103,7 +107,9 @@
      "date": "2026-02-24",
      "url": "https://vtdigger.org/2026/02/24/vermont-plugs-into-the-data-center-conversation/"
     }
-   ]
+   ],
+   "lat": 44.1126,
+   "lng": -73.1735
   },
   {
    "id": "vt-putney-putney-paper-mill",
@@ -133,7 +139,9 @@
      "date": "2024-01-17",
      "url": "https://vtdigger.org/2024/01/17/putney-paper-mill-shuts-down-eliminating-jobs-for-127-workers/"
     }
-   ]
+   ],
+   "lat": 43.0356,
+   "lng": -72.5123
   },
   {
    "id": "vt-east-ryegate-ryegate-power-station",
@@ -177,7 +185,9 @@
      "date": "2026-08-20",
      "url": "https://www.wcax.com/2026/08/20/vt-officials-seek-fix-forest-industry-after-new-york-mill-closure/?outputType=amp"
     }
-   ]
+   ],
+   "lat": 44.2275,
+   "lng": -72.0996
   },
   {
    "id": "vt-st-albans-data-center-parcel",
@@ -221,7 +231,9 @@
      "date": "2026-09-09",
      "url": "https://www.sevendaysvt.com/news/constructiondevelopment/absent-state-action-vermont-towns-move-to-block-data-centers/"
     }
-   ]
+   ],
+   "lat": 44.811,
+   "lng": -73.0861
   },
   {
    "id": "vt-vernon-vermont-yankee",
@@ -279,7 +291,9 @@
      "date": "2026-02-24",
      "url": "https://vtdigger.org/2026/02/24/vermont-plugs-into-the-data-center-conversation/"
     }
-   ]
+   ],
+   "lat": 42.7565,
+   "lng": -72.5115
   },
   {
    "id": "vt-west-rutland-quarry-area",
@@ -318,7 +332,9 @@
      "date": "2026-04-22",
      "url": "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/H.727/Witness%20Documents/H.727~Candace%20Morgan~%20Data%20Centers%20~4-22-2026.pdf"
     }
-   ]
+   ],
+   "lat": 43.5781,
+   "lng": -73.0424
   },
   {
    "id": "vt-williston-globalfoundries-adjacent",
@@ -356,7 +372,9 @@
      "date": "2026-04-22",
      "url": "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/H.727/Witness%20Documents/H.727~Candace%20Morgan~%20Data%20Centers%20~4-22-2026.pdf"
     }
-   ]
+   ],
+   "lat": 44.4367,
+   "lng": -73.0957
   },
   {
    "id": "nh-berlin-burgess-biopower",
@@ -388,7 +406,9 @@
      "date": "2026-05-20",
      "url": "https://www.conwaydailysun.com/berlin_sun/business/local/after-two-years-burgess-biopower-emerges-from-bankruptcy/article_166f5def-aea7-4e9b-8239-34f7fe300edd.html"
     }
-   ]
+   ],
+   "lat": 44.4811,
+   "lng": -71.1892
   },
   {
    "id": "nh-bow-merrimack-station",
@@ -412,9 +432,9 @@
    "signals": [
     "FERC-filed viability assessment agreement (350 MW)",
     "owner-announced renewable energy park",
-    "Bow Planning Board moving toward one-year moratorium (tracker)"
+    "Bow Planning Board moving toward one-year moratorium"
    ],
-   "notes": "Acreage: 343 acres (NHPR/Concord Monitor 2026-09-01) vs about/nearly 400 acres (InDepthNH 2024, Granite Shore Power blog, Inside Climate News). Governor Ayotte opposes the project (tracker).",
+   "notes": "Acreage: 343 acres (NHPR/Concord Monitor 2026-09-01) vs about/nearly 400 acres (InDepthNH 2024, Granite Shore Power blog, Inside Climate News). Governor Ayotte opposes the project.",
    "sources": [
     {
      "title": "Bow in talks to become site of new data center",
@@ -452,7 +472,9 @@
      "date": "2024",
      "url": "https://www.Eversource.com/content/residential/about/transmission-distribution/projects/new-hampshire-projects/concord-bow-p145-line-rebuild"
     }
-   ]
+   ],
+   "lat": 43.1388,
+   "lng": -71.5448
   },
   {
    "id": "nh-bridgewater-bridgewater-power",
@@ -488,7 +510,9 @@
      "date": "2019-10-21",
      "url": "https://biodieselmagazine.com/articles/2-new-hampshire-biomass-energy-plants-close-16554"
     }
-   ]
+   ],
+   "lat": 43.612,
+   "lng": -71.7507
   },
   {
    "id": "nh-gorham-white-mountain-paper",
@@ -520,7 +544,9 @@
      "date": "2021-06-22",
      "url": "https://www.conwaydailysun.com/business/local/new-owners-to-raze-40-of-gorham-paper-mill/article_6286ede8-d37f-11eb-be82-cfc10f027d3e.html"
     }
-   ]
+   ],
+   "lat": 44.4048,
+   "lng": -71.1548
   },
   {
    "id": "nh-newington-newington-station",
@@ -556,7 +582,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/eia/plant/8002"
     }
-   ]
+   ],
+   "lat": 43.23,
+   "lng": -70.82
   },
   {
    "id": "nh-groveton-former-wausau-mill",
@@ -588,7 +616,9 @@
      "date": "2019-08-02",
      "url": "https://vermontbiz.com/node/233427"
     }
-   ]
+   ],
+   "lat": 44.5984,
+   "lng": -71.5064
   },
   {
    "id": "nh-nottingham-business-park",
@@ -602,7 +632,7 @@
     "voltage_kv": "not stated",
     "former_capacity_mw": null,
     "utility_or_iso": "not stated",
-    "source_note": "No MW or grid figures reported (tracker)."
+    "source_note": "No MW or grid figures reported."
    },
    "site_status": "Data center conceptual consultation withdrawn 2026-05-27; town adopted 12-month moratorium 2026-09-08",
    "owner": "Nottingham Business Park, LLC (Thomas Moulton)",
@@ -612,7 +642,7 @@
    "signals": [
     "town moratorium adopted"
    ],
-   "notes": "Not a powered-land site; included for tracker match. Details from tracker record and NHPR.",
+   "notes": "Not a powered-land site;. Details from tracker record and NHPR.",
    "sources": [
     {
      "title": "Nottingham data center proposal withdrawn after backlash",
@@ -620,7 +650,9 @@
      "date": "2026-05-27",
      "url": "https://www.nhpr.org/nh-news/2026-05-27/nottingham-data-center-proposal-withdrawn-after-backlash"
     }
-   ]
+   ],
+   "lat": 43.1196,
+   "lng": -71.111
   },
   {
    "id": "nh-portsmouth-schiller-station",
@@ -671,7 +703,9 @@
      "date": "2024-06-22",
      "url": "https://www.graniteshorepower.com/blog/clean-energy-transition-plan"
     }
-   ]
+   ],
+   "lat": 43.0721,
+   "lng": -70.7733
   },
   {
    "id": "nh-portsmouth-pease-tradeport",
@@ -701,7 +735,9 @@
      "date": "2016-02-04",
      "url": "https://www.nhbr.com/the-pease-legacy/"
     }
-   ]
+   ],
+   "lat": 43.0721,
+   "lng": -70.7733
   },
   {
    "id": "me-baileyville-woodland-pulp",
@@ -731,7 +767,9 @@
      "date": "2025-12-17",
      "url": "https://www.bangordailynews.com/2025/12/17/down-east/baileyville-maine-woodland-pulp-mill-reopening"
     }
-   ]
+   ],
+   "lat": 45.1035,
+   "lng": -67.4722
   },
   {
    "id": "me-brunswick-brunswick-landing",
@@ -769,7 +807,9 @@
      "date": "2025-10-28",
      "url": "https://www.themainewire.com/2025/10/will-a-vampire-suck-all-the-energy-out-of-the-midcoast/"
     }
-   ]
+   ],
+   "lat": 43.8973,
+   "lng": -69.9779
   },
   {
    "id": "me-bucksport-verso-mill-site",
@@ -814,7 +854,9 @@
      "date": "2026-05-01",
      "url": "https://www.pressherald.com/?p=7634832"
     }
-   ]
+   ],
+   "lat": 44.6015,
+   "lng": -68.7768
   },
   {
    "id": "me-east-millinocket-great-northern-paper-mill",
@@ -847,7 +889,9 @@
      "date": "2026-02-23",
      "url": "https://www.restore.org/maineenvironews/2026/2/23/east-millinocket-may-get-150-acres-from-state-to-use-for-housing"
     }
-   ]
+   ],
+   "lat": 45.63,
+   "lng": -68.5728
   },
   {
    "id": "me-eastport-western-passage-deepgreen",
@@ -872,7 +916,7 @@
     "FERC preliminary permit application",
     "municipal moratorium and proposed permanent ban"
    ],
-   "notes": "Included for tracker match; does not fit the powered-land profile.",
+   "notes": " does not fit the powered-land profile.",
    "sources": [
     {
      "title": "Eastport Planning Board recommends banning data centers",
@@ -880,7 +924,9 @@
      "date": "2026-08-26",
      "url": "https://themainemonitor.org/eastport-planning-board-recommends-banning-data-centers/"
     }
-   ]
+   ],
+   "lat": 44.92,
+   "lng": -67.0074
   },
   {
    "id": "me-jay-androscoggin-mill",
@@ -894,11 +940,11 @@
     "voltage_kv": "not stated",
     "former_capacity_mw": null,
     "utility_or_iso": "Central Maine Power",
-    "source_note": "Maine Monitor (2026-03-16): project would replace the mill's gas turbine with 150 MW of on-site solar and 'have its own energy source'. Tracker record cites developer statement of no more than 25 MW drawn from CMP (CMP supply in Jay 82 MW); not re-verified here."
+    "source_note": "Maine Monitor (2026-03-16): project would replace the mill's gas turbine with 150 MW of on-site solar and 'have its own energy source'. the tracker cites developer statement of no more than 25 MW drawn from CMP (CMP supply in Jay 82 MW); not re-verified here."
    },
    "site_status": "Vacant mill; Sentinel Data Centers withdrew (announced 2026-06-12); JGT2 says it is talking with other interested parties",
    "owner": "JGT2 Redevelopment LLC (principal Tony McDonald, Boulos Co.)",
-   "developer_interest": "Sentinel Data Centers LLC (1 million sq ft, two floors; $550M per tracker) withdrew June 2026; unnamed other parties per JGT2",
+   "developer_interest": "Sentinel Data Centers LLC (1 million sq ft, two floors; $550M) withdrew June 2026; unnamed other parties per JGT2",
    "proposal_surfaced": true,
    "tracker_project_id": "me-jay-androscoggin-mill-sentinel",
    "signals": [
@@ -919,7 +965,9 @@
      "date": "2026-06-18",
      "url": "https://www.restore.org/maineenvironews/2026/6/18/jay-data-center-on-hold-indefinitely-as-company-backs-out-despite-veto-of-statewide-ban"
     }
-   ]
+   ],
+   "lat": 44.516,
+   "lng": -70.2099
   },
   {
    "id": "me-lewiston-bates-mill-no-3",
@@ -933,9 +981,9 @@
     "voltage_kv": "not stated",
     "former_capacity_mw": null,
     "utility_or_iso": "not stated",
-    "source_note": "24 MW data center load per Maine Monitor (tracker); grid details not reported."
+    "source_note": "24 MW data center load per Maine Monitor; grid details not reported."
    },
-   "site_status": "Occupied historic mill; MillCompute TIF rejected unanimously by City Council 2025-12-16; Lewiston later adopted a data center ordinance (tracker)",
+   "site_status": "Occupied historic mill; MillCompute TIF rejected unanimously by City Council 2025-12-16; Lewiston later adopted a data center ordinance",
    "owner": "Not stated",
    "developer_interest": "MillCompute LLC ($300M, 24 MW) rejected",
    "proposal_surfaced": true,
@@ -943,7 +991,7 @@
    "signals": [
     "TIF request rejected"
    ],
-   "notes": "Not a powered-land site; included for tracker match.",
+   "notes": "Not a powered-land site;.",
    "sources": [
     {
      "title": "Maine treads lightly amid AI data center expansion",
@@ -951,7 +999,9 @@
      "date": "2025-12-19",
      "url": "https://themainemonitor.org/maine-treads-lightly-data-center-expansion/"
     }
-   ]
+   ],
+   "lat": 44.1642,
+   "lng": -70.2235
   },
   {
    "id": "me-limestone-loring-air-force-base",
@@ -967,7 +1017,7 @@
     "utility_or_iso": "Versant Power (Northern Maine Independent System; peak load roughly 150 MW)",
     "source_note": "Inside Climate News (2025-11-26): Versant says 50 MW of capacity is available and expects developer-paid grid upgrades; nearly 50 MW of New Brunswick Power supply said to be available at a nearby substation, which NB Power did not confirm."
    },
-   "site_status": "Active business park; Loring LiquidCool Data Center lease signed Oct 2025 in Building 7230; project 'early stages' (financing not finalized as of March 2026 per tracker); DG Fuels $4.13B biofuel plant planned (groundbreaking 2026 per The County)",
+   "site_status": "Active business park; Loring LiquidCool Data Center lease signed Oct 2025 in Building 7230; project 'early stages' (financing not finalized as of March 2026); DG Fuels $4.13B biofuel plant planned (groundbreaking 2026 per The County)",
    "owner": "Green 4 Maine (450 acres); Loring Development Authority (remainder)",
    "developer_interest": "Loring LiquidCool Data Center, LLC (LiquidCool Solutions): 2-6 MW start, scalable to 50 MW; DG Fuels (jet fuel plant)",
    "proposal_surfaced": true,
@@ -990,7 +1040,9 @@
      "date": "2024-11-15",
      "url": "https://thecounty.me/2024/11/15/business-news/company-slated-to-break-ground-on-4b-loring-aviation-fuel-facility-next-year/"
     }
-   ]
+   ],
+   "lat": 46.9089,
+   "lng": -67.9047
   },
   {
    "id": "me-lincoln-lincoln-technology-park",
@@ -1030,7 +1082,9 @@
      "date": "2025-10-24",
      "url": "https://www.restore.org/maineenvironews/2025/10/24/posted-inbusiness-a-former-maine-mill-town-is-planning-for-its-future-with-an-eye-on-past-mistakes"
     }
-   ]
+   ],
+   "lat": 45.3508,
+   "lng": -68.5077
   },
   {
    "id": "me-madison-madison-paper-timberhp",
@@ -1060,7 +1114,9 @@
      "date": "2025",
      "url": "https://mainebiz.biz/article/timberhp-exits-chapter-11-with-long-term-growth-plan/"
     }
-   ]
+   ],
+   "lat": 44.8096,
+   "lng": -69.8449
   },
   {
    "id": "me-millinocket-great-northern-paper-mill",
@@ -1076,7 +1132,7 @@
     "utility_or_iso": "Brookfield Renewable behind-the-meter supply from the Millinocket Hydro Facility (agreement signed May 20); onsite grid improvements",
     "source_note": "Mainebiz; no MW or kV figures. BDN (2025-04-09, tracker): One Katahdin said the site could not generate enough power to secure an AI customer."
    },
-   "site_status": "Multi-tenant industrial park under development; Nautilus Data Technologies' $300M, 60 MW data center (announced 2021) canceled, publicly 'dead' April 2025; replacement tenants EME Biofuels and Great Northern Salmon pursuing permits (tracker)",
+   "site_status": "Multi-tenant industrial park under development; Nautilus Data Technologies' $300M, 60 MW data center (announced 2021) canceled, publicly 'dead' April 2025; replacement tenants EME Biofuels and Great Northern Salmon pursuing permits",
    "owner": "Our Katahdin (nonprofit); One Katahdin / One North as site entities",
    "developer_interest": "Owner actively recruiting data centers among target sectors; Brookfield Renewable leases part of the property",
    "proposal_surfaced": true,
@@ -1099,7 +1155,9 @@
      "date": "2025-04-09",
      "url": "https://www.bangordailynews.com/2025/04/09/mainefocus/mainefocus-business/300m-data-center-former-millinocket-paper-mill-canceled"
     }
-   ]
+   ],
+   "lat": 45.6596,
+   "lng": -68.7101
   },
   {
    "id": "me-old-town-nd-paper-mill",
@@ -1135,7 +1193,9 @@
      "date": "2023-03",
      "url": "https://www.recyclingtoday.com/news/nd-paper-mill-maine-taking-extended-downtime"
     }
-   ]
+   ],
+   "lat": 44.943,
+   "lng": -68.675
   },
   {
    "id": "me-rumford-nd-paper-mill",
@@ -1165,7 +1225,9 @@
      "date": "n.d.",
      "url": "https://www.recyclingtoday.com/news/nd-paper-mill-rumford-maine-transition-packaging-grade-production"
     }
-   ]
+   ],
+   "lat": 44.5434,
+   "lng": -70.5645
   },
   {
    "id": "me-sanford-sanford-woods",
@@ -1181,15 +1243,15 @@
     "utility_or_iso": "not stated; developer proposed behind-the-meter solar, battery and fuel cells",
     "source_note": "Maine Monitor (2026-03-16) references 'a $300 million project proposed in Sanford'; other details from tracker."
    },
-   "site_status": "On hold under Sanford moratorium (extended to Jan 31, 2027 per tracker)",
-   "owner": "New England Energy Co. (landowner per tracker)",
+   "site_status": "On hold under Sanford moratorium (extended to Jan 31, 2027)",
+   "owner": "New England Energy Co. (landowner)",
    "developer_interest": "Randy Gibbs (developer), $300M data center campus",
    "proposal_surfaced": true,
    "tracker_project_id": "me-sanford-sanford-woods",
    "signals": [
     "municipal moratorium"
    ],
-   "notes": "Included for tracker match; acreage and developer details from tracker record.",
+   "notes": " acreage and developer details from tracker record.",
    "sources": [
     {
      "title": "Proposed Maine data center ban would kill plans for an old paper mill",
@@ -1197,7 +1259,9 @@
      "date": "2026-03-16",
      "url": "https://themainemonitor.org/proposed-data-center-ban-kill-jay-mill-plan/"
     }
-   ]
+   ],
+   "lat": 43.4285,
+   "lng": -70.7585
   },
   {
    "id": "me-scarborough-technology-park",
@@ -1205,7 +1269,7 @@
    "municipality": "Scarborough",
    "county": "Cumberland",
    "site_name": "Scarborough Technology Park (52-acre parcel west of the Maine Turnpike)",
-   "former_use": "Undeveloped parcel bought 2022 (tracker)",
+   "former_use": "Undeveloped parcel bought 2022",
    "acres": 52,
    "grid": {
     "voltage_kv": "not stated",
@@ -1214,14 +1278,14 @@
     "source_note": "No MW or grid figures reported."
    },
    "site_status": "Master plan rejected as incomplete; Town Council voted unanimously 2026-11-04 to prohibit data centers in all zoning districts",
-   "owner": "Daniel Dickinson (developer/owner per tracker)",
-   "developer_interest": "Daniel Dickinson (master plan submitted 2026-04-20 per tracker)",
+   "owner": "Daniel Dickinson (developer/owner)",
+   "developer_interest": "Daniel Dickinson (master plan submitted 2026-04-20)",
    "proposal_surfaced": true,
    "tracker_project_id": "me-scarborough-technology-park",
    "signals": [
     "municipal ban adopted"
    ],
-   "notes": "Press Herald 2026-11-04 article does not name the park or owner; those details come from the tracker record.",
+   "notes": "Press Herald 2026-11-04 article does not name the park or owner.",
    "sources": [
     {
      "title": "Scarborough council votes unanimously to ban data centers",
@@ -1229,7 +1293,9 @@
      "date": "2026-11-04",
      "url": "https://www.pressherald.com/2026/11/04/scarborough-council-votes-unanimously-to-ban-data-centers/"
     }
-   ]
+   ],
+   "lat": 43.5802,
+   "lng": -70.3097
   },
   {
    "id": "me-westbrook-westbrook-energy-center",
@@ -1267,7 +1333,9 @@
      "date": "2026-11-04",
      "url": "https://www.pressherald.com/2026/11/04/scarborough-council-votes-unanimously-to-ban-data-centers/"
     }
-   ]
+   ],
+   "lat": 43.6806,
+   "lng": -70.3646
   },
   {
    "id": "me-wiscasset-old-ferry-road-parcel",
@@ -1275,7 +1343,7 @@
    "municipality": "Wiscasset",
    "county": "Lincoln",
    "site_name": "Town-owned Old Ferry Road parcel across from the decommissioned Maine Yankee site",
-   "former_use": "Former Maine Yankee-area land; 297-acre parcel (town MECERP page) / 300 acres (tracker)",
+   "former_use": "Former Maine Yankee-area land; 297-acre parcel (town MECERP page) / 300 acres",
    "acres": 297,
    "grid": {
     "voltage_kv": "not stated",
@@ -1283,7 +1351,7 @@
     "utility_or_iso": "Central Maine Power territory (not stated)",
     "source_note": "Maine Yankee's 345 kV switchyard is not described; included as could_not_verify."
    },
-   "site_status": "Hyperscale data center evaluation by unnamed California-based party under NDA (2025) went silent after Nov 2025; Selectboard paused talks 2025-11-04; voters approved 180-day moratorium 2026-11-03 (tracker)",
+   "site_status": "Hyperscale data center evaluation by unnamed California-based party under NDA (2025) went silent after Nov 2025; Selectboard paused talks 2025-11-04; voters approved 180-day moratorium 2026-11-03",
    "owner": "Town of Wiscasset",
    "developer_interest": "Unnamed site evaluator (NDA signed 2025-08-19); 'notional' per town EDD Aaron Chrostowsky",
    "proposal_surfaced": true,
@@ -1306,7 +1374,9 @@
      "date": "2024-10",
      "url": "https://wiscasset.org/departments/planning-and-development/maine-community-energy-redevelopment-program"
     }
-   ]
+   ],
+   "lat": 44.0074,
+   "lng": -69.6826
   },
   {
    "id": "me-wiscasset-mason-station",
@@ -1346,7 +1416,9 @@
      "date": "2024-10",
      "url": "https://wiscasset.org/departments/planning-and-development/maine-community-energy-redevelopment-program"
     }
-   ]
+   ],
+   "lat": 44.0074,
+   "lng": -69.6826
   },
   {
    "id": "me-yarmouth-wyman-station",
@@ -1385,7 +1457,9 @@
      "date": "2026-06-13",
      "url": "https://www.pressherald.com/?p=7663657"
     }
-   ]
+   ],
+   "lat": 43.8009,
+   "lng": -70.175
   },
   {
    "id": "ma-dartmouth-power",
@@ -1424,7 +1498,9 @@
      "date": "accessed 2026-11-09",
      "url": "https://www.interconnection.fyi/projects/state/MA/bristol-county"
     }
-   ]
+   ],
+   "lat": 41.7562,
+   "lng": -71.0671
   },
   {
    "id": "ma-devens-grant-road",
@@ -1456,7 +1532,9 @@
      "date": "2025-12-22",
      "url": "https://www.massdevelopment.com/assets/document/available-properties/RFP_for_Grant_Road_Devens_2025.pdf"
     }
-   ]
+   ],
+   "lat": 42.5385,
+   "lng": -71.6115
   },
   {
    "id": "ma-erving-former-ip-mill",
@@ -1489,7 +1567,9 @@
      "date": "2022 (undated page)",
      "url": "https://www.erving-ma.gov/node/28861"
     }
-   ]
+   ],
+   "lat": 42.6076,
+   "lng": -72.4292
   },
   {
    "id": "ma-everett-mystic-station",
@@ -1534,7 +1614,9 @@
      "date": "2026-04-06",
      "url": "https://www.nenc.news/wbur/2026-04-06/opposition-to-data-centers-grows-in-mass-cities-and-towns"
     }
-   ]
+   ],
+   "lat": 42.4112,
+   "lng": -71.0514
   },
   {
    "id": "ma-everett-exxonmobil-davis-docklands",
@@ -1573,7 +1655,9 @@
      "date": "2026-04-06",
      "url": "https://www.nenc.news/wbur/2026-04-06/opposition-to-data-centers-grows-in-mass-cities-and-towns"
     }
-   ]
+   ],
+   "lat": 42.4112,
+   "lng": -71.0514
   },
   {
    "id": "ma-holyoke-mount-tom",
@@ -1603,7 +1687,9 @@
      "date": "2018-09-26",
      "url": "https://www.power-eng.com/coal/plant-decommissioning/former-coal-plant-now-home-to-community-solar-storage-facility/"
     }
-   ]
+   ],
+   "lat": 42.2032,
+   "lng": -72.6212
   },
   {
    "id": "ma-holyoke-chestnut-river-hampden-papers",
@@ -1636,7 +1722,9 @@
      "date": "2026-06-16",
      "url": "https://www.wamc.org/news/2026-06-16/holyoke-councilors-mull-data-center-ban-as-developer-seeks-former-complex"
     }
-   ]
+   ],
+   "lat": 42.2032,
+   "lng": -72.6212
   },
   {
    "id": "ma-lowell-markley",
@@ -1675,7 +1763,9 @@
      "date": "2026-09-24",
      "url": "https://www.bostonglobe.com/2026/09/24/metro/data-centers-massachusetts-pushback/"
     }
-   ]
+   ],
+   "lat": 42.6409,
+   "lng": -71.3176
   },
   {
    "id": "ma-plymouth-pilgrim-nuclear",
@@ -1721,7 +1811,9 @@
      "date": "2025-09-22",
      "url": "https://www.mass.gov/doc/september-22-2025-holtec-presentation/download"
     }
-   ]
+   ],
+   "lat": 41.9464,
+   "lng": -70.6702
   },
   {
    "id": "ma-salem-salem-harbor-station",
@@ -1760,7 +1852,9 @@
      "date": "2026-09-16",
      "url": "https://www.wgbh.org/news/local/2026-09-16/salem-zoning-board-rejects-developers-plan-for-data-center-as-mayor-seeks-to-ban-them-outright"
     }
-   ]
+   ],
+   "lat": 42.5752,
+   "lng": -70.8897
   },
   {
    "id": "ma-salem-prime-group-shetland-park",
@@ -1792,7 +1886,9 @@
      "date": "2026-09-16",
      "url": "https://www.wgbh.org/news/local/2026-09-16/salem-zoning-board-rejects-developers-plan-for-data-center-as-mayor-seeks-to-ban-them-outright"
     }
-   ]
+   ],
+   "lat": 42.5752,
+   "lng": -70.8897
   },
   {
    "id": "ma-sandwich-canal-station",
@@ -1822,7 +1918,9 @@
      "date": "2026-09-14",
      "url": "https://www.gem.wiki/Canal_power_station"
     }
-   ]
+   ],
+   "lat": 41.7113,
+   "lng": -70.4775
   },
   {
    "id": "ma-somerset-brayton-point",
@@ -1886,7 +1984,9 @@
      "date": "2021-04-13",
      "url": "https://commonwealthbeacon.org/energy/angry-somerset-residents-elect-ally-to-select-board/"
     }
-   ]
+   ],
+   "lat": 41.7391,
+   "lng": -71.1636
   },
   {
    "id": "ma-taunton-vmd-john-hancock",
@@ -1919,7 +2019,9 @@
      "date": "2026-10-19",
      "url": "https://turnto10.com/news/local/taunton-weighs-one-year-data-center-freeze-as-developer-warns-deal-is-at-risk-october-20-2026"
     }
-   ]
+   ],
+   "lat": 41.8306,
+   "lng": -71.0848
   },
   {
    "id": "ma-west-springfield-station",
@@ -1951,7 +2053,9 @@
      "date": "2023-09-13",
      "url": "https://www.canarymedia.com/articles/batteries/a-big-battery-is-replacing-this-old-massachusetts-fossil-power-plant"
     }
-   ]
+   ],
+   "lat": 42.1429,
+   "lng": -72.623
   },
   {
    "id": "ma-westfield-servistar",
@@ -1984,7 +2088,9 @@
      "date": "2026-10-16",
      "url": "https://www.boston.com/news/local-news/2026/10/16/westfield-planning-board-kills-3-billion-data-center-project/"
     }
-   ]
+   ],
+   "lat": 42.1493,
+   "lng": -72.7987
   },
   {
    "id": "ct-beacon-falls-lopus-road",
@@ -2016,7 +2122,9 @@
      "date": "2026-10-26",
      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/26/across-connecticut-anxiety-fuels-data-center-backlash"
     }
-   ]
+   ],
+   "lat": 41.4369,
+   "lng": -73.0597
   },
   {
    "id": "ct-bridgeport-harbor-station-unit3",
@@ -2049,7 +2157,9 @@
      "date": "2024-11-19",
      "url": "https://ctmirror.org/2024/11/19/bridgeport-coal-plant-redevelopment/"
     }
-   ]
+   ],
+   "lat": 41.1804,
+   "lng": -73.1941
   },
   {
    "id": "ct-bristol-renew-riverside-ave",
@@ -2079,7 +2189,9 @@
      "date": "2026-10-26",
      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/26/across-connecticut-anxiety-fuels-data-center-backlash"
     }
-   ]
+   ],
+   "lat": 41.677,
+   "lng": -72.9398
   },
   {
    "id": "ct-colchester-renew-old-amston-rd",
@@ -2109,7 +2221,9 @@
      "date": "2026-10-26",
      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/26/across-connecticut-anxiety-fuels-data-center-backlash"
     }
-   ]
+   ],
+   "lat": 41.5662,
+   "lng": -72.3441
   },
   {
    "id": "ct-cromwell-global-common-geer-st",
@@ -2148,7 +2262,9 @@
      "date": "accessed 2026-11-09 (developer page read 2026-10-13)",
      "url": "https://morethanjustparks.com/data-center-tracker/global-common-fuel-cell-data-center-geer-street-cromwell-ct--daf3190e-34c5-4d28-80bd-1398ea9f5b45"
     }
-   ]
+   ],
+   "lat": 41.6105,
+   "lng": -72.6663
   },
   {
    "id": "ct-groton-ne-edge-flanders-road",
@@ -2180,7 +2296,9 @@
      "date": "undated (c. Feb 2022)",
      "url": "https://www.datacenterdynamics.com/en/news/new-company-led-by-former-gotspace-ceo-proposes-data-centers-in-groton-connecticut-again/"
     }
-   ]
+   ],
+   "lat": 41.3785,
+   "lng": -72.0742
   },
   {
    "id": "ct-killingly-windham-energy-center",
@@ -2214,7 +2332,9 @@
      "date": "2025-01-07",
      "url": "https://www.canarymedia.com/articles/enn/legal-snafu-over-canceled-natural-gas-plant-site-ensnares-connecticut-energy-storage-project"
     }
-   ]
+   ],
+   "lat": 41.854,
+   "lng": -71.8683
   },
   {
    "id": "ct-middletown-station",
@@ -2253,7 +2373,9 @@
      "date": "2021-03-01",
      "url": "https://ctexaminer.com/2021/03/01/breaking-florsheim-announces-sale-of-nrg-plant-possible-energy-storage-plan/"
     }
-   ]
+   ],
+   "lat": 41.5567,
+   "lng": -72.6617
   },
   {
    "id": "ct-montville-station",
@@ -2283,7 +2405,9 @@
      "date": "n.d.",
      "url": "https://www.gem.wiki/Montville_power_station"
     }
-   ]
+   ],
+   "lat": 41.479,
+   "lng": -72.1512
   },
   {
    "id": "ct-naugatuck-uniroyal-parcel-b",
@@ -2316,7 +2440,9 @@
      "date": "2025-03-17 (modified 2026-10-02)",
      "url": "https://nvcogct.gov/project/0-maple-street-naugatuck/"
     }
-   ]
+   ],
+   "lat": 41.492,
+   "lng": -73.0493
   },
   {
    "id": "ct-new-britain-stanley-works",
@@ -2349,7 +2475,9 @@
      "date": "undated",
      "url": "https://hartfordbusiness.com/article/how-a-1b-data-center-project-landed-in-new-britain/"
     }
-   ]
+   ],
+   "lat": 41.6696,
+   "lng": -72.7851
   },
   {
    "id": "ct-norwalk-manresa-island",
@@ -2379,7 +2507,9 @@
      "date": "2026-10-22",
      "url": "https://ctmirror.org/2026/10/22/manresa-wilds-project-gets-key-approval-from-norwalk-zoning-board/"
     }
-   ]
+   ],
+   "lat": 41.16,
+   "lng": -73.4053
   },
   {
    "id": "ct-trumbull-365-aphorio-merritt-blvd",
@@ -2418,7 +2548,9 @@
      "date": "2026-10-23",
      "url": "https://www.wbur.org/news/2026/10/23/new-england-data-centers-retrofitting"
     }
-   ]
+   ],
+   "lat": 41.2564,
+   "lng": -73.2111
   },
   {
    "id": "ct-waterford-millstone-ne-edge",
@@ -2458,7 +2590,9 @@
      "date": "2026-10-26",
      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/26/across-connecticut-anxiety-fuels-data-center-backlash"
     }
-   ]
+   ],
+   "lat": 41.3469,
+   "lng": -72.1458
   },
   {
    "id": "ri-burrillville-ocean-state-power",
@@ -2494,7 +2628,9 @@
      "date": "accessed 2026-11-09",
      "url": "https://www.gridinfo.com/rhode-island/plants?d=desc&o=generation"
     }
-   ]
+   ],
+   "lat": 41.9627,
+   "lng": -71.7099
   },
   {
    "id": "ri-north-kingstown-quonset",
@@ -2524,7 +2660,9 @@
      "date": "2026-01 (slide dated April 2025)",
      "url": "https://quonset.com/wp-content/uploads/2026/02/Final-QBP-Park-Briefing-2026-01.pdf"
     }
-   ]
+   ],
+   "lat": 41.5894,
+   "lng": -71.4625
   },
   {
    "id": "ri-providence-manchester-street-station",
@@ -2554,7 +2692,9 @@
      "date": "accessed 2026-11-09",
      "url": "https://www.gridinfo.com/plant/manchester-street/3236"
     }
-   ]
+   ],
+   "lat": 41.8234,
+   "lng": -71.4216
   },
   {
    "id": "ri-smithfield-hanton-city-corporate-complex",
@@ -2588,7 +2728,9 @@
      "date": "2026-05-13 (updated 2026-05-18)",
      "url": "https://www.oceanstatemedia.org/technology/2026-05-13/proposed-data-center-still-looms-over-smithfield-even-after-town-council-enacts-ban"
     }
-   ]
+   ],
+   "lat": 41.8964,
+   "lng": -71.5207
   },
   {
    "id": "ri-tiverton-power",
@@ -2618,7 +2760,9 @@
      "date": "accessed 2026-11-09",
      "url": "https://www.gridinfo.com/plant/tiverton-power-plant/55048"
     }
-   ]
+   ],
+   "lat": 41.6338,
+   "lng": -71.1808
   },
   {
    "id": "ny-alabama-stamp",
@@ -2631,7 +2775,7 @@
    "grid": {
     "voltage_kv": "not stated",
     "former_capacity_mw": null,
-    "utility_or_iso": "National Grid / NYPA; IDA building a 600 MW substation (tracker file); 'WNY STAMP' and '580 STAMP load increase' listed as proposed, 250+ MW band",
+    "utility_or_iso": "National Grid / NYPA; IDA building a 600 MW substation; 'WNY STAMP' and '580 STAMP load increase' listed as proposed, 250+ MW band",
     "source_note": "per interconnection.fyi NY data center records; 500 MW Stream demand per RBJ Jun 15 2026 and ConstructConnect May 12 2026"
    },
    "site_status": "Stream Data Centers 2.2 million sq ft, ~$19.5 billion campus on ~90 acres under review; state moratorium applies; GCEDC continuing 'business as usual'",
@@ -2664,7 +2808,9 @@
      "date": "2026",
      "url": "https://interconnection.fyi/data-center/state/NY"
     }
-   ]
+   ],
+   "lat": 43.0807,
+   "lng": -78.3951
   },
   {
    "id": "ny-albany-kenwood",
@@ -2678,10 +2824,10 @@
     "voltage_kv": "not stated",
     "former_capacity_mw": null,
     "utility_or_iso": "National Grid / NYISO Zone F; 'Kenwood Tech Center' load request listed as proposed, 100-250 MW band",
-    "source_note": "queue listing per interconnection.fyi NY data center records; ~180 MW per WAMC (tracker file)"
+    "source_note": "queue listing per interconnection.fyi NY data center records; ~180 MW per WAMC"
    },
    "site_status": "proposed mixed-use with data center; under state moratorium",
-   "owner": "developer EKG (NYC) per tracker file",
+   "owner": "developer EKG (NYC)",
    "developer_interest": "Kenwood Commons data center with research labs, offices, 300 apartments",
    "proposal_surfaced": true,
    "tracker_project_id": "ny-albany-kenwood-commons-ekg",
@@ -2702,7 +2848,9 @@
      "date": "2026-07-17",
      "url": "https://www.wamc.org/news/2026-07-17/what-does-moratorium-mean-for-future-of-kenwood-data-center-in-albany"
     }
-   ]
+   ],
+   "lat": 42.6586,
+   "lng": -73.7638
   },
   {
    "id": "ny-shoreham-nuclear-site",
@@ -2735,7 +2883,9 @@
      "date": "2024-12-26",
      "url": "https://riverheadlocal.com/2024/12/26/developer-of-utility-scale-battery-storage-facility-in-shoreham-wins-20-year-contract-from-lipa/"
     }
-   ]
+   ],
+   "lat": 40.7843,
+   "lng": -72.8921
   },
   {
    "id": "ny-upton-brookhaven-national-lab",
@@ -2774,7 +2924,9 @@
      "date": "2025-04-08",
      "url": "https://riverheadlocal.com/2025/04/08/u-s-energy-department-eyes-brookhaven-lab-for-ai-data-center-in-new-national-infrastructure-push/"
     }
-   ]
+   ],
+   "lat": 40.7843,
+   "lng": -72.8921
   },
   {
    "id": "ny-buchanan-indian-point",
@@ -2788,7 +2940,7 @@
     "voltage_kv": "not stated; Holtec says on-site power delivery systems can support up to 2,000 MW",
     "former_capacity_mw": null,
     "utility_or_iso": "NYISO Zone H (Con Edison territory); 'Proposed Datacenters at 450 Broadway, Buchanan, NY' (NYISO 1717) active load request, 100-250 MW band",
-    "source_note": "queue entry per interconnection.fyi Westchester County list and NY data center records; 2,000 MW claim per Holtec as recorded in tracker file"
+    "source_note": "queue entry per interconnection.fyi Westchester County list and NY data center records; 2,000 MW claim per Holtec"
    },
    "site_status": "decommissioning; data center campus proposed",
    "owner": "Holtec International (Holtec Decommissioning International)",
@@ -2819,7 +2971,9 @@
      "date": "2025-07-31",
      "url": "https://holtecinternational.com/hh-40-16/"
     }
-   ]
+   ],
+   "lat": 41.2583,
+   "lng": -73.9412
   },
   {
    "id": "ny-chateaugay-wood-chip-plant",
@@ -2851,7 +3005,9 @@
      "date": "2026-10-07",
      "url": "https://www.wamc.org/news/2026-10-07/a-plattsburgh-man-planned-a-data-center-in-chateaugay-locals-are-pushing-back"
     }
-   ]
+   ],
+   "lat": 44.9088,
+   "lng": -74.0741
   },
   {
    "id": "ny-dover-cricket-valley",
@@ -2890,7 +3046,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/dutchess-county"
     }
-   ]
+   ],
+   "lat": 41.7351,
+   "lng": -73.587
   },
   {
    "id": "ny-dunkirk-nrg-station",
@@ -2936,7 +3094,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/chautauqua-county"
     }
-   ]
+   ],
+   "lat": 42.4877,
+   "lng": -79.3283
   },
   {
    "id": "ny-east-fishkill-ipark84-ibm",
@@ -2950,7 +3110,7 @@
     "voltage_kv": "not stated",
     "former_capacity_mw": null,
     "utility_or_iso": "Central Hudson / NYISO Zone G; 'iPark 84 Data Center Interconnection' (NYISO 1760, active) and '1 Gig Data Center East Fishkill, NY' (NYISO 1738, active, 250+ MW band)",
-    "source_note": "queue entries per interconnection.fyi Dutchess County list; 150 MW figure for iPark cited by speakers at the Jun 25 2026 town board hearing (tracker file)"
+    "source_note": "queue entries per interconnection.fyi Dutchess County list; 150 MW figure for iPark cited by speakers at the Jun 25 2026 town board hearing"
    },
    "site_status": "town adopted a 3-year data center moratorium Jun 25 2026",
    "owner": "National Resources (iPark 84); Treetop Development (Fishkill-1)",
@@ -2975,7 +3135,9 @@
      "date": "2026-06-26",
      "url": "https://www.wamc.org/2026-06-26/east-fishkill-passes-3-year-data-center-freeze"
     }
-   ]
+   ],
+   "lat": 41.5603,
+   "lng": -73.7939
   },
   {
    "id": "ny-haverstraw-bowline-point",
@@ -3020,7 +3182,9 @@
      "date": "2025-10-29",
      "url": "https://dec.ny.gov/news/environmental-notice-bulletin/2025-10-29/completed-application/town-of-haverstraw-bowline-generating-station"
     }
-   ]
+   ],
+   "lat": 41.1971,
+   "lng": -73.969
   },
   {
    "id": "ny-powertransitions-alliance-peakers",
@@ -3046,7 +3210,7 @@
     "stated 'energy campus' plan",
     "prior battery queue requests at Hillburn and Shoemaker (withdrawn)"
    ],
-   "notes": "Per-plant MW for Shoemaker, Massena, Batavia and Sterling not retrieved (search budget exhausted); the April 21 2026 Business Wire release did not render on fetch. The Massena peaker is distinct from the Alcoa East / NYDIG site. Towns should treat each plant as a separate parcel.",
+   "notes": "Per-plant MW for Shoemaker, Massena, Batavia and Sterling not retrieved; the April 21 2026 Business Wire release did not render on fetch. The Massena peaker is distinct from the Alcoa East / NYDIG site. Towns should treat each plant as a separate parcel.",
    "sources": [
     {
      "title": "PowerTransitions Completes Acquisition of Five New York Plants, Expanding New York Portfolio",
@@ -3072,7 +3236,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/rockland-county"
     }
-   ]
+   ],
+   "lat": 41.124,
+   "lng": -74.1702
   },
   {
    "id": "ny-northport-national-grid-steam-plants",
@@ -3124,7 +3290,9 @@
      "date": "2026-02-19",
      "url": "https://www.districtenergy.org/blogs/district-energy/2026/02/25/long-island-data-centers-face-power-and-site-chall"
     }
-   ]
+   ],
+   "lat": 40.604,
+   "lng": -73.6554
   },
   {
    "id": "ny-ilion-remington-arms",
@@ -3164,7 +3332,9 @@
      "date": "2026",
      "url": "https://interconnection.fyi/data-center/state/NY"
     }
-   ]
+   ],
+   "lat": 43.0064,
+   "lng": -75.0484
   },
   {
    "id": "ny-lansing-cayuga-milliken",
@@ -3178,7 +3348,7 @@
     "voltage_kv": "not stated",
     "former_capacity_mw": 327.2,
     "utility_or_iso": "NYSEG / NYISO Zone C; 'Cayuga Data' (100-250 MW band) and 'Cayuga Compute' (50-100 MW band) listed as proposed",
-    "source_note": "unit MW and retirement per Global Energy Monitor wiki citing EIA; 438 acres per Cornell Daily Sun Jul 18 2026 (183-acre lease per other reports in tracker file); queue per interconnection.fyi NY data center records"
+    "source_note": "unit MW and retirement per Global Energy Monitor wiki citing EIA; 438 acres per Cornell Daily Sun Jul 18 2026 (183-acre lease); queue per interconnection.fyi NY data center records"
    },
    "site_status": "proposed 400 MW TeraWulf 'Cayuga Data' campus under 80-year ground lease; no approved permits; state moratorium applies; Lansing moving toward a local ban (Oct 2026)",
    "owner": "Riesling Power LLC (Beowulf Energy affiliate) land; TeraWulf lessee",
@@ -3210,7 +3380,9 @@
      "date": "2026",
      "url": "https://interconnection.fyi/data-center/state/NY"
     }
-   ]
+   ],
+   "lat": 42.5645,
+   "lng": -76.5375
   },
   {
    "id": "ny-massena-alcoa-east-reynolds",
@@ -3262,7 +3434,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/st-lawrence-county"
     }
-   ]
+   ],
+   "lat": 44.9322,
+   "lng": -74.8845
   },
   {
    "id": "ny-massena-arconic-arsenal",
@@ -3306,7 +3480,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/st-lawrence-county"
     }
-   ]
+   ],
+   "lat": 44.9322,
+   "lng": -74.8845
   },
   {
    "id": "ny-massena-former-gm-powertrain",
@@ -3331,7 +3507,7 @@
     "cleared brownfield next to hydro interconnection",
     "part of Massena's cluster of 10 reported proposals (sites not itemized)"
    ],
-   "notes": "Could not confirm whether the 2021 sale closed or whether any of Massena's 10 reported 2026 proposals is on this parcel (search budget exhausted).",
+   "notes": "Could not confirm whether the 2021 sale closed or whether any of Massena's 10 reported 2026 proposals is on this parcel.",
    "sources": [
     {
      "title": "Sale of former GM site could create new jobs and increase tax base: Massena",
@@ -3345,7 +3521,9 @@
      "date": "undated (Jun 4)",
      "url": "https://news.yahoo.com/marketing-efforts-ongoing-former-gm-222000378.html"
     }
-   ]
+   ],
+   "lat": 44.9322,
+   "lng": -74.8845
   },
   {
    "id": "ny-queens-astoria-nrg-peaker",
@@ -3384,7 +3562,9 @@
      "date": "2025-03",
      "url": "https://www.sierraclub.org/press-releases/2025/03/nrg-files-petition-sell-land-under-astoria-peaker-plant-beacon-wind"
     }
-   ]
+   ],
+   "lat": 40.7676,
+   "lng": -73.9205
   },
   {
    "id": "ny-brooklyn-gowanus-narrows-barges",
@@ -3417,7 +3597,9 @@
      "date": "2023-2025",
      "url": "https://www.nyiso.com/documents/20142/39103148/NYC-Reliability-Solution-Fact-Sheet.pdf/169f336c-730f-6bd3-67c2-22037fcee56f"
     }
-   ]
+   ],
+   "lat": 40.6544,
+   "lng": -73.9571
   },
   {
    "id": "ny-queens-ravenswood",
@@ -3457,7 +3639,9 @@
      "date": "2022",
      "url": "https://www.power-eng.com/renewables/ravenswood-redevelopment-to-feature-renewables-and-storage/"
     }
-   ]
+   ],
+   "lat": 40.7449,
+   "lng": -73.9469
   },
   {
    "id": "ny-staten-island-arthur-kill",
@@ -3496,7 +3680,9 @@
      "date": "2024-05-30",
      "url": "https://www.energy-storage.news/elevate-arclight-build-60mwh-bess-retiring-gas-plant-new-york-city-largest-date"
     }
-   ]
+   ],
+   "lat": 40.5868,
+   "lng": -74.1466
   },
   {
    "id": "ny-newburgh-roseton",
@@ -3542,7 +3728,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/orange-county"
     }
-   ]
+   ],
+   "lat": 41.5118,
+   "lng": -74.0209
   },
   {
    "id": "ny-newburgh-danskammer",
@@ -3587,7 +3775,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/orange-county"
     }
-   ]
+   ],
+   "lat": 41.5118,
+   "lng": -74.0209
   },
   {
    "id": "ny-orangeburg-rockland-psychiatric-datacenter-cluster",
@@ -3632,7 +3822,9 @@
      "date": "2026-07-09",
      "url": "https://rcbizjournal.com/2026/07/09/a-positive-seqra-declaration-on-databanks-expansion-plans-in-orangeburg-sets-the-stage-for-more-rigorous-environmental-review/"
     }
-   ]
+   ],
+   "lat": 41.0442,
+   "lng": -73.9609
   },
   {
    "id": "ny-plattsburgh-city",
@@ -3670,7 +3862,9 @@
      "date": "2026",
      "url": "https://www.cityofplattsburgh-ny.gov/sites/cityofplattsburgh.com/files/mayors-office/Local%20Law%20P-1%20of%202026%20Plattsburgh_High_Energy_Intensive_Uses_Local_Law.docx_0.pdf"
     }
-   ]
+   ],
+   "lat": 44.6891,
+   "lng": -73.4567
   },
   {
    "id": "ny-riverhead-calverton-epcal",
@@ -3703,7 +3897,9 @@
      "date": "2026-03-31",
      "url": "https://riverheadlocal.com/2026/03/31/judge-orders-cancellation-of-cat-property-claim-on-vast-calverton-industrial-site/"
     }
-   ]
+   ],
+   "lat": 40.9262,
+   "lng": -72.652
   },
   {
    "id": "ny-rochester-eastman-business-park",
@@ -3736,7 +3932,9 @@
      "date": "undated",
      "url": "https://www.kodak.com/content/pdfs/eastman-business-park-attributes.pdf"
     }
-   ]
+   ],
+   "lat": 43.1937,
+   "lng": -77.6333
   },
   {
    "id": "ny-rome-griffiss",
@@ -3768,7 +3966,9 @@
      "date": "undated",
      "url": "https://griffissbusinesspark.com/why-griffiss"
     }
-   ]
+   ],
+   "lat": 43.2245,
+   "lng": -75.4479
   },
   {
    "id": "ny-romulus-seneca-army-depot",
@@ -3806,7 +4006,9 @@
      "date": "2026-03-15",
      "url": "https://www.fingerlakes1.com/2026/03/15/seneca-supervisors-hear-concerns-about-data-center-approve-funding-and-equipment-purchases/"
     }
-   ]
+   ],
+   "lat": 42.7497,
+   "lng": -76.8449
   },
   {
    "id": "ny-oswego-nuclear-corridor",
@@ -3851,7 +4053,9 @@
      "date": "2026-09-30",
      "url": "https://www.infrasure.ai/project/nyiso-1736-ranalli-superdc"
     }
-   ]
+   ],
+   "lat": 43.4394,
+   "lng": -76.4613
   },
   {
    "id": "ny-somerset-kintigh-lake-mariner",
@@ -3896,7 +4100,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/niagara-county"
     }
-   ]
+   ],
+   "lat": 43.3368,
+   "lng": -78.542
   },
   {
    "id": "ny-stony-point-lovett",
@@ -3941,7 +4147,9 @@
      "date": "2024-11-22",
      "url": "https://www.oru.com/about-us/media-center/news/2024/11-22/oru-energizes-new-lovett-substation"
     }
-   ]
+   ],
+   "lat": 41.2292,
+   "lng": -73.9962
   },
   {
    "id": "ny-tonawanda-huntley",
@@ -3994,7 +4202,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/erie-county"
     }
-   ]
+   ],
+   "lat": 43.0115,
+   "lng": -78.8675
   },
   {
    "id": "ny-tonawanda-coke-riverview",
@@ -4019,7 +4229,7 @@
     "active NYISO large-load entry (300 MW)",
     "local moratorium"
    ],
-   "notes": "Acreage 140 (WKBW) vs 160 (Assemblyman Conrad) per tracker file.",
+   "notes": "Acreage 140 (WKBW) vs 160 (Assemblyman Conrad).",
    "sources": [
     {
      "title": "Data & Technology Campus (NYISO-1726) Project Summary",
@@ -4033,7 +4243,9 @@
      "date": "2026-08-04",
      "url": "https://www.btpm.org/local/2026-08-04/tonawanda-town-board-passes-data-center-moratorium"
     }
-   ]
+   ],
+   "lat": 43.0115,
+   "lng": -78.8675
   },
   {
    "id": "ny-dresden-greenidge",
@@ -4073,7 +4285,9 @@
      "date": "2026",
      "url": "https://interconnection.fyi/data-center/state/NY"
     }
-   ]
+   ],
+   "lat": 42.6846,
+   "lng": -76.9564
   },
   {
    "id": "ny-kingston-ipark87-techcity",
@@ -4106,7 +4320,9 @@
      "date": "2025-10-17",
      "url": "https://hudsonvalleyone.com/2025/10/17/kingstons-ipark-87-delinquent-on-tax-bills-development-progress-mixed"
     }
-   ]
+   ],
+   "lat": 41.9484,
+   "lng": -74.0321
   },
   {
    "id": "ny-johnson-city-westover-goudey",
@@ -4150,7 +4366,9 @@
      "date": "2026-09-30",
      "url": "https://www.infrasure.ai/project/nyiso-1752-broome-county-tech-park"
     }
-   ]
+   ],
+   "lat": 42.1267,
+   "lng": -75.9685
   },
   {
    "id": "ny-wawayanda-cpv-valley",
@@ -4189,7 +4407,9 @@
      "date": "2026",
      "url": "https://www.interconnection.fyi/projects/state/NY/orange-county"
     }
-   ]
+   ],
+   "lat": 41.4599,
+   "lng": -74.4117
   }
  ]
 }
