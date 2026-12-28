@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-28",
  "projects": [
   {
    "id": "nh-bow-merrimack-station",
@@ -80,10 +80,10 @@
    "investment_usd": null,
    "type": "data center with on-site natural-gas-fueled microgrid (fuel cells fed from Enbridge/Algonquin pipelines on site)",
    "status": "proposed",
-   "status_detail": "No formal zoning or site plan application filed as of 2026-11-05; developer has said it intends to seek approval in early 2027. Planning and Zoning Commission rejected a one-year moratorium 5-2 on 2026-09-24; a six-month moratorium and a resident-filed zoning text amendment are scheduled for a 2026-12-03 hearing. Town Council to discuss an ordinance banning tax abatements and host agreements for data centers on 2026-11-18.",
+   "status_detail": "No formal application filed. The Planning and Zoning Commission adopted a six-month moratorium on 2026-12-03, and the Town Council barred tax incentives for data centers on 2026-12-15. A 400 sq ft accessory-use limit is to be discussed 2027-01-05.",
    "first_public": "2026-09",
-   "latest_event_date": "2026-11-17",
-   "latest_event": "Global Common hosted a public site tour on 2026-11-17 and released a revised site map moving the nearest building about 1,500 feet from Cromwell Middle School and adding a solar field, 15-foot berm and sound wall; CEO Bob Foxen said no formal application had been submitted and the company would see how the moratorium plays out first.",
+   "latest_event_date": "2026-12-15",
+   "latest_event": "The Town Council unanimously passed an ordinance barring tax abatements and incentives for data centers. The resident text amendment was withdrawn and the 2026-12-17 hearing canceled.",
    "officials": [
     "James Demetriades, Mayor, Cromwell",
     "Anthony Salvatore, Town Manager, Cromwell",
@@ -129,6 +129,18 @@
      "outlet": "WFSB",
      "date": "2026-11-10",
      "url": "https://www.wfsb.com/2026/11/10/cromwell-board-education-expected-weigh-planned-data-center-meeting/"
+    },
+    {
+     "title": "Cromwell considers ban on tax incentives for data centers",
+     "outlet": "WFSB",
+     "date": "2026-12-15",
+     "url": "https://www.wfsb.com/2026/12/15/cromwell-considers-ban-tax-incentives-data-centers/"
+    },
+    {
+     "title": "Amid data center moratorium, Cromwell council votes not to give future facilities tax incentives",
+     "outlet": "WTNH",
+     "date": "2026-12-16",
+     "url": "https://www.wtnh.com/news/connecticut/middlesex/amid-data-center-moratorium-cromwell-council-votes-not-to-give-future-facilities-tax-incentives/"
     }
    ],
    "lat": 41.6105,
@@ -263,10 +275,10 @@
    "investment_usd": null,
    "type": "immersion-cooled 'micro' data center with diesel backup generators",
    "status": "under_review",
-   "status_detail": "Hearing continued to 2026-11-18 after Planning Board deferred its decision on 2026-10-26; Mayor Byron Champlin said the city is not considering a moratorium or ban. A building permit was reported issued per Boston Globe. No outcome of the 2026-11-18 meeting found in published coverage as of 2026-11-19.",
+   "status_detail": "Planning Board review postponed again. A reader letter in the Concord Monitor (2026-12-15) says the item is on the January 2027 agenda; the Record has not confirmed a date. Mayor Byron Champlin has said the city is not considering a moratorium or ban.",
    "first_public": "2026-09",
-   "latest_event_date": "2026-10-26",
-   "latest_event": "Concord Planning Board deferred its decision and continued the public hearing to November 18, requesting an independent analysis of electricity usage and grid impact.",
+   "latest_event_date": "2026-12-15",
+   "latest_event": "Review reported postponed to the January 2027 Planning Board agenda (reader letter; date not confirmed).",
    "officials": [
     "Ryan Howard, CEO, Levitate Inc.",
     "Ari Pollack, land use attorney, Gallagher, Callahan and Gartrell (applicant)",
@@ -293,6 +305,12 @@
      "outlet": "Boston Globe",
      "date": "2026-11-16",
      "url": "https://bostonglobe.com/2026/11/16/business/small-data-centers-backlash-salem-concord/"
+    },
+    {
+     "title": "Letter: Proposed micro data center hiding in the dark",
+     "outlet": "Concord Monitor (letter)",
+     "date": "2026-12-15",
+     "url": "https://www.concordmonitor.com/2026/12/15/letter-proposed-micro-data-center-hiding-in-the-dark/"
     }
    ],
    "lat": 43.256,
@@ -535,10 +553,10 @@
    "investment_usd": "4000000000",
    "type": "hyperscale campus, 10 buildings, ~2.7 million sq ft",
    "status": "rejected",
-   "status_detail": "Planning Board unanimously denied Servistar's request to extend its October 2021 special permit on 2026-10-13, finding no good cause; permit lapsed at end of October 2026. Servistar had 20 days to appeal. A one-year city moratorium (July 2026) bars new applications until July 2027.",
+   "status_detail": "Planning Board unanimously denied Servistar's request to extend its October 2021 special permit on 2026-10-13, finding no good cause; permit lapsed at end of October 2026. Servistar appealed to the Land Court on 2026-11-04. On 2026-12-16 the court paused the case so the Zoning Board of Appeals can act first, with a hearing tentatively set for 2027-01-06. A one-year city moratorium (July 2026) bars new applications until July 2027.",
    "first_public": "2021-08",
-   "latest_event_date": "2026-10-13",
-   "latest_event": "At a roughly two-hour special meeting, the Westfield Planning Board voted unanimously to deny Servistar's special-permit extension; board members cited the unrecorded permit, the lapsed LLC, no land purchased and no wetlands permits filed",
+   "latest_event_date": "2026-12-16",
+   "latest_event": "The Land Court paused Servistar's appeal so the Zoning Board of Appeals can act first (hearing tentatively 2027-01-06). Eight residents living within a quarter mile have moved to intervene; the parties must state their positions by 2027-01-15.",
    "officials": [
     "Michael McCabe, Mayor of Westfield",
     "Kristen Mello, At-Large City Councilor and Natural Resources Committee chair, Westfield",
@@ -618,6 +636,18 @@
      "outlet": "CommonWealth Beacon",
      "date": "2026-03-17",
      "url": "https://commonwealthbeacon.org/energy/shifting-politics-around-data-centers-scramble-healey-ai-push/"
+    },
+    {
+     "title": "Land Court pauses Servistar appeal over Westfield data center permit",
+     "outlet": "MassLive",
+     "date": "2026-12-17",
+     "url": "https://www.masslive.com/westfieldnews/2026/12/land-court-pauses-servistar-appeal-over-westfield-data-center-permit.html"
+    },
+    {
+     "title": "Land Court pauses Servistar permit appeal for Westfield data center",
+     "outlet": "The Reminder",
+     "date": "2026-12-18",
+     "url": "https://thereminder.com/local-news/land-court-pauses-servistar-permit-appeal-for-westfield-data-center/"
     }
    ],
    "lat": 42.1493,
@@ -876,8 +906,8 @@
    "status": "under_review",
    "status_detail": "Planning Board review continues and no permits are approved. Town Board voted 3-2 on 2026-11-18 for a zoning amendment barring data centers; a TeraWulf landowner protest petition (signers representing nearly a third of Lansing's land) could raise the required vote to four and was awaiting a town determination as of 2026-11-19. TeraWulf said it is committed to remaining in Lansing for the long run and scheduled a public open house for 2026-12-01 at 6 p.m. at Lansing Middle School. Lake Hawkeye LLC filed a records case in Tompkins County Supreme Court.",
    "first_public": "2025-08",
-   "latest_event_date": "2026-12-02",
-   "latest_event": "TeraWulf now plans one building of about 332,000 sq ft, still up to about 300 MW, with updated plans due in February 2027 (FingerLakes1). The town ban is not in effect while a protest petition is reviewed.",
+   "latest_event_date": "2026-12-16",
+   "latest_event": "The Town Board voted 4-1 to rescind its November ban after a valid protest petition, and asked attorneys to draft moratorium language. TeraWulf plans one building of about 332,000 sq ft, up to about 300 MW, with updated plans due in February 2027.",
    "officials": [
     "Ruth Groff, Lansing Town Supervisor",
     "Joseph Wetmore, Lansing Councilmember",
@@ -946,6 +976,18 @@
      "outlet": "The Energy Mag",
      "date": "2026-11-19",
      "url": "https://www.theenergymag.com/news/market-news/lansing-data-center-landowner-protest"
+    },
+    {
+     "title": "Town of Lansing rescinds data center ban",
+     "outlet": "WENY",
+     "date": "2026-12-16",
+     "url": "https://www.weny.com/news/town-of-lansing-rescinds-data-center-ban/article_4a21e748-4839-484a-a512-8a68c3e7ac5c.html"
+    },
+    {
+     "title": "Lansing rescinds data center ban",
+     "outlet": "Ithaca Times",
+     "date": "2026-12-17",
+     "url": "https://www.ithaca.com/news/lansing-rescinds-data-center-ban/article_8f1be86e-8aee-4c50-ba48-2a4fd55bafd4.html"
     }
    ],
    "lat": 42.5645,
@@ -1099,11 +1141,11 @@
    "size_mw": "635 MW at full buildout (NNY360, WWNY, NCPR); 400 MW from NYPA cited in Sept 2026 plan (WWNY via WCAX)",
    "investment_usd": null,
    "type": "AI/HPC data center expansion on existing bitcoin-mining site",
-   "status": "under_review",
+   "status": "on_hold",
    "status_detail": "Site plan under review by Town of Massena Planning Board after St. Lawrence County Planning Board review on 2026-05-18 reached no decision; developer and town supervisor say project is exempt from EO 62 because no further discretionary DEC permits are needed; governor's office says DEC is still evaluating. Construction start reported as planned for late 2026.",
    "first_public": "2026-04",
-   "latest_event_date": "2026-09-16",
-   "latest_event": "Massena Town Board rejected a proposed six-month local data center moratorium by a 3-2 vote.",
+   "latest_event_date": "2026-12-24",
+   "latest_event": "WWNY reported that the chair of Massena's data center focus group said the project is \"no longer happening at this time,\" after the state law was signed. The developer had not confirmed this; NYDIG's CFO did not respond to WWNY.",
    "officials": [
     "Ray Lancto, Massena Town Supervisor",
     "Sam Carbone Jr., Massena Town Board member",
@@ -1150,6 +1192,12 @@
      "outlet": "iRecruit (rewrite of syracuse.com)",
      "date": "2026-09-30",
      "url": "https://www.irecruit.co/insights/new-york-town-finds-moratorium-cant-stop-data-center-project"
+    },
+    {
+     "title": "No data: Massena project not happening for now after Gov. signs new law",
+     "outlet": "WWNY",
+     "date": "2026-12-24",
+     "url": "https://www.wwnytv.com/2026/12/24/no-data-massena-project-not-happening-now-after-gov-signs-new-law/"
     }
    ],
    "lat": 44.9322,
@@ -2019,8 +2067,8 @@
    "status": "proposed",
    "status_detail": "Pre-application paperwork filed with the Maine Department of Environmental Protection shows plans to convert the former Androscoggin Mill into a data center are back on track; JGT2 Redevelopment intends to apply for state environmental permits and to enter an agreement with Sentinel Data Centers to reuse the mill space. Plans include computing equipment in existing mill buildings, a new septic system, HVAC in the rail yard and two 3.25-megawatt diesel emergency generators. Investment, facility size and timeline were not reported.",
    "first_public": "2026-03-16",
-   "latest_event_date": "2026-11-09",
-   "latest_event": "Maine Public reported that pre-application paperwork filed with Maine DEP shows the Jay mill data center plan is moving forward again; the developer plans to apply for state environmental permits and intends to enter an agreement with Sentinel.",
+   "latest_event_date": "2026-12-10",
+   "latest_event": "A permit application sent to the Maine DEP in November was accepted for processing; there is no final approval. A 2026-12-10 open house drew more than 100 people. The site has an existing 82 MW substation; developers describe about 80 MW and about $1 billion.",
    "officials": [
     "Tony McDonald, principal, JGT2 Redevelopment LLC / Boulos Co.",
     "Shiloh LaFreniere, Jay Town Manager",
@@ -2075,6 +2123,18 @@
      "outlet": "Maine Public (via NHPR)",
      "date": "2026-11-09",
      "url": "https://www.nhpr.org/2026-11-09/former-jay-paper-mill-again-eyed-for-data-center"
+    },
+    {
+     "title": "$1B Jay data center proposal draws large crowd",
+     "outlet": "Central Maine",
+     "date": "2026-12-10",
+     "url": "https://www.centralmaine.com/2026/12/10/1b-jay-data-center-proposal-draws-large-crowd/"
+    },
+    {
+     "title": "Maine advisory council recommends data center regulations",
+     "outlet": "The Maine Monitor",
+     "date": "2026-12-22",
+     "url": "https://themainemonitor.org/advisory-council-recommends-data-center-regulations/"
     }
    ],
    "lat": 44.516,
@@ -2772,8 +2832,8 @@
    "status": "proposed",
    "status_detail": "Tentative; per a town memorandum applications have not been filed and details on power, water, equipment and site impacts are still to come. Sutton has no data center zoning and the Planning Board is exploring a data center bylaw. If approved, two buildings would open each year starting in 2029. A petition with more than 300 signatures calls for a special town meeting to define and prohibit data centers.",
    "first_public": "2026-11-10",
-   "latest_event_date": "2026-11-16",
-   "latest_event": "About 75 residents attended the Nov. 16 Planning Board meeting; a petition with more than 300 signatures sought a special town meeting to prohibit data centers.",
+   "latest_event_date": "2026-12-21",
+   "latest_event": "Jonathan Kraft said in an interview that the company will not build in Sutton unless the town invites it. The Special Town Meeting on 2027-01-04 takes up a moratorium through 2028-08-16 (Article 1) and a citizen-petition ban (Article 2).",
    "officials": [
     "Gov. Maura Healey"
    ],
@@ -2790,6 +2850,18 @@
      "outlet": "WBUR",
      "date": "2026-11-17",
      "url": "https://www.wbur.org/news/2026/11/17/kraft-group-data-center-sutton-residents"
+    },
+    {
+     "title": "Sutton select board votes to move ahead with moratorium on data center",
+     "outlet": "Boston Globe",
+     "date": "2026-12-08",
+     "url": "https://www.bostonglobe.com/2026/12/08/business/sutton-kraft-data-center-moratorium/"
+    },
+    {
+     "title": "Jonathan Kraft: Data center will not be built if town doesn't want it",
+     "outlet": "Worcester Telegram & Gazette",
+     "date": "2026-12-22",
+     "url": "https://www.yahoo.com/news/articles/jonathan-kraft-data-center-not-123115023.html"
     }
    ],
    "lat": 42.1266,
@@ -2813,8 +2885,8 @@
    "status": "proposed",
    "status_detail": "A public meeting with town officials set for 2026-11-10 was postponed because of the size of the turnout; no new date published as of 2026-11-11. Size, site and power figures not yet public.",
    "first_public": "2026-11-10",
-   "latest_event_date": "2026-11-10",
-   "latest_event": "Public meeting postponed for capacity after a large resident turnout",
+   "latest_event_date": "2026-12-14",
+   "latest_event": "Edge Inference held a public information session on 2026-12-14 for a data center inside the Prime Storage building at 262 Swansea Mall Drive (about 2.5 MW at first, 20 MW at most). The CEO said a tenant he is barred from naming would run it. A petition with about 250 signatures seeks a special Town Meeting on a moratorium.",
    "officials": [],
    "notes": "",
    "sources": [
@@ -2823,6 +2895,12 @@
      "outlet": "NBC 10 WJAR",
      "date": "2026-11-11",
      "url": "https://turnto10.com/news/local/public-meeting-on-proposed-ai-facility-in-swansea-postponed-due-to-capacity-concerns"
+    },
+    {
+     "title": "'Tenant' would run Swansea AI facility. Petition could stall project",
+     "outlet": "The Herald News",
+     "date": "2026-12-16",
+     "url": "https://www.heraldnews.com/story/news/2026/12/16/swansea-inference-point-ai-data-center-firm-holds-public-meeting/93248851007/"
     }
    ],
    "lat": 41.7473,

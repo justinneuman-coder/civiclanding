@@ -5,7 +5,7 @@ WORDS={i:w for i,w in enumerate('zero one two three four five six seven eight ni
 def word(n): return WORDS.get(n,str(n))
 r=open(R+'/index.html').read()
 D=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',r,re.S).group(1))
-STATE=('State of','Commonwealth','Massachusetts Department','Multiple ')
+STATE=('State of','Commonwealth','Massachusetts Department','Multiple ','New York State')
 local=[p for p in D['policy'] if p.get('adopted') and not p['jurisdiction'].startswith(STATE)]
 N=len(local)
 i=r.find('id="clock"'); rows=json.loads(re.search(r'<script type="application/json">(.*?)</script>',r[i:],re.S).group(1))['rows']
@@ -15,10 +15,12 @@ assert len(defs)==N, (len(defs),N)
 mw=sum(1 for x in defs if re.search(r'\bMW\b',x['size_trigger']))
 sq=sum(1 for x in defs if 'sq ft' in x['size_trigger'] and 'drafted' not in x['size_trigger'])
 SIZE=mw+sq; NOLINE=N-SIZE
-P=len(D['projects'])
+P=len(D['projects']); WR=sum(1 for x in D['projects'] if x['status'] in ('withdrawn','rejected')); PA=len(D['policy']); SI=len(D['sites'])
 TOWNS=len([f for f in os.listdir(R+'/towns') if not f.startswith(('index','state-'))])
 print(dict(TOWNS=TOWNS,N=N,state_actions=SA,clock_rows=len(rows),mw=mw,sq=sq,noline=NOLINE))
 SUBS=[
+ ('record/index.html',r'(<b>)\d+(</b><span>Proposals tracked</span></div><div class="stat"><b>)\d+(</b><span>Withdrawn or rejected</span></div><div class="stat"><b>)\d+(</b><span>Policy actions</span></div><div class="stat"><b>)\d+(</b><span>Candidate sites)',rf'\g<1>{P}\g<2>{WR}\g<3>{PA}\g<4>{SI}\5'),
+ ('record/index.html',r'(background:#33424E"></i>)(?:Reference date: [^<]*|Today)',r'\g<1>Today'),
  ('index.html',r'Find your town: \d+ pages',f'Find your town: {TOWNS} pages'),
  ('record/contents.html',r'a page for each of \d+ towns',f'a page for each of {TOWNS} towns'),
  ('record/contents.html',r'(towns/index\.html"><span class="cl-num">)\d+',rf'\g<1>{TOWNS}'),

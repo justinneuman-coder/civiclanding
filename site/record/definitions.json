@@ -25,6 +25,18 @@
  },
  {
   "state": "CT",
+  "municipality": "Ellington",
+  "measure": "Moratorium",
+  "adopted": "2026-11-23",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://patch.com/connecticut/ellington-somers/ellington-approves-one-year-pause-data-center-applications",
+  "notes": "One year; also covers battery energy storage."
+ },
+ {
+  "state": "CT",
   "municipality": "Morris",
   "measure": "Moratorium",
   "adopted": "",
@@ -145,6 +157,18 @@
  },
  {
   "state": "MA",
+  "municipality": "Grafton",
+  "measure": "Ban",
+  "adopted": "2026-10-19",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://hoodline.com/2026/10/grafton-voters-crush-data-centers-114-12-joining-mass-towns-fighting-back/",
+  "notes": "All districts; vote 114-12; Attorney General approval pending."
+ },
+ {
+  "state": "MA",
   "municipality": "Greenfield",
   "measure": "Moratorium",
   "adopted": "2026-09-16",
@@ -178,6 +202,18 @@
   "source_type": "News report",
   "source_url": "https://www.wamc.org/news/2026-06-17/holyoke-city-council-approves-data-center-ban",
   "notes": ""
+ },
+ {
+  "state": "MA",
+  "municipality": "Hudson",
+  "measure": "Moratorium",
+  "adopted": "2026-11-16",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://www.yahoo.com/news/articles/hudson-voters-approve-one-moratorium-095905616.html",
+  "notes": "Through 2027-12-31."
  },
  {
   "state": "MA",
@@ -265,6 +301,18 @@
  },
  {
   "state": "MA",
+  "municipality": "Shrewsbury",
+  "measure": "Zoning (limits use)",
+  "adopted": "2026-12-07",
+  "definition": "",
+  "size_trigger": "Above 6 MW prohibited; 500 kW to 6 MW by special permit",
+  "exemptions": "Under 500 kW allowed by right",
+  "source_type": "News report",
+  "source_url": "https://patch.com/massachusetts/shrewsbury/large-data-centers-banned-shrewsbury-town-meeting-recap",
+  "notes": "Vote 153-14."
+ },
+ {
+  "state": "MA",
   "municipality": "Shutesbury",
   "measure": "Ban in listed districts",
   "adopted": "2025-09-30",
@@ -274,6 +322,30 @@
   "source_type": "Municipal document",
   "source_url": "https://www.shutesbury.org/node/4127",
   "notes": "Use table prohibits data centers in several districts. A temporary moratorium expired June 20, 2026."
+ },
+ {
+  "state": "MA",
+  "municipality": "Southborough",
+  "measure": "Zoning (limits use)",
+  "adopted": "2026-04-11",
+  "definition": "",
+  "size_trigger": "50,000 sq ft building cap",
+  "exemptions": "None stated",
+  "source_type": "Municipal",
+  "source_url": "https://www.southboroughma.gov/DocumentCenter/View/6297/Notice-of-AG-approval-of-by-law-changes-and-AG-decision-as-posted-82826",
+  "notes": "Special permit in the Industrial Park district; Attorney General approved 2026-08-28."
+ },
+ {
+  "state": "MA",
+  "municipality": "Stoneham",
+  "measure": "Moratorium",
+  "adopted": "2026-10-19",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "Municipal",
+  "source_url": "https://www.stoneham-ma.gov/DocumentCenter/View/12729/Booklet-STM-26---FAB-comments-final-pdf",
+  "notes": "Until 2028-07-01 or data center zoning."
  },
  {
   "state": "MA",
@@ -602,6 +674,18 @@
  },
  {
   "state": "NY",
+  "municipality": "Lysander",
+  "measure": "Moratorium",
+  "adopted": "2026-05-07",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "Municipal",
+  "source_url": "https://lysanderny.gov/sites/default/files/2026-11/11-5-2026_agenda.pdf",
+  "notes": "Six months, extended on 2026-11-05 to 2027-05-05."
+ },
+ {
+  "state": "NY",
   "municipality": "Manlius",
   "measure": "Moratorium (12 months)",
   "adopted": "2026-07-08",
@@ -650,6 +734,18 @@
  },
  {
   "state": "NY",
+  "municipality": "Plattsburgh (Town)",
+  "measure": "Moratorium",
+  "adopted": "2026-12-17",
+  "definition": "",
+  "size_trigger": "Above 2 MW",
+  "exemptions": "Data centers of 2 MW or less",
+  "source_type": "News report",
+  "source_url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+  "notes": "One year."
+ },
+ {
+  "state": "NY",
   "municipality": "Schroeppel",
   "measure": "Moratorium",
   "adopted": "2026-07-14",
@@ -671,6 +767,42 @@
   "source_type": "News report",
   "source_url": "https://www.wkbw.com/news/local-news/town-of-tonawanda-approves-one-year-moratorium-on-data-centers",
   "notes": ""
+ },
+ {
+  "state": "RI",
+  "municipality": "North Kingstown",
+  "measure": "Ban",
+  "adopted": "2026-12-14",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "Quonset Business Park rules unchanged",
+  "source_type": "News report",
+  "source_url": "https://upriseri.com/article/recap-north-kingstown-council-bans-data-centers-advances-immigrant-protection-rule/",
+  "notes": "All town zones."
+ },
+ {
+  "state": "RI",
+  "municipality": "North Smithfield",
+  "measure": "Moratorium",
+  "adopted": "2026-12-21",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://upriseri.com/article/recap-north-smithfield-pauses-data-center-permits-conditionally-licenses-flea-market/",
+  "notes": "Emergency ordinance, 120 days; cannot be extended."
+ },
+ {
+  "state": "RI",
+  "municipality": "Providence",
+  "measure": "Ban (existing zoning)",
+  "adopted": "2026-11-23",
+  "definition": "",
+  "size_trigger": "None stated",
+  "exemptions": "None stated",
+  "source_type": "News report",
+  "source_url": "https://upriseri.com/article/providence-order-keeps-data-centers-out-under-current-zoning/",
+  "notes": "Executive order reaffirming that current zoning prohibits data centers as a principal use."
  },
  {
   "state": "RI",

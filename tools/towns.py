@@ -42,7 +42,7 @@ T=collections.defaultdict(lambda: collections.defaultdict(list))
 County={}
 SPLIT={'Hillburn (Rockland), Wallkill/Shoemaker (Orange), Massena (St. Lawrence), Batavia (Genesee), Sterling (Cayuga)':['Hillburn','Wallkill','Massena','Batavia','Sterling'],
  'Huntington (Northport / Fort Salonga); also Port Jefferson and Island Park (E.F. Barrett)':['Huntington']}
-SKIP=re.compile(r'member towns|towns served|^\d')
+SKIP=re.compile(r'member towns|towns served|^\d|ISO New England|Public Service Commission|Industrial Development Agency|Economic Development Center|Legislature|General Court|General Assembly|^State of|^Commonwealth')
 def add(st,town,kind,obj,county=None):
     town=clean(town)
     if st not in SN or not town: return
@@ -52,6 +52,7 @@ def add(st,town,kind,obj,county=None):
     if SKIP.search(town): return
     town=re.sub(r'\s*\(.*?\)','',town).strip()
     town=re.sub(r'^(Town|City|Village|Borough) of ','',town).strip()
+    town=re.sub(r' (Common|City) Council$','',town).strip()
     T[(st,town)][kind].append(obj)
     if county and clean(county): County[(st,town)]=re.sub(r' County$','',clean(county))
 for p in D['projects']: add(p['state'],p['municipality'],'projects',p,p.get('county'))
@@ -194,5 +195,5 @@ for st in SN:
 b.append('<p class="meta">A town is listed when at least one sourced entry names it. Towns with nothing on record are not listed; <a href="../research-your-town.html">anyone can research theirs</a>.</p>')
 b.append("<script>document.getElementById('tf').addEventListener('input',function(){var q=this.value.trim().toLowerCase();document.querySelectorAll('.tw-list li').forEach(function(li){li.style.display=!q||li.dataset.t.indexOf(q)>-1?'':'none'})});</script>")
 page('towns/index.html','The Record by town',f'{len(index)} New England and New York municipalities, one page each, with sourced local measures, data center proposals, candidate sites and employer losses.','\n'.join(b))
-json.dump(index,open('/home/claude/v20/towns_index.json','w'))
+pass
 print(len(index),'pages');print({st:sum(1 for x in index if x['st']==st) for st in SN})

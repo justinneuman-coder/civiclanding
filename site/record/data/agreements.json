@@ -265,7 +265,7 @@
    "project_tracker_id": "ma-westfield-servistar",
    "agreement_type": "M.G.L. c. 121A urban redevelopment tax agreement with Section 6A excise (PILOT) agreement",
    "signed_date": "2021-10-21 (City Council approval 10-3 per Westfield News; Boston Globe reports 9-3)",
-   "status": "Tax agreement approved 2021; special permit extension denied unanimously by Planning Board Oct 13, 2026 (permit expiring end of Oct 2026); Servistar Realities LLC appealed the denial to the Land Court on Nov 4, 2026 (The Westfield Reminder). City adopted a one-year data center moratorium July 2026 (Servistar exempt).",
+   "status": "Tax agreement approved 2021; special permit extension denied unanimously by Planning Board Oct 13, 2026 (permit expiring end of Oct 2026); Servistar Realties LLC appealed the denial to the Land Court on Nov 4, 2026 (The Westfield Reminder). City adopted a one-year data center moratorium July 2026 (Servistar exempt).",
    "term_years": 40,
    "payment_structure": "Statutory 15-year 121A exemption plus one 25-year extension (40 years). Annual excise under c.121A s.10 calculated by the 6A Agreement formula (Exhibit H, not included in the posted application), intended to approximate average c.59 tax. Application: averages 'over $8.5 million' per year over 40 years, 'more than $11 million per year' after full build-out, 'more than $350 million' total. Westfield News (2021-10-06): PILOT averaging $6.4M/yr plus about $2.4M/yr in state sales/excise passed through, about $9M/yr, about $360M over 40 years.",
    "payment_total_usd": 350000000,
@@ -634,7 +634,7 @@
   {
    "id": "vt-vernon-northstar-powertransitions-lease-2026",
    "state": "VT",
-   "jurisdiction": "Town of Vernon (site owner is private; State of Vermont holds rights under 2018 MOU)",
+   "jurisdiction": "Town of Vernon",
    "counterparty": "PowerTransitions (Texas) as lessee of redevelopment rights from NorthStar Group Services",
    "project": "Redevelopment of the ~140-acre Vermont Yankee site; options floated include battery storage (most likely per Selectboard chair), small modular reactors, and a data center (reported 'all but ruled out' due to local opposition, Oct 2026)",
    "project_tracker_id": "vt-vernon-vermont-yankee",
