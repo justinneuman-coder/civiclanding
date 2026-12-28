@@ -67,6 +67,7 @@ s=re.sub(r'(<div class="note">).*?(</div>)',lambda m:m.group(1)+NOTE+m.group(2),
 a=s.find('<h2 id="decided">'); b=s.find('<h2 id="about">')
 sec='<h2 id="decided">Decided</h2>\n'+''.join(item(*x) for x in DECIDED)+'<h2 id="coming">Coming up</h2>\n'+''.join(item(*x) for x in COMING)+'<h2 id="proposed">Proposed and reported</h2>\n'+''.join(item(*x) for x in PROPOSED)+'<h2 id="record">Changes to the Record</h2>\n'+''.join(item(w,p,t,[],c) for w,p,t,c in CHANGES)
 s=s[:a]+sec+s[b:]
+s=re.sub(r'(Week|Issue) of [A-Z][^."]*2026\.','Issue of December 15 to 28, 2026.',s)
 s=s.replace('No battery storage decisions were found in these three weeks.','Ellington, Connecticut, paused battery storage applications along with data centers on November 23; it is added in this issue.')
 open(R+'/roundup.html','w').write(s)
 # 2. feed
